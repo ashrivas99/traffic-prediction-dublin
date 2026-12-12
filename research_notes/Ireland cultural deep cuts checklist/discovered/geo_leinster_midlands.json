@@ -1,0 +1,198 @@
+{
+  "job": "geo_leinster_midlands",
+  "items": [
+    {
+      "title": "Joined the 15 August Mass at Ladywell shrine near Ballinakill",
+      "county": "Laois",
+      "place": "Ladywell shrine, near Ballinakill",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "A holy-well shrine where the Feast of the Assumption has been kept for some 200 years, first with a rosary and more recently a Mass. Most other Laois patterns have lapsed; this one drew large crowds in 2024.",
+      "when": "15 August every year",
+      "practical": "Living devotion: join in quietly and ask before photographing anyone. Mass time was not in the results, so confirm with the local parish.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://laois-nationalist.ie/2024/08/21/ladywell-mass-brings-crowds-to-beautiful-laois-shrine/",
+        "https://laoiscyclist.blogspot.com/2022/02/The%20Holy%20Wells%20of%20Laois.html",
+        "https://www.travelextra.ie/holy-wells-in-irelands-county-laois/"
+      ],
+      "verdict": "added",
+      "vnote": "Laois Nationalist reported crowds in August 2024. No 2025 or 2026 report seen. A blog's 'Ladywell, Durrow' novena may be the same shrine; unconfirmed.",
+      "web": true
+    },
+    {
+      "title": "Climbed Arderin with the Slieve Bloom Association on Fraughan Sunday",
+      "county": "Laois",
+      "place": "Arderin, Slieve Bloom Mountains, from Camross",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Fraughan Sunday is the centuries-old end-of-July day for gathering bilberries on the hills, which scholars trace to the festival of Lughnasa. The Slieve Bloom Association marks it by climbing Arderin, the range's highest point: an organised survival of a custom mostly kept privately.",
+      "when": "Around the last Sunday of July (2017: Sunday 30 July)",
+      "practical": "A proper hill walk on boggy ground: boots and rain gear. No 2026 date was in the results; check slievebloomassociation.com for the next one.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.offalyexpress.ie/news/midland-tribune/2002294/popular-pagan-festival-to-be-held-once-again-high-in-the-slieve-blooms.html",
+        "https://www.offalyexpress.ie/news/midland-tribune/2014959/offaly-laois-group-marks-pagan-festival-with-goat-milking.html",
+        "https://www.leinsterexpress.ie/news/whats-on/261619/slieve-blooms-celebrated-at-ard-eireann-festival.html"
+      ],
+      "verdict": "added",
+      "vnote": "Midland Tribune headlines show the Association still marking the day; one mentions goat milking. Years of those reports and the 2026 date not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Walked Banagher's Main Street on horse fair day in September",
+      "county": "Offaly",
+      "place": "Main Street, Banagher",
+      "category": "festival-fair",
+      "depth": 4,
+      "what": "Billed as Ireland's oldest horse fair and said locally to have run every year under a 17th-century royal charter. Each September dealers, horses and big crowds take over the Main Street of a Shannon town. It has determined opponents as well as champions.",
+      "when": "One day in mid-September (the 2026 fair was set for Sunday 13 September)",
+      "practical": "A working street fair, not a show: give horses room, keep children close, ask before photographing people. Campaigners oppose it; Gardaí and Department inspectors have attended.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Banagher_Horse_Fair",
+        "https://www.offalyexpress.ie/news/midland-tribune/1301512/massive-crowds-turn-out-for-hugely-successful-banagher-horse-fair.html",
+        "https://www.offalyindependent.ie/?p=98090"
+      ],
+      "verdict": "added",
+      "vnote": "A September 2025 report gave 13 September 2026 for the next fair; no report of that edition seen. One source's charter date (Charles I, 1608) cannot be right.",
+      "web": true
+    },
+    {
+      "title": "Found the beehive tomb Adolphus Cooke built for his father",
+      "county": "Westmeath",
+      "place": "Ruined Church of St John the Baptist, Reynella, near Delvin",
+      "category": "oddity",
+      "depth": 5,
+      "what": "A beehive-shaped mausoleum of about 1825 beside a ruined Church of Ireland church. Lore says Adolphus Cooke of Cooksborough gave it that shape because he believed his father would be reincarnated as a bee. Westmeath gentry eccentricity at full strength.",
+      "when": "Year-round",
+      "practical": "A country graveyard, so tread quietly and do not climb or lean on the tomb. Access and parking were not described in the results; ask in Delvin.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.buildingsofireland.ie/buildings-search/building/15401309/cooke-mausoleum-reynella-county-westmeath",
+        "https://delvinvillage.com/history/church-of-st-john-the-baptist/",
+        "https://gohistoric.com/places/1751526-church-saint-john-baptist-rathconnell-westmeath"
+      ],
+      "verdict": "added",
+      "vnote": "Listed in the National Inventory of Architectural Heritage and on Delvin's village site. The bee story is local lore. Current graveyard access not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Walked to the Lady Well at Slane Castle on 15 August",
+      "county": "Meath",
+      "place": "Lady Well, Slane Castle estate, Slane",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Lady Well Day has always been 15 August in Slane, when people go to the holy well at Slane Castle. A village fete ran with it until the 1960s and was later revived; one parish notice lists a procession on the eve and quiet prayer on the day.",
+      "when": "15 August; procession on 14 August in one notice",
+      "practical": "The well is on a private estate: go only on the day, by the route the parish gives. 2026 arrangements were not confirmed; ask Slane parish first.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.rte.ie/archives/2023/0828/1402131-lady-well-fete",
+        "https://www.meathchronicle.ie/?p=27108",
+        "https://www.dunleerparish.ie/?p=17546"
+      ],
+      "verdict": "added",
+      "vnote": "Evidence is an RTÉ Archives item, a Meath Chronicle piece on the revived fete and an undated parish notice. No 2025 or 2026 report seen.",
+      "web": true
+    },
+    {
+      "title": "Went to Ardagh for Bilberry Sunday at the end of July",
+      "county": "Longford",
+      "place": "Ardagh village",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "Bilberry Sunday is Longford's name for the end-of-July berry-picking day that scholars trace to Lughnasa. In Ardagh the Tidy Towns group keeps it as a community day; the Longford Leader calls it a local tradition that brings the community together.",
+      "when": "Last Sunday of July (the report found gives Sunday 26 July; year not shown)",
+      "practical": "What happens on the day was not detailed in the results; check Ardagh Tidy Towns for the plan. If you pick, take a little and keep to paths.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.longfordleader.ie/community/pictures-local-tradition-brings-longford-community-together-8827022",
+        "https://www.farmersjournal.ie/comment/editorial/editorial-dancing-around-the-may-bush-to-welcome-summer-867067"
+      ],
+      "verdict": "added",
+      "vnote": "One Longford Leader picture report; 26 July was a Sunday in 2020 and 2026, so the year is unclear. Customs on the day unconfirmed.",
+      "web": true
+    },
+    {
+      "title": "Saw a May Bush raised on May Eve in the Slieve Blooms",
+      "county": "Laois",
+      "place": "Ridge of Capard, Slieve Bloom Mountains",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "The May Bush, put up to welcome summer and once believed to improve the harvest, was an old rural custom all over Ireland. A Capard man in his eighties still raises his at the Ridge of Capard every year on the evening of 30 April.",
+      "when": "Evening of 30 April, for 1 May",
+      "practical": "One man's custom, not an event: look from the public road or trail and leave the bush alone. Better still, put up your own at home.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.leinsterexpress.ie/news/age-old-tradition-being-kept-alive-in-laois-8287067",
+        "https://www.farmersjournal.ie/comment/editorial/editorial-dancing-around-the-may-bush-to-welcome-summer-867067"
+      ],
+      "verdict": "added",
+      "vnote": "Leinster Express report is undated in the results, so whether the bush went up in 2026 is not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Spent a day at Rosenallis's Festival of the Mountain",
+      "county": "Laois",
+      "place": "Rosenallis",
+      "category": "festival-fair",
+      "depth": 4,
+      "what": "First held in 1962 and described by the Laois Nationalist as the oldest annual festival in the county: a small village's home-made programme of family events. Six decades on, it is a fair measure of how Laois entertains itself when nobody is watching.",
+      "when": "August (the 2024 edition was previewed on 8 August); dates vary",
+      "practical": "Dates and programme were not in the results: check the festival's own pages or the Laois Nationalist nearer the time. Small village, so park considerately.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://laois-nationalist.ie/2024/08/08/oldest-festival-in-laois-promises-a-feast-of-family-fun/"
+      ],
+      "verdict": "added",
+      "vnote": "Laois Nationalist previewed the 2024 edition. 2025 and 2026 editions not confirmed in results.",
+      "web": true
+    },
+    {
+      "title": "Cut turf with a sleán at the Drumcree Bog Festival",
+      "county": "Westmeath",
+      "place": "Drumcree, Co. Westmeath",
+      "category": "festival-fair",
+      "depth": 5,
+      "what": "A village bog festival built around a traditional turf-cutting competition: small teams cut a bank the old way, with sleáns provided. Hand-cut turf is leaving Irish life fast; here it is still something you can enter as a sport.",
+      "when": "May, when it runs (listings found: 4 to 5 May and 29 May; years not shown)",
+      "practical": "Listings mention teams of two or three and open entry. Old clothes and wellies. No 2025 or 2026 edition was confirmed, so check with organisers first.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.longfordleader.ie/news/what-s-on/379148/the-drumcree-bog-fest-is-set-to-make-a-triumphant-return.html",
+        "https://www.westmeathexaminer.ie/?p=60157"
+      ],
+      "verdict": "added",
+      "vnote": "Listings are undated; the weekdays would fit 2019 and 2022. Whether it ran in 2025 or 2026 is unknown.",
+      "web": true
+    },
+    {
+      "title": "Lifted turf by wheelbarrow at Clondra's Day in the Bog",
+      "county": "Longford",
+      "place": "Clondra (Cloondara)",
+      "category": "craft-work",
+      "depth": 5,
+      "what": "An annual day on the bog, run alongside the Clondra Heritage Festival, where people cut and lift turf the old-fashioned way with a sleán and a wheelbarrow. Saving turf done as shared memory rather than household chore.",
+      "when": "Early June (the report found describes Sunday 4 June; year not shown)",
+      "practical": "Come dressed to work and get dirty. No recent edition was confirmed, so check Clondra's community or heritage festival pages before travelling.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.longfordleader.ie/news/home/255415/sun-shine-on-annual-day-in-the-bog-in-clondra.html"
+      ],
+      "verdict": "added",
+      "vnote": "Single Longford Leader report; 4 June was a Sunday in 2017 and 2023. Current status unknown.",
+      "web": true
+    }
+  ]
+}
