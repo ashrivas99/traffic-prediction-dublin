@@ -1,0 +1,353 @@
+{
+ "batch": "a7",
+ "items": [
+  {
+   "pid": "geo_munster_north_east#2",
+   "title": "Ate packet and tripe in Limerick, on purpose",
+   "county": "Limerick",
+   "place": "Limerick city, Milk Market and old-school butchers",
+   "category": "food-drink",
+   "what": "Limerick's own dish: tripe and 'packet', a sheep's-blood pudding, simmered in milk with onions. Traditionally Saturday-night supper and Sunday-morning cure in the city nicknamed 'Pigtown' for its bacon factories. Most Limerick people under fifty have never tasted it.",
+   "when": "Year-round; Saturday is the main Milk Market day",
+   "practical": "Rarely on menus. Ask butchers at or near the Milk Market, or watch for Pigtown food events in autumn.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "Tradition is real; who sells or serves it now was not web-checked. Pigtown link reworded, since the dish is sheep, not pig."
+  },
+  {
+   "pid": "geo_munster_north_east#6",
+   "title": "Read 'A Farewell to English' at Michael Hartnett's statue during Éigse",
+   "county": "Limerick",
+   "place": "The Square and Maiden Street, Newcastle West",
+   "category": "literature-arts",
+   "what": "Éigse Michael Hartnett is the annual literary festival for the Newcastle West poet (1941-1999) who publicly gave up English for Irish in 1975 and later returned. Readings, a poetry award and a walk down his Maiden Street.",
+   "when": "Annual; early October in recent years, April in earlier ones; check the current programme",
+   "practical": "Small free or cheap events around the town. Book a bed early; the town is small.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "Festival and poet are real; a 2025 or 2026 edition and its dates could not be web-checked."
+  },
+  {
+   "pid": "theme_food_drink#4",
+   "title": "Tried packet and tripe in Limerick",
+   "county": "Limerick",
+   "place": "Limerick city: traditional butchers and the Saturday Milk Market",
+   "category": "food-drink",
+   "what": "\"Packet\" is Limerick's own blood pudding, traditionally sheep's blood, simmered with tripe in milk and onions: the old Saturday-night supper of \"Pigtown\", when Matterson's, Shaw's, O'Mara's and Denny's bacon factories fed the city. Now rare even in Limerick; Limerick ham is its easier cousin.",
+   "when": "Year-round where sold; the Milk Market's main day is Saturday",
+   "practical": "Ring butchers ahead; very few sellers remain and no current one could be confirmed.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "No live search possible; no current seller confirmed. Duplicate in geo_munster_north_east note item 3."
+  },
+  {
+   "pid": "geo_leinster_midlands#35",
+   "title": "Heard the tale of Midir and Étaín in Ardagh, under Brí Leith",
+   "county": "Longford",
+   "place": "Ardagh village and Ardagh Mountain (Brí Leith)",
+   "category": "folklore-custom",
+   "what": "Ardagh Mountain is Brí Leith, the otherworld home of Midir in the Wooing of Étaín. The village's Heritage and Creativity Centre keeps the story alive through storytelling, Lughnasa and Samhain lantern walks, and the Ardagh Fright Fest.",
+   "when": "Events cluster around Heritage Week in August and Halloween week",
+   "practical": "The programme changes yearly; check Creative Ardagh before travelling. Lantern walks use dark rural roads, so dress for it.",
+   "sources": [
+    "https://www.longfordleader.ie/news/what-s-on/486214/ardagh-fright-fest-makes-spooktacular-return.html",
+    "https://creativeardagh.blogspot.com",
+    "https://www.longfordleader.ie/gallery/features/476966/roving-leader-recreating-irish-history-and-mythology-with-ardagh-heritage-and-creativity-centre.html"
+   ],
+   "verdict": "unverified",
+   "vnote": "Mythology confirmed; no 2026 programme was found, so check the centre is still running events."
+  },
+  {
+   "pid": "geo_leinster_midlands#15",
+   "title": "Joined Carlingford's leprechaun hunt knowing it dates from 1989",
+   "county": "Louth",
+   "place": "Carlingford and Slieve Foye",
+   "category": "oddity",
+   "what": "An invented tradition, proudly so: after a publican reported finding a tiny suit and bones on Slieve Foye in 1989, Kevin Woods, the \"leprechaun whisperer\", built an annual hunt and a tourist business around the last 236 leprechauns.",
+   "when": "Annual hunt in spring (sources give Easter, April or May; the first was Easter 1989)",
+   "practical": "Ticketed family day. The line that leprechauns are protected under the EU Habitats Directive is promotional lore, not law.",
+   "sources": [
+    "https://www.irishtimes.com/life-and-style/people/behind-the-news-kevin-woods-the-leprechaunist-1.2077277",
+    "https://www.visitlouth.ie/things-to-do/last-leprechauns-of-ireland",
+    "https://www.irishcentral.com/travel/leprechauns-protected-european-law"
+   ],
+   "verdict": "unverified",
+   "vnote": "Origin story and organiser confirmed; no 2025 or 2026 hunt date was found, so check it still runs."
+  },
+  {
+   "pid": "geo_leinster_midlands#19",
+   "title": "Kept the midnight vigil at Dundalk's Ladywell on 14 August",
+   "county": "Louth",
+   "place": "Ladywell shrine, Dundalk",
+   "category": "folklore-custom",
+   "what": "A town holy well said to lie low all year and rise around midnight before the Feast of the Assumption. People gather through the night to pray the rounds and fill bottles, with Mass and a blessing of the water.",
+   "when": "Night of 14 August into 15 August",
+   "practical": "Living devotion in a residential area: arrive on foot, queue patiently, ask before photographing anyone. Confirm arrangements with St Patrick's parish.",
+   "sources": [
+    "https://askaboutireland.ie/reading-room/environment-geography/physical-landscape/louth-louthiana/louthiana-archaeological-/dundalk-ladywell",
+    "https://www.duchas.ie/en/cbes/5008821/4958968",
+    "https://aleteia.org/2018/08/15/exclusive-photos-a-pilgrimage-to-irelands-miraculous-ladywell-shrine/"
+   ],
+   "verdict": "unverified",
+   "vnote": "Long-running pattern, but the latest account found is from 2018; no 2025 or 2026 evidence."
+  },
+  {
+   "pid": "theme_food_drink#51",
+   "title": "Ordered a Macardles in a Louth or Monaghan pub",
+   "county": "Louth",
+   "place": "Pubs in Dundalk and across Louth, Monaghan and Meath",
+   "category": "pub-social",
+   "what": "Macardle's ale comes from Dundalk's Macardle Moore brewery, which closed in the early 2000s; the beer survived under Diageo with a stubborn north-east following, often in pint bottles. Asking for one marks you as local or very well briefed.",
+   "when": "Year-round",
+   "practical": "Not every pub stocks it, so ask. Whether it is still on sale could not be confirmed.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "No live search possible; whether Diageo still sells Macardles in 2026 is unconfirmed. Depth cut from 5."
+  },
+  {
+   "pid": "theme_music_pubs#39",
+   "title": "Found Carberry's open and the session in full flow",
+   "county": "Louth",
+   "place": "Tí Chairbre (Carberry's), North Strand, Drogheda",
+   "category": "pub-social",
+   "what": "A family pub by the Boyne that keeps short, particular hours and has been the home of Drogheda's traditional music and singing for generations. No television, a small front room, and musicians by the window.",
+   "when": "Recalled as Tuesday nights and Sunday lunchtime; confirm",
+   "practical": "Check opening hours before travelling. It is tiny, and listening manners apply.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "Could not check it still trades, its hours or session times. Depth lowered from 5 to 4: well known in trad circles."
+  },
+  {
+   "pid": "geo_connacht#20",
+   "title": "Got up at dawn for the Achill pipe bands on St Patrick's Day",
+   "county": "Mayo",
+   "place": "Dooagh, Keel, Pollagh and neighbouring villages, Achill Island",
+   "category": "music-dance",
+   "what": "Achill's village pipe bands, a tradition generations old, open St Patrick's Day with an early-morning reveille and march their home roads for hours around Mass. No floats and no sponsors: the island parading for itself.",
+   "when": "17 March, from early morning (a 6am reveille is the usual account; unverified).",
+   "practical": "Stay on the island the night before. Follow on foot, keep cars off the route, stand the band a drink afterwards.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "Not searched (budget exhausted). Tradition is real, but band founding dates (1882 claimed for Dooagh) and the start time need checking."
+  },
+  {
+   "pid": "theme_ancient_sacred#21",
+   "title": "Made the 15 August boat pilgrimage to Caher Island",
+   "county": "Mayo",
+   "place": "Caher Island (Cathair na Naomh), off Inishturk",
+   "category": "island-coast",
+   "what": "An uninhabited island with an early chapel, carved cross-slabs and St Patrick's Bed. Tradition says the pilgrim road from Croagh Patrick runs on under the sea to it. Islanders from Inishturk have long made the pilgrimage by boat.",
+   "when": "15 August, weather permitting",
+   "practical": "No pier, no scheduled ferry: ask on Inishturk or at Roonagh about that year's boats. Rough landing. Touch nothing on the altars.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "Site and tradition are sound, but no evidence was found that pilgrimage boats ran in 2025 or 2026. Web search unavailable."
+  },
+  {
+   "pid": "theme_hard_history#12",
+   "title": "Heard the Titanic bell rung at Lahardane",
+   "county": "Mayo",
+   "place": "St Patrick's Church, Lahardane, Addergoole parish",
+   "category": "hard-history",
+   "what": "Fourteen neighbours from this parish under Nephin sailed steerage on the Titanic; eleven drowned. Each year the church bell is tolled in the small hours of 15 April, at the time the ship sank. There is a memorial park in the village.",
+   "when": "Night of 14-15 April, bell at about 2.20am; memorial park year-round",
+   "practical": "A parish remembrance, not a show; confirm the time with the Addergoole Titanic Society. Skip 'worst-hit community' superlatives, which are hard to prove.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "Rung annually since 2002 per search-backed sibling note (geo_connacht), but no 2025 or 2026 ceremony evidenced. No search of my own."
+  },
+  {
+   "pid": "theme_hard_history#20",
+   "title": "Visited Michael Davitt's museum and grave at Straide",
+   "county": "Mayo",
+   "place": "Straide, between Castlebar and Foxford",
+   "category": "hard-history",
+   "what": "Museum in the old church where the Land League founder was baptised, beside the friary ruin where he is buried. Evicted as a child, he lost an arm in a Lancashire mill aged eleven. Captain Boycott's Lough Mask House near Ballinrobe is a drive away.",
+   "when": "Open most of the year at last knowledge; check hours",
+   "practical": "Small admission. Lough Mask House is private: view from the public road only.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "History and location sure from own knowledge; the museum's 2026 opening was not checked (no search available). Grave is open-access."
+  },
+  {
+   "pid": "theme_music_pubs#21",
+   "title": "Went to Scoil Acla on Achill",
+   "county": "Mayo",
+   "place": "Achill Island (Dooagh and Keel area)",
+   "category": "festival-fair",
+   "what": "Founded in 1910 and revived in 1985, Scoil Acla calls itself Ireland's oldest summer school, though it lapsed for decades in between. It teaches music, piping, sean-nós and writing on an island with its own pipe band tradition.",
+   "when": "A week in late July into early August; confirm dates",
+   "practical": "Register in advance. Achill is reached by bridge. Summer accommodation is tight.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "Oldest-summer-school claim flagged as its own, gap noted. 2026 edition, exact villages and 2027 dates could not be checked."
+  },
+  {
+   "pid": "geo_leinster_midlands#1",
+   "title": "Stood at the Samhain fire in Athboy on Halloween night",
+   "county": "Meath",
+   "place": "Fairgreen, Athboy (below Tlachtga, the Hill of Ward)",
+   "category": "festival-fair",
+   "what": "Tlachtga, the Hill of Ward, hosted a medieval assembly; Keating's 17th-century history adds a great Samhain fire. The Púca Festival relights one each Halloween on Athboy's Fairgreen, free, with live music, and runs guided walks to the hill's earthworks.",
+   "when": "31 October, early evening (2026 festival ran 29 October to 1 November; fire listed for 5.30pm)",
+   "practical": "The fire is in the town, not on the hill; Tlachtga is farmland, so use the festival tours. \"Halloween was born here\" is marketing; say \"linked with Samhain\".",
+   "sources": [
+    "https://pucafestival.com/",
+    "https://www.discoverboynevalley.ie/puca-festival-trim-and-athboy-2026",
+    "https://www.go-to-ireland.com/festivals/puca-festival/"
+   ],
+   "verdict": "corrected",
+   "vnote": "Fire tradition now credited to Keating (17th century), not medieval texts; 2026 headline act dropped. 2026 dates from festival pages, not re-searched."
+  },
+  {
+   "pid": "geo_leinster_midlands#11",
+   "title": "Watched Moynalty thresh corn by steam",
+   "county": "Meath",
+   "place": "Moynalty Steam Threshing Museum grounds, Moynalty",
+   "category": "festival-fair",
+   "what": "A village festival, 51 editions old in 2026, where steam engines drive threshing mills, horses plough and reap, and the parish feeds the crowd as it once fed the threshing crew. One of north Leinster's big rural days.",
+   "when": "A Sunday in August, usually the second (2026: 9 August, gates 9am to 7pm)",
+   "practical": "Tickets via the festival website; free field parking. Wear boots and expect smoke, noise and chaff.",
+   "sources": [
+    "https://www.discoverboynevalley.ie/node/1493",
+    "https://www.agriland.ie/farming-news/watch-farming-history-roars-back-to-life-in-moynalty/"
+   ],
+   "verdict": "confirmed",
+   "vnote": "One listing gave two days for 2026; the festival's own page said Sunday only."
+  },
+  {
+   "pid": "geo_leinster_midlands#8",
+   "title": "Went to St Kieran's Well in Carnaross on the first Sunday of August",
+   "county": "Meath",
+   "place": "St Kieran's Well, Castlekeeran, Carnaross, near Kells",
+   "category": "folklore-custom",
+   "what": "A pattern day at a holy well beside a stream. Schools' Collection folklore says trout appear in the well at midnight on the eve; pilgrims say the rosary, drink the water and carry some home for cures.",
+   "when": "First Sunday of August, with a vigil the night before",
+   "practical": "Living devotion: join in quietly, wear boots, leave no rags or litter. Confirm this year's Mass time with Carnaross parish.",
+   "sources": [
+    "https://duchas.ie/ga/cbes/5008979/4973165",
+    "https://www.duchas.ie/en/cbes/5070782/5062768"
+   ],
+   "verdict": "unverified",
+   "vnote": "Well and pattern tradition are real, but sources are 1930s folklore; no evidence found of a 2025 or 2026 gathering."
+  },
+  {
+   "pid": "geo_leinster_midlands#9",
+   "title": "Watched the scythe-cutting championship at Trim's Haymaking Festival",
+   "county": "Meath",
+   "place": "The Porchfields, Trim",
+   "category": "craft-work",
+   "what": "Scurlogstown Olympiad has staged old-style hay-saving since 1968, at the Porchfields beside Trim Castle since 1999: a national scythe-cutting championship, sheaf tossing and horse-drawn mowers, run by people who once did it for a living.",
+   "when": "A Sunday in mid-June, when it runs (the 2025 edition, set for 15 June, was called off)",
+   "practical": "Weather decides everything, so check Scurlogstown Olympiad's social pages before travelling. Older notices gave €10 entry.",
+   "sources": [
+    "https://www.meathchronicle.ie/?p=123249",
+    "https://www.agriland.ie/farming-news/trim-haymaking-festival-set-with-packed-programme/",
+    "https://www.irishcentral.com/roots/annual-trim-haymaking-festival-preserves-culture-of-rural-ireland"
+   ],
+   "verdict": "unverified",
+   "vnote": "2025 was called off and no evidence of a 2026 edition was found. Treat as possibly lapsed until the organisers confirm."
+  },
+  {
+   "pid": "theme_hard_history#66",
+   "title": "Visited Francis Ledwidge's cottage in Slane",
+   "county": "Meath",
+   "place": "Ledwidge Museum, Janeville, Slane",
+   "category": "literature-arts",
+   "what": "Birthplace of the labourer-poet who mourned the executed 1916 leader Thomas MacDonagh in verse while wearing British uniform, then died near Ypres in July 1917. One cottage holds the divided loyalties of a generation.",
+   "when": "Open most days at last knowledge; check hours",
+   "practical": "Small admission. Read 'Lament for Thomas MacDonagh' before you go.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "History and location sure from own knowledge; the volunteer-run museum's 2026 opening was not checked (no search available)."
+  },
+  {
+   "pid": "geo_ulster_roi#43",
+   "title": "Watched the bands at the Orange picnic in Drum village",
+   "county": "Monaghan",
+   "place": "Drum, west Monaghan, between Newbliss and Cootehill",
+   "category": "festival-fair",
+   "what": "Drum is a small, largely Protestant village with an Orange hall. It is reported to host a low-key July \"picnic\" with bands and a short parade: border Protestant culture at parish scale, far from any cameras.",
+   "when": "Reportedly early July; the date, and whether it still runs, were not verified",
+   "practical": "Verify locally before travelling. If it runs it is a community day, not a tourist event: watch from the roadside, be friendly, skip the commentary.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "No live search possible (budget exhausted); rests on recall alone. Date and whether it still runs are unconfirmed, so verify before publishing."
+  },
+  {
+   "pid": "geo_ulster_roi#47",
+   "title": "Heard the harp at Féile Patrick Byrne in Carrickmacross",
+   "county": "Monaghan",
+   "place": "Carrickmacross",
+   "category": "music-dance",
+   "what": "A small traditional-music festival honouring Patrick Byrne (died 1863), the blind harper from the Farney district who was photographed in Edinburgh in the 1840s, among the earliest photographs of any Irish musician. Workshops, sessions and harp recitals.",
+   "when": "Reportedly spring; recent editions not verified",
+   "practical": "Confirm it still runs before planning anything. If it does, small concerts sell out locally and pub sessions are free.",
+   "sources": [],
+   "verdict": "unverified",
+   "vnote": "No live search possible (budget exhausted); no evidence seen of a 2025 or 2026 edition. Verify the festival still runs before publishing."
+  },
+  {
+   "pid": "geo_leinster_midlands#45",
+   "title": "Watched the Vintage Parade roll through Georgian Birr",
+   "county": "Offaly",
+   "place": "Birr",
+   "category": "festival-fair",
+   "what": "For over half a century Birr has spent a week each August looking backwards: a parade of vintage vehicles and period dress through its Georgian streets, an antiques fair, street theatre, fireworks and an arts festival grown around them.",
+   "when": "Early August (2026: 31 July to 8 August)",
+   "practical": "Most street events are free. The parade is traditionally on the opening Sunday; check the programme. Book beds early, Birr is small.",
+   "sources": [
+    "https://www.discoverireland.ie/offaly/birr-vintage-week-arts-festival-2026",
+    "https://banagher.ie/birr-vintage-week-arts-festival/",
+    "https://www.offalyexpress.ie/news/midland-tribune/1864190/huge-crowds-attend-birr-s-57th-annual-vintage-week-parade.html"
+   ],
+   "verdict": "confirmed",
+   "vnote": "One listing gave 7 August as the 2026 end date; the parade day was not confirmed."
+  },
+  {
+   "pid": "geo_leinster_midlands#51",
+   "title": "Got muck on your boots at the Ploughing and watched actual ploughing",
+   "county": "Offaly",
+   "place": "Screggan, Tullamore (2025 and 2026 site; the venue moves)",
+   "category": "festival-fair",
+   "what": "Three days when rural Ireland assembles in one field. The test of depth is walking past the trade stands to the plots and watching a horse or vintage class plough. The 95th championships ran at Screggan in 2026.",
+   "when": "Mid-September, Tuesday to Thursday (2026: 15 to 17 September)",
+   "practical": "Wellies, an online ticket, an early start for traffic. The site moves: 2027 is reported for Rathangan, Co Kildare, so check npa.ie.",
+   "sources": [
+    "https://www.npa.ie/2025/10/95th-national-ploughing-championships-to-return-to-screggan-tullamore-in-2026/",
+    "https://www.irishexaminer.com/farming/arid-41719242.html",
+    "https://en.wikipedia.org/wiki/National_Ploughing_Championships"
+   ],
+   "verdict": "confirmed",
+   "vnote": "County is the 2025-26 host. The 2027 move to Rathangan, Co Kildare is from another researcher's search summary and is unconfirmed."
+  },
+  {
+   "pid": "geo_leinster_midlands#52",
+   "title": "Went to Clonmacnoise for St Ciarán's pattern, not the coach stop",
+   "county": "Offaly",
+   "place": "Clonmacnoise, on the Shannon near Shannonbridge",
+   "category": "folklore-custom",
+   "what": "Everyone photographs the round towers. Fewer know the monastic city still draws a pilgrimage: St Ciarán's feast is 9 September, with an open-air pattern Mass on a Sunday close to it, where Pope John Paul II prayed in 1979.",
+   "when": "A Sunday around 9 September; confirm each year",
+   "practical": "Paid OPW site; check pattern-day arrangements with the OPW or the parish. A visitor centre redevelopment contract has been signed: expect works or changed access.",
+   "sources": [
+    "https://www.gov.ie/en/office-of-public-works/press-releases/minister-moran-welcomes-contract-signing-for-major-eu-just-transition-redevelopment-project-at-clonmacnoise-visitor-centre"
+   ],
+   "verdict": "unverified",
+   "vnote": "Feast day is certain; the pattern Sunday and its 2026 format were not verified, nor the effect of redevelopment works."
+  },
+  {
+   "pid": "theme_food_drink#50",
+   "title": "Inspected the brown bread and jam classes at an agricultural show",
+   "county": "Offaly",
+   "place": "Tullamore Show, Butterfield Estate, Blueball (or smaller shows such as Tinahely, Virginia, Bonniconlon)",
+   "category": "festival-fair",
+   "what": "Agricultural shows run fiercely contested classes for brown soda bread, scones, apple tarts, jams and eggs, often organised with the Irish Countrywomen's Association: rosettes on paper plates under cling film. Entering a class yourself is the advanced tick.",
+   "when": "Summer; Tullamore is traditionally the second Sunday of August (8 August 2027 by that rule)",
+   "practical": "Entry fee, wellies if wet. Exhibits are for looking at, not touching or tasting.",
+   "sources": [],
+   "verdict": "corrected",
+   "vnote": "Own-knowledge check; no live search. Depth cut from 4. Tullamore's 2026 edition not confirmed; the date given is the usual rule, not an announcement."
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "batch": "a8",
+ "results": [
+  {
+   "pid": "theme_gaa_sport#22",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#66",
+   "searched": true,
+   "status": "confirmed",
+   "when": "",
+   "vnote": "Trading: Offaly Express reported awards nominations in December 2025 and a ticketed event is listed at the pub for 2 January 2027. Sing-song nights not established.",
+   "fix": "",
+   "sources": [
+    "https://www.offalyexpress.ie/news/home/1745997/outstanding-offaly-pub-nominated-in-seven-categories-in-irish-restaurant-awards.html",
+    "https://www.tickettailor.com/events/letloose/2395226"
+   ]
+  },
+  {
+   "pid": "geo_connacht#35",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#39",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "Undated listings only: Monday to Friday 10:00 to 18:00 May to September, to 17:00 October to April, free, phone 090 666 1923. Current trading not shown.",
+   "fix": "",
+   "sources": [
+    "https://www.discoverireland.ie/roscommon/claypipe-visitor-centre",
+    "https://familyfun.ie/?p=142"
+   ]
+  },
+  {
+   "pid": "theme_music_pubs#27",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#25",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#29",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#30",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#33",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#32",
+   "searched": true,
+   "status": "confirmed",
+   "when": "",
+   "vnote": "Trading in 2026: Thursday-only pub night confirmed; a one-off Cobblestone takeover ran Saturday 11 April 2026. The 9.30pm start was not checked.",
+   "fix": "",
+   "sources": [
+    "https://www.nenaghlive.ie/news/local-news/2063549/an-unforgettable-experience-at-jim-o-the-mills-for-the-cobblestone-takeover-show.html",
+    "https://www.farmersjournal.ie/comment/editorial/musical-magic-at-jim-of-the-mills-806854"
+   ]
+  },
+  {
+   "pid": "geo_munster_north_east#40",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#45",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#46",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_northern_ireland#60",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#54",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#60",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#52",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_midlands#24",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_east#0",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_east#4",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "Search found no 2025 or 2026 mention of the competition anywhere, including Visit Wexford listings. No proof it ended, but no sign it runs.",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_east#14",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "An Óige still lists it with a booking page, but no 2026 or 2027 dates found. One third-party listing gives 1 June to 31 August only.",
+   "fix": "",
+   "sources": [
+    "https://anoige.ie/glenmalure-hostel",
+    "https://hihostels.com/hostels/glenmalure-co-wicklow-yha/"
+   ]
+  },
+  {
+   "pid": "geo_leinster_east#23",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "Heritage Ireland lists June to September, daily 14:00 to 18:00, free; Discover Ireland says mid-June to mid-September. No 2026-specific opening notice found.",
+   "fix": "",
+   "sources": [
+    "https://heritageireland.ie/places-to-visit/dwyer-mcallister-cottage/",
+    "https://www.discoverireland.ie/wicklow/dwyer-mcallister-cottage"
+   ]
+  },
+  {
+   "pid": "geo_leinster_east#26",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#63",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  }
+ ]
+}

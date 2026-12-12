@@ -1,0 +1,239 @@
+{
+ "batch": "a3",
+ "results": [
+  {
+   "pid": "theme_music_pubs#31",
+   "searched": true,
+   "status": "defunct",
+   "when": "",
+   "vnote": "Discover Duhallow piece (undated in results) says Scully's Monday session, running since 1974, stopped at the first Covid restrictions and never returned. Pub still listed as hosting sessions.",
+   "fix": "A 2023 listing puts Newmarket's weekly Monday session at An Cultúrlann, 9pm, €5 admission; not verified for 2026. Scully's Fest (begun 2004) is listed, dates unchecked. Retitle or drop.",
+   "sources": [
+    "https://issuu.com/irdduhallow1/docs/discover_duhallow_issue_91/s/26497175",
+    "https://purecork.ie/whats-on/11141976/scullys-fest"
+   ]
+  },
+  {
+   "pid": "theme_music_pubs#59",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_northern_ireland#42",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_northern_ireland#47",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_northern_ireland#48",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_calendar#49",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#34",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#60",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#47",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_ulster_roi#2",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_calendar#27",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#58",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#29",
+   "searched": true,
+   "status": "confirmed",
+   "when": "The weekend after St Patrick's Day; ran Friday 20 to Monday 23 March 2026. 2027 dates not seen (19 to 22 March by that rule)",
+   "vnote": "Listed by Donegal tourism as Inishowen Singing Weekend 2026, 20 to 23 March, in Ballyliffin and Clonmany; fourteen events across six venues, tickets at the Ballyliffin Hotel.",
+   "fix": "",
+   "sources": [
+    "https://donegal.ie/live/whats-happening/inishowen-singing-weekend-2026",
+    "https://www.govisitdonegal.com/festivals-and-events/inishowen-singing-weekend-2026"
+   ]
+  },
+  {
+   "pid": "geo_northern_ireland#20",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_northern_ireland#22",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_calendar#18",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_calendar#31",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_gaa_sport#54",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#59",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#67",
+   "searched": true,
+   "status": "corrected",
+   "when": "Mid to late July; the 2026 festival was listed for Wednesday 15 to Sunday 19 July. 2027 dates not seen",
+   "vnote": "Tourism NI and Visit Mourne listings give 15 to 19 July 2026; a Lúnasa concert on 18 July fits. An earlier edition ran 21 to 28 July.",
+   "fix": "'Week-long' looks dated: the 2026 listing covers five days. Founding year is given as 1987.",
+   "sources": [
+    "https://www.visitmournemountains.co.uk/whats-on/fiddlers-green-international-festival-p799871",
+    "https://discovernorthernireland.com/whats-on/fiddlers-green-international-festival-p799871"
+   ]
+  },
+  {
+   "pid": "theme_ancient_sacred#41",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_calendar#57",
+   "searched": true,
+   "status": "confirmed",
+   "when": "Late November to early January (2025 season: 27 November to 4 January, 11am to 5.30pm); 2026 season listed, exact dates not seen",
+   "vnote": "Visit Dublin carries a 2026 listing and dublin.ie notes 70 years in 2026; exact 2026 dates not shown. 2025 season ran 27 November to 4 January.",
+   "fix": "",
+   "sources": [
+    "https://www.visitdublin.com/the-moving-crib-2026",
+    "https://www.visitdublin.com/the-moving-crib-2025"
+   ]
+  },
+  {
+   "pid": "theme_calendar#8",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "A March 2026 University Times piece describes the fair continuing, part fair and part protest against council rules; no 2026 March or September date was confirmed.",
+   "fix": "",
+   "sources": [
+    "https://universitytimes.ie/?p=115557",
+    "https://www.irishtimes.com/news/first-smithfield-horse-fair-under-new-rules-takes-place-on-sunday-dublin-1.1316371"
+   ]
+  },
+  {
+   "pid": "theme_food_drink#59",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "Results did not confirm 2026 trading status. Supreme Court ruled on 18 February 2026 that all six Harry Clarke windows belong to the building's owner, not the café.",
+   "fix": "Practical: replace 'Ownership of the windows went to court' with 'the Supreme Court ruled in February 2026 that the landlord, Johnny Ronan's RGRE, owns all six windows'.",
+   "sources": [
+    "https://www.thejournal.ie/article.php?id=6960724",
+    "https://en.wikipedia.org/wiki/RGRE_v_Bewley%27s"
+   ]
+  }
+ ]
+}

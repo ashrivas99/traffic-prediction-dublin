@@ -1,0 +1,200 @@
+{
+  "job": "theme_language_islands_lit",
+  "items": [
+    {
+      "title": "Took the ferry to Árainn Mhór for Féile Róise Rua",
+      "county": "Donegal",
+      "place": "Árainn Mhór (Arranmore), ferry from Burtonport",
+      "category": "island-coast",
+      "depth": 4,
+      "what": "A weekend festival of traditional singing on a Donegal island, in its eighth year in 2026, honouring island singer Róise na nAmhrán (1879-1964). The 2026 bill included Andy Irvine, Sam Amidon and Cormac Begley, and everyone arrives by the same fifteen-minute boat.",
+      "when": "Mid-May; 15 to 17 May in 2026",
+      "practical": "Ticketed through Eventbrite. Two ferry companies sail from Burtonport pier several times daily; book the boat and a bed early. Sailings change with weather.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://feileroiserua.com/",
+        "https://www.eventbrite.ie/e/feile-roise-rua-2026-tickets-1983209284356?aff=ebdssbdestsearch",
+        "https://www.thearranmoreferry.com/"
+      ],
+      "verdict": "added",
+      "vnote": "2026 edition ran 15 to 17 May; no 2027 dates in the results yet.",
+      "web": true
+    },
+    {
+      "title": "Answered the door to the Brídeog on Inis Oírr",
+      "county": "Galway",
+      "place": "Inis Oírr and Inis Meáin, Aran Islands",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "On St Brigid's Day the girls of Inis Oírr and Inis Meáin carry a straw Brídeog doll from house to house; an islander calls these probably the last places it survives. Arranmore in Donegal keeps a St Brigid's Eve ritual of Bríd asking to be let in.",
+      "when": "St Brigid's Eve and Day, 31 January and 1 February",
+      "practical": "Winter ferries and beds are few; book both. It is the island children's custom, not a show: watch from where you stay and ask before photographing.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://wandertours.com/qa-with-una-mcdonagh-of-inis-oirr-ireland/",
+        "https://www.irishexaminer.com/lifestyle/arid-30928317.html"
+      ],
+      "verdict": "added",
+      "vnote": "Both sources are undated in the results. The 'only places' claim is doubtful, since Kerry has Biddy groups. Confirm it still runs.",
+      "web": true
+    },
+    {
+      "title": "Sat in at Cloughleigh's Rambling House night in Ennis",
+      "county": "Clare",
+      "place": "Cois na hAbhna, Ennis",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "The Cloughleigh branch of Comhaltas hosts 'The Rambling House' at Cois na hAbhna on the second Tuesday of each month, September to May: tunes, songs, dancing and the odd story in the old visiting-house format. The easiest rambling house in the country to actually find.",
+      "when": "Second Tuesday of the month, September to May, 7pm",
+      "practical": "Check the Cois na hAbhna events page before travelling. Stay quiet while someone performs; clap everyone.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://coisnahabhna.ie/events/the-rambling-house-with-cloughleigh-cce-11/",
+        "https://coisnahabhna.ie/events/the-rambling-house-with-cloughleigh-cce-8/"
+      ],
+      "verdict": "added",
+      "vnote": "Event listings run into 2027, so it appears current.",
+      "web": true
+    },
+    {
+      "title": "Had tea and brack at a north Kerry rambling house",
+      "county": "Kerry",
+      "place": "Knockanure, near Listowel (also Brosna and Listowel)",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "North Kerry still keeps rambling houses: community nights of music, song, dance, recitations and stories, with tea after. Knockanure describes a monthly one open to all ages; Brosna's was reported as fortnightly with all welcome; a Listowel listing gives the last Thursday at the Seanchaí centre.",
+      "when": "Monthly, year-round; the night varies by parish",
+      "practical": "Dates live in parish notes, not websites: check the Knockanure and Moyvane notes or ask locally. Usually free. Listen first; a party piece may be requested.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://kerryppn.ie/communities/knockanure-rambling-house/",
+        "https://moyvane.com/knockanure-notes-9th-november-2025/",
+        "https://www.npr.org/transcripts/6671064"
+      ],
+      "verdict": "added",
+      "vnote": "Knockanure listing is about two years old; November 2025 parish notes still name rambling houses nearby. Brosna schedule comes from a 2006 report.",
+      "web": true
+    },
+    {
+      "title": "Took the Five Word Challenge upstairs at the Long Valley",
+      "county": "Cork",
+      "place": "Hayloft Bar, upstairs at the Long Valley, Winthrop Street, Cork city",
+      "category": "literature-arts",
+      "depth": 4,
+      "what": "Cork's Monday poetry night Ó Bhéal ran for 18 years and more than 700 nights before its live series ended in April 2025. Its successor, Ó Bhéal go Béal, keeps the house ritual: the Five Word Challenge at 8.30pm, then a guest poet and an open mic.",
+      "when": "Second Monday of each month, from 8.30pm",
+      "practical": "Confirm dates on the Munster Literature Centre events page. Bring a poem if you want an open-mic slot, and buy a drink downstairs.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://munsterlit.ie/events/",
+        "https://www.corkpoetryfest.net/monday.html",
+        "https://boundlessandbare.squarespace.com/bnd/2025/1/31/-bhal-bids-farewell-to-live-events-after-18-years"
+      ],
+      "verdict": "added",
+      "vnote": "Weekly original ended April 2025; monthly successor is listed by Munster Literature Centre and in the May 2026 Cork poetry festival programme.",
+      "web": true
+    },
+    {
+      "title": "Saw Aisteoirí Ghaoth Dobhair's Irish-language panto in their own theatre",
+      "county": "Donegal",
+      "place": "Amharclann Ghaoth Dobhair, Gaoth Dobhair",
+      "category": "literature-arts",
+      "depth": 5,
+      "what": "The amateur players of the Donegal Gaeltacht stage a home-written pantomime entirely in Irish. The 2026 show was Eoghan Mac Giolla Bhríde's 'Scoraíocht Dhiarmuda & Ghráinne, Ar Oileán an Ghnáth'. Keeping up with panto jokes in Ulster Irish is a real language milestone.",
+      "when": "28 February to 2 March in 2026; the group also staged a play in December 2025",
+      "practical": "Book through Amharclann Ghaoth Dobhair; Raidió na Gaeltachta's Barrscéalta announces the shows. Expect fast, local Irish and a hall full of neighbours.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.donegallive.ie/news/west-donegal/1424498/eoghan-mac-giolla-bhrides-new-pantomime-for-amharclann-ghaoth-dobhair.html",
+        "https://pocketcasts.com/podcast/barrscéalta/a5566680-5587-0130-e8ee-723c91aeae46/bernie-ní-dhuibhir-ó-aisteoirí-ghaoth-dobhair/369dfcbd-84fb-40da-8fca-437c3139553f"
+      ],
+      "verdict": "added",
+      "vnote": "2026 run reported by Donegal Live. No Christmas 2026 pantomime listing was found, so the season may be spring, not December.",
+      "web": true
+    },
+    {
+      "title": "Went out to Áras Chrónáin in Clondalkin for Féile SEO BEO",
+      "county": "Dublin",
+      "place": "Áras Chrónáin, Clondalkin",
+      "category": "language-gaeltacht",
+      "depth": 3,
+      "what": "Clondalkin has its own Irish-language cultural centre, with spoken-Irish classes, conversation circles open to all levels, free sessions of music and song, and a June weekend festival, Féile SEO BEO. The suburb has been in the running for official Irish-language recognition.",
+      "when": "Year-round; Féile SEO BEO ran 19 to 21 June in 2026; extra events in Seachtain na Gaeilge, 1 to 17 March",
+      "practical": "Ring 01-4574847 or check araschronain.ie for the current timetable. Conversation circles are billed 'fáilte roimh chách', all welcome.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.sdcc.ie/en/events/popular-events/june-feile-seo-beo-2026- in-aras-chronain.html",
+        "https://www.echo.ie/clondalkin-area-receive-irish-language-recognition",
+        "https://araschronain.ie/spoken-irish-language-classes-november-11-11-2020"
+      ],
+      "verdict": "added",
+      "vnote": "Féile SEO BEO 2026 is listed by South Dublin County Council. Weekly timetable details found date from 2019 to 2025; confirm before going.",
+      "web": true
+    },
+    {
+      "title": "Heard a tale told for grown-ups at dlr Yarnspinners",
+      "county": "Dublin",
+      "place": "The Lab, Level 3, dlr LexIcon, Dún Laoghaire",
+      "category": "literature-arts",
+      "depth": 3,
+      "what": "A free monthly storytelling circle for adults in Dún Laoghaire's library, with a guest teller each time, some of them members of Storytellers of Ireland. Oral storytelling with no stage, no ticket and no pint: the fireside form moved into a library.",
+      "when": "Monthly, 6.30pm to 7.30pm, refreshments from 6pm",
+      "practical": "Free, no booking, all welcome. Dates are on the dlr Libraries events calendar; queries to the library culture team.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://libraries.dlrcoco.ie/using-your-library/local-and-national-iniatives/yarnspinners",
+        "https://dlrcoco.ie/dlr-events/event/dlr-yarnspinners-storytelling-circle-adults-11"
+      ],
+      "verdict": "added",
+      "vnote": "Many listings found, but the year was not clear on them. Confirm the current season with dlr Libraries.",
+      "web": true
+    },
+    {
+      "title": "Caught Irish-language hip-hop at Raidió na Life's Culture Night gig",
+      "county": "Dublin",
+      "place": "Graduates Memorial Building, Trinity College (2026 venue)",
+      "category": "language-gaeltacht",
+      "depth": 3,
+      "what": "For Culture Night 2026, Dublin's Irish-language station Raidió na Life put Irish-language rappers, hip-hop acts, poets and DJs on one bill, pitched at fluent speakers and people with a cúpla focal alike. Proof the language's Dublin life is not all classrooms.",
+      "when": "Culture Night, a Friday in September; 18 September in 2026",
+      "practical": "Culture Night events are free, though some need booking. Check the Culture Night programme and Raidió na Life for the next one.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://culturenight.ie/cupla-focal-or-just-curious-culture-night-invites-everyone-to-experience-the-irish-language-this-september/",
+        "https://nialler9.com/culture-night-2026-best-music-events/"
+      ],
+      "verdict": "added",
+      "vnote": "2026 edition ran on 18 September. Whether it repeats in 2027 is not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Signed up on the night at the Dublin Story Slam",
+      "county": "Dublin",
+      "place": "The Sugar Club, Leeson Street (January 2026 edition)",
+      "category": "pub-social",
+      "depth": 3,
+      "what": "A monthly competitive open mic where anyone can sign up, ahead or on the night, to tell a short true personal story. The January 2026 edition ran at the Sugar Club as part of the First Fortnight festival. A competitive cousin of the fireside turn.",
+      "when": "Monthly; the January edition is tied to First Fortnight",
+      "practical": "Ticketed. Put your name down if you want to tell. A related open night, Dublin Storytime, ran at Drop Dead Twice on 16 July and 28 November 2026.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.visitdublin.com/first-fortnight-the-dublin-story-slam",
+        "https://www.discoverireland.ie/dublin/first-fortnight-the-dublin-story-slam",
+        "https://www.visitdublin.com/dublin-storytime-storytelling-night-in-the-city-28-nov-2026"
+      ],
+      "verdict": "added",
+      "vnote": "January 2026 edition confirmed at the Sugar Club; the regular monthly venue was not confirmed in the results.",
+      "web": true
+    }
+  ]
+}

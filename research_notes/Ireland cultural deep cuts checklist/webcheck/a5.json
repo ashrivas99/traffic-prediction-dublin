@@ -1,0 +1,230 @@
+{
+ "batch": "a5",
+ "results": [
+  {
+   "pid": "theme_music_pubs#33",
+   "searched": true,
+   "status": "confirmed",
+   "when": "October bank holiday weekend, Thursday to Monday (23 to 27 October in 2025); no 2026 programme was found online, so confirm before travelling",
+   "vnote": "2025 edition ran Thursday 23 to Monday 27 October in Gort, per the festival's own programme page. No 2026 programme found; 2027 dates not published.",
+   "fix": "",
+   "sources": [
+    "https://cooleycollinstradfest.com/index.php/programme",
+    "https://cooleycollinstradfest.com/index.php/cooleycollins"
+   ]
+  },
+  {
+   "pid": "geo_cork_kerry#28",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_cork_kerry#37",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "Undated article says Brosna Wren Boys paraded at the 67th championship on festival Friday after a missed year; no dated 2025 or 2026 report found.",
+   "fix": "None required; keep the confirm-locally hedge, since the one article found says the competition missed a year before returning.",
+   "sources": [
+    "https://www.archyde.com/experiencing-the-wren-boys-at-listowels-harvest-festival/",
+    "https://www.limerickleader.ie/news/home/337656/killeedy-bring-homeall-ireland-wrenboy-championship-title.html"
+   ]
+  },
+  {
+   "pid": "geo_cork_kerry#40",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_cork_kerry#41",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_cork_kerry#42",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_cork_kerry#44",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_cork_kerry#47",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_cork_kerry#51",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_calendar#38",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_food_drink#11",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_food_drink#30",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_gaa_sport#27",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_gaa_sport#29",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#25",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#28",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#30",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#44",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "One search returned nothing about the festival for any year; a follow-up search was refused when the shared budget ran out. Still unverified.",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#62",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "Discover Ireland lists it open seven days with food; a MapQuest listing shows 'Closed'; both undated. Fire and rebuild confirmed by Irish Times and Irish Examiner.",
+   "fix": "Altitude figure and fire year were not shown in results; keep both hedged and keep the ring-ahead advice.",
+   "sources": [
+    "https://www.discoverireland.ie/kerry/top-of-coom-ireland-s-highest-pub",
+    "https://www.irishexaminer.com/news/arid-20266601.html"
+   ]
+  },
+  {
+   "pid": "geo_leinster_east#58",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_east#59",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_east#60",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_east#62",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_east#63",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  }
+ ]
+}

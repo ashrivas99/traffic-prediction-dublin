@@ -1,0 +1,62 @@
+{
+  "job": "theme_calendar",
+  "items": [
+    {
+      "title": "Joined the 8 September pilgrimage at Father Moore's Well in Rathbride",
+      "county": "Kildare",
+      "place": "Father Moore's Well, Rathbride",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "An annual pilgrimage held on 8 September, 1pm to 5pm, at Father Moore's holy well in Rathbride. An Irish Examiner headline reports more than 1,000 people gathering to mark 200 years since a Kildare priest's death; the existing research dates Fr Moore's death to 1826.",
+      "when": "8 September, 1pm to 5pm (per an undated KildareNow notice); the bicentenary gathering appears to be 2026",
+      "practical": "Living devotion at a holy well: join quietly, park considerately, ask before photographing. Confirm the year's time in local parish notices.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.kildarenow.com/news/home/472838/annual-father-moore-s-well-pilgrimage-to-take-place-on-september-8-at-1pm.html",
+        "https://www.irishexaminer.com/news/arid-41905777.html"
+      ],
+      "verdict": "added",
+      "vnote": "KildareNow notice undated; Examiner headline does not name Fr Moore, so the 2026 link is inferred. Extends geo_leinster_east item 59 (year-round visit) with the annual day.",
+      "web": true
+    },
+    {
+      "title": "Walked the 6am pilgrimage from Tralee to Ballyheigue's holy well on Pattern Day",
+      "county": "Kerry",
+      "place": "Holy Cross Church, Tralee, to Our Lady's Well and Grotto, Ballyheigue",
+      "category": "ancient-sacred",
+      "depth": 5,
+      "what": "The walkers' version of Ballyheigue's 8 September pattern: an annual pilgrimage walk leaves Holy Cross Church at 6am for Our Lady's Well and Grotto, arriving for the bishop's 11am Mass. Arriving on foot at dawn beats arriving by car.",
+      "when": "8 September, 6am start; the notice names Tuesday 8 September, which fits 2026",
+      "practical": "Check the Tralee Dominicans' notice for the route and whether to register. An early start in the dark: hi-vis, torch, good shoes. A devotional walk, so join in that spirit.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://tralee.dominicans.ie/news/pilgrimage-walk",
+        "https://www.dioceseofkerry.ie/?p=88719"
+      ],
+      "verdict": "added",
+      "vnote": "Notice undated (Tuesday 8 September also fits 2020); Tralee start inferred from the Dominicans' site. Extends geo_cork_kerry item 39, which already has the pattern itself.",
+      "web": true
+    },
+    {
+      "title": "Found Lady's Well in Mulhuddart on 8 September, its old pattern day",
+      "county": "Dublin",
+      "place": "Our Lady's Well, Mulhuddart, Dublin 15",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "A Dublin holy well that drew pilgrims in the eighteenth and nineteenth centuries, with its pattern on 8 September, the Nativity of Mary. A blog commenter recalls a May rosary procession from Blanchardstown church. No current pattern turned up, so this is a quiet solo visit.",
+      "when": "Year-round; 8 September is the old pattern day",
+      "practical": "Visit quietly and leave nothing behind. Check the well's current condition and access before travelling; the newest dated account found is from 2011.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://irelandsholywells.blogspot.com/2011/09/our-ladys-well-mulhuddart.html",
+        "https://www.megalithicireland.com/Mulhuddart.html"
+      ],
+      "verdict": "added",
+      "vnote": "Search found no 2025 or 2026 pattern; the 8 September devotion is described in the past tense. Corrects the 'pattern on 8 September' lead in geo_dublin and theme_ancient_sacred.",
+      "web": true
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+ "batch": "a2",
+ "results": [
+  {
+   "pid": "geo_munster_north_east#16",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#17",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#19",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#21",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#23",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#25",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#28",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_calendar#26",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_food_drink#14",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_gaa_sport#64",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_cork_kerry#11",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_cork_kerry#17",
+   "searched": true,
+   "status": "confirmed",
+   "when": "",
+   "vnote": "2026 commemoration ran Sunday 23 August at 3pm, oration by RTÉ's David McCullagh; 2025 ran Sunday 24 August. Kilmichael date was not checked.",
+   "fix": "",
+   "sources": [
+    "https://www.irishtimes.com/ireland/2026/08/23/michael-collinss-willingness-to-compromise-still-relevant-today-commemoration-hears/",
+    "https://www.irishtimes.com/ireland/2025/08/24/sending-irish-troops-on-peacekeeping-missions-honours-legacy-of-michael-collins-says-carroll-macneill"
+   ]
+  },
+  {
+   "pid": "geo_cork_kerry#20",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_cork_kerry#24",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_cork_kerry#5",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "One search found no 2025 or 2026 report of the bar trading or closing; latest firm evidence is still the 2022 reopening. Listed at 108 Oliver Plunkett Street; ring first.",
+   "fix": "",
+   "sources": [
+    "https://www.irishexaminer.com/lifestyle/people/arid-40803984.html",
+    "https://www.arrivalguides.com/en/Travelguide/CORK/barsandnightlife/the-hi-b-bar-5378"
+   ]
+  },
+  {
+   "pid": "geo_cork_kerry#7",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_calendar#30",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_calendar#50",
+   "searched": true,
+   "status": "confirmed",
+   "when": "",
+   "vnote": "2026 parade was listed for Saturday 31 October at 7pm, billed as the twentieth anniversary; The Echo reported the 2025 parade. Free, run by Cork Community Art Link.",
+   "fix": "",
+   "sources": [
+    "https://www.discoverireland.ie/cork/the-dragon-of-shandon-2026",
+    "https://www.echolive.ie/corknews/arid-41734707.html"
+   ]
+  },
+  {
+   "pid": "theme_food_drink#54",
+   "searched": true,
+   "status": "confirmed",
+   "when": "",
+   "vnote": "Trading in 2026: Irish Examiner reported a Roy Keane mention boosting its summer sales, after a record festive season in 2025. Run by Dan and Tony Linehan.",
+   "fix": "",
+   "sources": [
+    "https://www.irishexaminer.com/lifestyle/people/arid-41880790.html",
+    "https://www.echolive.ie/corknews/arid-41745018.html"
+   ]
+  },
+  {
+   "pid": "theme_hard_history#28",
+   "searched": true,
+   "status": "confirmed",
+   "when": "",
+   "vnote": "2026 commemoration ran Sunday 23 August at 3pm with broadcaster David McCullagh as orator; 2025 ran Sunday 24 August. No 2027 announcement seen.",
+   "fix": "",
+   "sources": [
+    "https://www.irishtimes.com/ireland/2026/08/23/michael-collinss-willingness-to-compromise-still-relevant-today-commemoration-hears/",
+    "https://www.irishtimes.com/ireland/2026/06/02/rtes-david-mccullagh-to-give-2026-beal-na-blath-commemoration-address/"
+   ]
+  },
+  {
+   "pid": "theme_hard_history#63",
+   "searched": true,
+   "status": "confirmed",
+   "when": "",
+   "vnote": "RTÉ covered the 2025 lighting on 21 December, the eighth night, matching the date rule. No report or notice of the 11 December 2026 lighting was found.",
+   "fix": "",
+   "sources": [
+    "https://www.rte.ie/news/regional/2025/1221/1550076-evening-echo-cork",
+    "https://corkcity.ie/en/council-services/news-room/latest-news/evening-echo-december-14th-2023-shalom-park"
+   ]
+  },
+  {
+   "pid": "theme_hard_history#73",
+   "searched": true,
+   "status": "corrected",
+   "when": "Late July (the 2026 programme included Thursday 23 July); confirm dates",
+   "vnote": "2026 edition ran: the festival site lists events and the Spirit of Mother Jones Award on Thursday 23 July 2026. Full date range not shown.",
+   "fix": "Full name is the Spirit of Mother Jones Festival and Summer School; 2026 events were at the Maldron Hotel, Shandon. Nothing found supporting a run to 1 August.",
+   "sources": [
+    "https://motherjonescork.com/tag/sara-nelson/"
+   ]
+  },
+  {
+   "pid": "theme_music_pubs#22",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#23",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  }
+ ]
+}

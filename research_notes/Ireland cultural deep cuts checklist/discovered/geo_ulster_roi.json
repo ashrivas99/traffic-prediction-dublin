@@ -1,0 +1,203 @@
+{
+  "job": "geo_ulster_roi",
+  "items": [
+    {
+      "title": "Climbed Mullyash to the cairn on Blaeberry Sunday",
+      "county": "Monaghan",
+      "place": "Mullyash Mountain, starting from Mullyash School",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "A Lughnasa hill gathering that survives as a community walk. On the last Sunday of July people climb to a prehistoric summit cairn where earlier generations met for music and dancing. Local heritage notes say the old gathering lasted into the 1950s.",
+      "when": "Last Sunday in July; the 2026 walk was listed for Sunday 26 July, leaving Mullyash School at noon",
+      "practical": "Run by Mullyash Day Care Centre Committee, with refreshments and a raffle after. Forestry swallowed the old south-west route, so go with the organised walk. Boots.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://midl.ie/2026/07/blaeberry-sunday-walk-to-mullyash-mountain/",
+        "https://madaboutmonaghan.ie/mullyash",
+        "https://www.askaboutireland.ie/enfo/irelands-environment/county-focus/monaghan/upland-areas/mullyash-mountain/"
+      ],
+      "verdict": "added",
+      "vnote": "Organisers listed the walk for 26 July 2026; no report from after the day was seen. 2027 date unpublished, probably Sunday 25 July.",
+      "web": true
+    },
+    {
+      "title": "Stood at the crossroads for the Fair of Muff on 12 August",
+      "county": "Cavan",
+      "place": "Muff crossroads, near Kingscourt",
+      "category": "festival-fair",
+      "depth": 4,
+      "what": "A one-day horse fair at a rural crossroads, held on a fixed date whatever the weekday. Its earliest firm record is a 1608 royal licence and it once lasted a week. Often called Ireland's oldest fair, a claim nobody can prove.",
+      "when": "12 August every year, moving to Monday 13th when the 12th is a Sunday; 12 August 2027 is a Thursday",
+      "practical": "Free and open-air. Stand well clear of horses being run on the road, ask before photographing dealers, and don't bargain unless you mean to buy.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/culture/heritage/muff-and-tumble-1.1493009",
+        "https://www.anglocelt.ie/?p=30934",
+        "https://askaboutireland.ie/learning-zone/primary-students/looking-at-places/cavan/aspects-of-cavan/the-fair-of-muff"
+      ],
+      "verdict": "added",
+      "vnote": "Sources found are older press and heritage pieces; no 2025 or 2026 report was seen. Confirm locally that it still runs.",
+      "web": true
+    },
+    {
+      "title": "Been out on Lough Sheelin when the mayfly was up",
+      "county": "Cavan",
+      "place": "Lough Sheelin, south Cavan",
+      "category": "gaa-sport",
+      "depth": 4,
+      "what": "For a month each early summer the lake hatches mayfly and trout anglers drop everything; the Irish Times called it an angling carnival. On Sheelin the prize is the evening fall of spent gnat, more than the dapping of the western loughs.",
+      "when": "Traditionally 15 May to 15 June, peaking around 23 May; evenings are best",
+      "practical": "Go with a local boatman or angling guide and wear a lifejacket. Check Inland Fisheries Ireland for permit rules. Give drifting boats room and don't broadcast anyone's spot.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.anglocelt.ie/2026/06/07/during-mayfly-season-youll-probably-find-me-here-every-day/",
+        "https://www.irishtimes.com/sport/other-sports/it-s-showtime-for-trout-anglers-as-mayfly-takes-the-limelight-on-lough-sheelin-1.1797416",
+        "https://www.irishtimes.com/news/mayfly-rise-brings-an-angling-carnival-1.154822"
+      ],
+      "verdict": "added",
+      "vnote": "An Anglo-Celt feature from June 2026 shows the season is alive, and a long-lapsed mayfly trophy has been revived. Hatch timing shifts each year.",
+      "web": true
+    },
+    {
+      "title": "Stepped inside the corrugated-iron tin church at Laragh",
+      "county": "Monaghan",
+      "place": "St Peter's Tin Church, Laragh",
+      "category": "oddity",
+      "depth": 4,
+      "what": "A tiny 'tin tabernacle' built about 1890 of corrugated iron and timber in a mill village. Tradition says mill owner James McKean built it for his wife after a Swiss honeymoon. Deconsecrated and vandalised, it was restored by local volunteers and reopened in 2014.",
+      "when": "Listed as open daily 10am to 6pm, bank holidays included",
+      "practical": "Free. No keyholder is mentioned in the listings, but it is community-kept: contact Laragh Heritage Community Group if travelling far, and leave it as you found it.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://monaghantourism.com/listing/st-peters-tin-tabernacle/",
+        "https://www.buildingsofireland.ie/places-to-visit/monaghan/laragh-saint-peters-church/",
+        "https://en.wikipedia.org/wiki/St._Peter%27s_Church,_Laragh"
+      ],
+      "verdict": "added",
+      "vnote": "Tourism listings give daily opening; winter 2026 hours not confirmed. Sources differ on the deconsecration date (1950s or 1962).",
+      "web": true
+    },
+    {
+      "title": "Watched the jiving competition at Monaghan Town Country Music Festival",
+      "county": "Monaghan",
+      "place": "Monaghan town",
+      "category": "music-dance",
+      "depth": 3,
+      "what": "Country-and-Irish is the mainstream music of the border counties and jiving is its dance. The town's four-day July festival draws full houses for touring bands, and its Sunday jiving competition shows how seriously the dance is taken.",
+      "when": "July; the 2026 festival ran Thursday 9 to Sunday 12 July, with the jiving competition listed for 4pm on the Sunday",
+      "practical": "Take a jiving class first; local teacher Damien West is listed running masterclasses. Ask people up, expect to be asked, and never treat it as kitsch.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://monaghantourism.com/event/monaghan-country-music-festival/",
+        "https://allevents.in/monaghan/jiving-competition/200030251844157",
+        "https://monaghantourism.com/jiving-masterclass-with-damien-west/"
+      ],
+      "verdict": "added",
+      "vnote": "2026 edition listed for 9-12 July with a jiving competition; 2027 dates not seen. Overlaps the existing Castleblayney jiving item, so consider merging.",
+      "web": true
+    },
+    {
+      "title": "Danced at a Sunday night social dance in an Inniskeen hall",
+      "county": "Monaghan",
+      "place": "Inniskeen (Community Social Club dances); also St Joseph's Hall, Ballyjamesduff, Cavan",
+      "category": "music-dance",
+      "depth": 5,
+      "what": "Away from the festivals, social dancing lives in community halls. Inniskeen's Community Social Club was listed running Sunday night dances, 8.30 to 11pm, in summer 2026, and Ballyjamesduff's St Joseph's Hall a Saturday social dance. Locals find them in the Anglo-Celt's what's-on column.",
+      "when": "Inniskeen listed for a Sunday in June 2026, 8.30-11pm; Ballyjamesduff for Saturday 23 May 2026. Check current listings",
+      "practical": "Bring cash for the door. Dress neatly, ask people up and say yes when asked. Read the Anglo-Celt what's-on guide for this week's halls.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.anglocelt.ie/2026/05/22/whats-on-entertainment-guide/"
+      ],
+      "verdict": "added",
+      "vnote": "Rests on one newspaper listing from May 2026; whether the Inniskeen series is weekly or runs all year is unconfirmed.",
+      "web": true
+    },
+    {
+      "title": "Made the 15 August visit to St Eigne's Well at Mamore Gap",
+      "county": "Donegal",
+      "place": "St Eigne's (Egney's) Well, top of Mamore Gap, near Clonmany, Inishowen",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "A roadside holy well and Marian grotto at the top of a steep Inishowen pass, marked with worn crosses and ribbons. People have come on the Feast of the Assumption for centuries; most drivers stop for the view and never notice it.",
+      "when": "15 August (Feast of the Assumption); one holy-wells survey also gives 23-29 June. The well can be visited year-round",
+      "practical": "A place of prayer, not a photo stop: stand back if people are praying, leave nothing synthetic, and park without blocking the narrow pass.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.inishview.com/activity/saint-egney-well/",
+        "https://ihwcbc.omeka.net/exhibits/show/countydonegal/countydonegal",
+        "https://www.theirishroadtrip.com/mamore-gap/"
+      ],
+      "verdict": "added",
+      "vnote": "Guides describe the 15 August pilgrimage as continuing, but no dated 2025 or 2026 report was found. Ask in Clonmany.",
+      "web": true
+    },
+    {
+      "title": "Sat in on a session at the Inishowen Singing Weekend",
+      "county": "Donegal",
+      "place": "Ballyliffin and Clonmany, Inishowen",
+      "category": "music-dance",
+      "depth": 5,
+      "what": "Four days of traditional singing, much of it unaccompanied, on the weekend after St Patrick's Day: sessions, concerts, workshops and lectures run by the Inishowen Traditional Singers' Circle, formed in 1988. Guests come from Scotland, England and further off; the peninsula's own ballads are the point.",
+      "when": "Weekend after St Patrick's Day; the 2026 edition ended Monday 23 March. 2027 would fall around 19-22 March, unconfirmed",
+      "practical": "Total silence while someone sings and no recording without asking. If you are called on, one song is plenty. Book beds early.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://donegal.ie/live/whats-happening/inishowen-singing-weekend-2026",
+        "https://www.govisitdonegal.com/festivals-and-events/inishowen-singing-weekend-2026",
+        "https://www.donegallive.ie/news/arts---entertainment/2008606/inishowen-traditional-singers-circle-session-series-returns-for-2026.html"
+      ],
+      "verdict": "added",
+      "vnote": "2026 edition was listed for March, and the Circle's session series returned for 2026. No 2027 programme seen yet.",
+      "web": true
+    },
+    {
+      "title": "Walked to Disert graveyard and Colmcille's well under the Blue Stacks",
+      "county": "Donegal",
+      "place": "Disert, foot of Carnaween, Blue Stack Mountains, south Donegal",
+      "category": "ancient-sacred",
+      "depth": 5,
+      "what": "A remote early graveyard and holy well in rough pasture, tied to Colmcille. Pilgrims made the turas on 9 June, walking round the stones barefoot, and credited the place with cures for backache, toothache, warts, eye trouble and infertility.",
+      "when": "Year-round in daylight; the traditional turas day is 9 June",
+      "practical": "Follow the signed Disert trail over wet ground: boots, close gates. Leave every stone where it lies; this is a burial ground people still hold sacred.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://pilgrimagemedievalireland.com/2013/06/09/st-colmcilles-well-disert-donegal/",
+        "https://dldc.org/wp-content/uploads/2021/05/Disert-Trail-Co-Donegal_A5.pdf",
+        "https://www.govisitdonegal.com/blog/april-2021/pilgrim-paths-of-donegal"
+      ],
+      "verdict": "added",
+      "vnote": "Site and trail are documented; no current report of an organised 9 June turas or annual Mass was found.",
+      "web": true
+    },
+    {
+      "title": "Had a flutter at the Ballintra Races on August bank holiday Monday",
+      "county": "Donegal",
+      "place": "Murvagh, near Ballintra, south Donegal",
+      "category": "gaa-sport",
+      "depth": 4,
+      "what": "A 'flapper' meeting, horse racing outside the official rules, run by a local committee since 1943 by one account. A family day out with cash at the gate and cheques to local charities afterwards. One outlet ranks it second only to Dingle.",
+      "when": "August bank holiday Monday; 2026 was listed for Monday 3 August, racing from 2pm",
+      "practical": "Admission was listed at 10 euro, cash only. Waterlogging and reseeding have cancelled it some years, so check the committee's notices that morning. Bring wellies.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://donegal.ie/live/whats-happening/ballintra-races-2026",
+        "https://www.donegallive.ie/news/what-s-on/1863094/good-news-ballintra-races-gets-the-go-ahead-despite-storm-floris.html",
+        "https://www.donegallive.ie/news/other-sport/1568064/ballintra-races-return-on-bank-holiday-monday-after-five-year-gap.html"
+      ],
+      "verdict": "added",
+      "vnote": "Returned after a five-year gap and got the go-ahead despite Storm Floris; 2026 was listed for 3 August, outcome not confirmed.",
+      "web": true
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+ "batch": "a4",
+ "results": [
+  {
+   "pid": "theme_gaa_sport#34",
+   "searched": true,
+   "status": "confirmed",
+   "when": "First Sunday of March and of September, mornings. Horses gathered on 1 March 2026; the September 2026 fair was not confirmed.",
+   "vnote": "University Times (March 2026) reports horses at Smithfield on 1 March 2026, the first Sunday; September 2026 fair not evidenced. No official council schedule found.",
+   "fix": "Add that 2026 coverage describes it as part fair, part protest in defiance of the council's regulation, with participants saying they would give up Smithfield if offered an alternative monthly site.",
+   "sources": [
+    "https://universitytimes.ie/?p=115557",
+    "https://www.irishtimes.com/news/first-smithfield-horse-fair-under-new-rules-takes-place-on-sunday-dublin-1.1316371"
+   ]
+  },
+  {
+   "pid": "theme_gaa_sport#39",
+   "searched": true,
+   "status": "corrected",
+   "when": "League season February to November, Friday nights; several derbies a year. Bohemians are reported to stay at Dalymount only until about May 2027, then play elsewhere until a rebuilt ground opens, expected 2029.",
+   "vnote": "Bohs reported to stay at Dalymount until May 2027, then play at the RDS and reportedly Richmond Park; rebuild due to start 2027, new ground expected for 2029.",
+   "fix": "Practical: the old terraces' last games are reported for the first half of the 2027 season; after that home games move to the RDS and reportedly Richmond Park, Inchicore. Redevelopment cost is now put at about 63 million euro.",
+   "sources": [
+    "https://www.irishexaminer.com/sport/soccer/arid-41912905.html",
+    "https://www.irishtimes.com/sport/soccer/2026/11/10/bohemians-to-play-at-rds-during-dalymount-park-redevelopment/"
+   ]
+  },
+  {
+   "pid": "theme_gaa_sport#48",
+   "searched": true,
+   "status": "confirmed",
+   "when": "A Saturday in late summer or early autumn, tide-dependent; 2026 was Saturday 12 September.",
+   "vnote": "106th Dublin City Liffey Swim was listed for Saturday 12 September 2026, 11:00 to 14:00, hosted by Swim Ireland; listing now marked ended. A 2025 swim was also listed.",
+   "fix": "Practical: name Swim Ireland as host of the 2026 swim, with prize-giving at Custom House Quay. The start point of the course and the rival-swims claim were not checked.",
+   "sources": [
+    "https://www.transportforireland.ie/events/dublin-city-liffey-swim/",
+    "https://dublin.ie/?p=55728"
+   ]
+  },
+  {
+   "pid": "theme_gaa_sport#51",
+   "searched": true,
+   "status": "confirmed",
+   "when": "One Saturday a year, usually September: 2026 was set for 19 September, noon start. The 2025 race was moved to October.",
+   "vnote": "Canoeing Ireland set the 65th Liffey Descent for Saturday 19 September 2026, K Club Straffan to Trinity Boat Club, Islandbridge. The 2025 race was moved to October.",
+   "fix": "Practical: the start is at the K Club, Straffan, and the finish at Trinity Boat Club, Islandbridge. Distance, weir count and the ESB water release were not checked.",
+   "sources": [
+    "https://www.canoe.ie/2026/04/07/65th-liffey-descent-set-for-19-september-2026/",
+    "https://afloat.ie/watersport/item/69087-hundreds-to-race-in-2025-liffey-descent-this-october"
+   ]
+  },
+  {
+   "pid": "theme_gaa_sport#56",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "The one search returned only cycling results and the retry was refused by the search cap. 2026 edition and 2027 date remain unchecked.",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#45",
+   "searched": true,
+   "status": "unsettled",
+   "when": "Historically the Sunday before International Women's Day in early March, but no ceremony since about 2019 was found (check before printing a 2027 date); graves year-round",
+   "vnote": "No 2025 or 2026 ceremony found; results date from 2016 to about 2019. Earlier Glasnevin ceremonies were on the Sunday before International Women's Day (5 March 2017).",
+   "fix": "Practical: name Justice for Magdalenes Research as the organiser. Treat the annual ceremony as unconfirmed after about 2019 until an organiser listing is found.",
+   "sources": [
+    "https://www.rte.ie/news/2017/0305/857377-magdalene-research-group",
+    "https://www.irishtimes.com/news/social-affairs/religion-and-beliefs/flowers-for-magdalenes-event-to-honour-victims-1.2560618"
+   ]
+  },
+  {
+   "pid": "theme_hard_history#61",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#72",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#74",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#78",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#1",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#13",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#18",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#20",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#6",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#7",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#8",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_northern_ireland#67",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_northern_ireland#72",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#12",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#4",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#53",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#7",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#26",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  }
+ ]
+}

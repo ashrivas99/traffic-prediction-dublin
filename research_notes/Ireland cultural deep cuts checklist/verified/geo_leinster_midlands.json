@@ -1,0 +1,1225 @@
+{
+  "segment": "geo_leinster_midlands",
+  "label": "Leinster north and midlands: Meath, Louth, Westmeath, Longford, Offaly, Laois",
+  "items": [
+    {
+      "title": "Watched equinox sunrise from the hilltop at Loughcrew's Cairn T",
+      "county": "Meath",
+      "place": "Loughcrew (Sliabh na Caillí), near Oldcastle",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "Neolithic passage tomb whose carved backstone is lit by the rising sun around both equinoxes. A dawn crowd climbs the Hag's Mountain for it: no lottery, no coach park, and far fewer people than Newgrange ever sees.",
+      "when": "Dawn, a few days either side of 20 March and 22 September",
+      "practical": "Chamber interior closed for conservation in 2026, so watch from outside. Steep 15-minute climb in the dark; no guides on site in 2026. Never climb the cairns.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://heritageireland.ie/places-to-visit/loughcrew-megalithic-cemetery/",
+        "https://www.knowth.com/loughcrew-equinox.htm",
+        "https://www.go-to-ireland.com/sun-irish-tomb-loughcrew-autumn-equinox/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Chamber closure and absence of guides in 2026 come from the OPW page the researcher cited; 2027 equinox access unknown. Not re-searched."
+    },
+    {
+      "title": "Stood at the Samhain fire in Athboy on Halloween night",
+      "county": "Meath",
+      "place": "Fairgreen, Athboy (below Tlachtga, the Hill of Ward)",
+      "category": "festival-fair",
+      "depth": 3,
+      "what": "Tlachtga, the Hill of Ward, hosted a medieval assembly; Keating's 17th-century history adds a great Samhain fire. The Púca Festival relights one each Halloween on Athboy's Fairgreen, free, with live music, and runs guided walks to the hill's earthworks.",
+      "when": "31 October, early evening (2026 festival ran 29 October to 1 November; fire listed for 5.30pm)",
+      "practical": "The fire is in the town, not on the hill; Tlachtga is farmland, so use the festival tours. \"Halloween was born here\" is marketing; say \"linked with Samhain\".",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://pucafestival.com/",
+        "https://www.discoverboynevalley.ie/puca-festival-trim-and-athboy-2026",
+        "https://www.go-to-ireland.com/festivals/puca-festival/"
+      ],
+      "verdict": "corrected",
+      "vnote": "Fire tradition now credited to Keating (17th century), not medieval texts; 2026 headline act dropped. 2026 dates from festival pages, not re-searched."
+    },
+    {
+      "title": "Walked all of Tara and can argue about the Lia Fáil",
+      "county": "Meath",
+      "place": "Hill of Tara, near Navan",
+      "category": "ancient-sacred",
+      "depth": 2,
+      "what": "Past the selfie stone: the Mound of the Hostages, the Rath of the Synods, the Banqueting Hall, and the live argument over whether the standing stone is the original Lia Fáil. It was vandalised in 2012, 2014 and 2023.",
+      "when": "Year-round, open access",
+      "practical": "Free; it is sheep pasture, so wear boots and close gates. Do not sit on or hug the stone, and tie nothing to the hawthorns.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.irishtimes.com/history/2023/02/09/the-hill-of-taras-lia-fail-has-a-fascinating-history-but-is-it-the-original/",
+        "https://www.irishtimes.com/history/2023/02/07/vandalism-of-hill-of-tara-standing-stone-a-desecration/",
+        "https://en.wikipedia.org/wiki/Hill_of_Tara"
+      ],
+      "verdict": "confirmed",
+      "vnote": ""
+    },
+    {
+      "title": "Watched horses race along the strand at Laytown",
+      "county": "Meath",
+      "place": "Laytown beach",
+      "category": "gaa-sport",
+      "depth": 3,
+      "what": "One day each September the tide goes out and a racecourse appears on the sand: the only meeting run on a beach under Irish and British racing rules, held since 1868. Bookies, chips and thoroughbreds on a strand.",
+      "when": "One day in September, set by the tides (2026: Thursday 10 September)",
+      "practical": "Buy tickets ahead; the commuter train from Dublin stops at Laytown. The date changes yearly with the tides. Course and field sizes were restricted after a serious accident in 1994.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.meath.ie/discover/sports-and-activities/horseracing/laytown-races",
+        "https://www.irishracing.com/Laytown-Racecourse",
+        "https://www.racingpost.com/results/186/laytown/2026-09-10/928145/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "2026 date from the Racing Post results page the researcher cited; 1994 accident confirmed from verifier's knowledge."
+    },
+    {
+      "title": "Spoke Irish in Ráth Chairn, the Connemara village in Meath",
+      "county": "Meath",
+      "place": "Ráth Chairn, near Athboy",
+      "category": "language-gaeltacht",
+      "depth": 4,
+      "what": "A Gaeltacht made by the State: in 1935 the Land Commission moved Connemara families onto Meath grassland. They kept the language, won official Gaeltacht status in 1967, and hosted the all-island Gaeltacht football festival, Comórtas Peile na Gaeltachta, in 2025.",
+      "when": "Year-round",
+      "practical": "A living community, not an exhibit. Try your cúpla focal in the community club and check the local co-op for courses, music nights and festivals.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://udaras.ie/en/our-language-the-gaeltacht/the-gaeltacht/meath/",
+        "https://www.meath.ie/discover/things-to-do/meaths-gaeltacht-regions",
+        "https://discoverboynevalley.ie/node/2369"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Recognition year (1967) added from verifier's knowledge. The 2025 Comórtas Peile hosting rests on the researcher's search summary."
+    },
+    {
+      "title": "Visited Baile Ghib and learned why Wolfe Tones have Donegal roots",
+      "county": "Meath",
+      "place": "Baile Ghib (Gibbstown), near Navan",
+      "category": "language-gaeltacht",
+      "depth": 5,
+      "what": "Meath's second, smaller Gaeltacht, settled in 1937 by Land Commission migrants from several western Gaeltacht areas, Donegal among them. Its GAA club, Wolfe Tones, were Meath champions in 2026, and the Irish Times traced their Donegal support to that scheme.",
+      "when": "Year-round",
+      "practical": "No visitor attraction here: read the bilingual signs, catch a club match if one is on, and do not expect everyone to speak Irish.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/sport/gaelic-games/2026/12/05/donegal-support-for-meath-champions-wolfe-tones-rooted-in-remarkable-1937-land-commission-project/",
+        "https://udaras.ie/en/our-language-the-gaeltacht/language-planning-areas/rath-chairn-agus-baile-ghib",
+        "https://www.meath.ie/discover/things-to-do/meaths-gaeltacht-regions"
+      ],
+      "verdict": "confirmed",
+      "vnote": "The 2026 county title rests on an Irish Times headline (5 December 2026) seen by the researcher; not independently checked."
+    },
+    {
+      "title": "Collected the key and let yourself into Fourknocks",
+      "county": "Meath",
+      "place": "Fourknocks passage tomb, near Naul and Stamullen",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "A 5,000-year-old passage tomb with an unusually wide chamber and zigzag carvings, and no staff at all. You fetch the key from the White family's house up the road, leave a deposit, and lock up after yourself.",
+      "when": "Year-round; key back by 6pm",
+      "practical": "€20 cash deposit, refunded on return. Bring a torch. Phone numbers differ between sources, so follow the sign at the gate.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [
+        "https://discoverboynevalley.ie/boyne-valley-drive/heritage-sites/four-knocks",
+        "https://megalithicireland.com/Fourknocks.htm",
+        "https://roaringwaterjournal.com/2016/04/03/fourknocks-the-little-giant/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Key-and-deposit custom confirmed from verifier's knowledge; follow the sign at the gate for the current keyholder."
+    },
+    {
+      "title": "Climbed the Spire of Lloyd, the inland lighthouse folly above Kells",
+      "county": "Meath",
+      "place": "Hill of Lloyd, Kells",
+      "category": "oddity",
+      "depth": 4,
+      "what": "A 1791 folly built like a lighthouse far inland, designed by Henry Aaron Baker for the Earl of Bective and billed as Ireland's only inland lighthouse; it never guided a ship. Beside it lies the Kells paupers' graveyard from workhouse and Famine years.",
+      "when": "Guided tours on set dates only (monthly June to October in 2025; a special opening on 13 March 2026)",
+      "practical": "Book online via Eventmaster, about €10 an adult. Narrow spiral stairs (reported as 164 steps), no toilets, height barrier at the car park.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://eventmaster.ie/event/02xAFzqsA1/yDv7ug6HW",
+        "https://eventmaster.ie/event/eZv7hrKF8x",
+        "https://discoverboynevalley.ie/node/2225"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Step count moved out of the title as unchecked. No tour dates found after March 2026, so check before travelling."
+    },
+    {
+      "title": "Went to St Kieran's Well in Carnaross on the first Sunday of August",
+      "county": "Meath",
+      "place": "St Kieran's Well, Castlekeeran, Carnaross, near Kells",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "A pattern day at a holy well beside a stream. Schools' Collection folklore says trout appear in the well at midnight on the eve; pilgrims say the rosary, drink the water and carry some home for cures.",
+      "when": "First Sunday of August, with a vigil the night before",
+      "practical": "Living devotion: join in quietly, wear boots, leave no rags or litter. Confirm this year's Mass time with Carnaross parish.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://duchas.ie/ga/cbes/5008979/4973165",
+        "https://www.duchas.ie/en/cbes/5070782/5062768"
+      ],
+      "verdict": "unverified",
+      "vnote": "Well and pattern tradition are real, but sources are 1930s folklore; no evidence found of a 2025 or 2026 gathering."
+    },
+    {
+      "title": "Watched the scythe-cutting championship at Trim's Haymaking Festival",
+      "county": "Meath",
+      "place": "The Porchfields, Trim",
+      "category": "craft-work",
+      "depth": 4,
+      "what": "Scurlogstown Olympiad has staged old-style hay-saving since 1968, at the Porchfields beside Trim Castle since 1999: a national scythe-cutting championship, sheaf tossing and horse-drawn mowers, run by people who once did it for a living.",
+      "when": "A Sunday in mid-June, when it runs (the 2025 edition, set for 15 June, was called off)",
+      "practical": "Weather decides everything, so check Scurlogstown Olympiad's social pages before travelling. Older notices gave €10 entry.",
+      "origin": "own-knowledge",
+      "confidence": "low",
+      "sources": [
+        "https://www.meathchronicle.ie/?p=123249",
+        "https://www.agriland.ie/farming-news/trim-haymaking-festival-set-with-packed-programme/",
+        "https://www.irishcentral.com/roots/annual-trim-haymaking-festival-preserves-culture-of-rural-ireland"
+      ],
+      "verdict": "unverified",
+      "vnote": "2025 was called off and no evidence of a 2026 edition was found. Treat as possibly lapsed until the organisers confirm."
+    },
+    {
+      "title": "Entered the Newgrange winter solstice lottery",
+      "county": "Meath",
+      "place": "Brú na Bóinne Visitor Centre, Donore",
+      "category": "ancient-sacred",
+      "depth": 2,
+      "what": "The only way into the chamber for the solstice dawn is a free draw. Tens of thousands apply each year for a few dozen places spread over the mornings around 21 December, and cloud often wins anyway.",
+      "when": "Apply during the year; draw each autumn; solstice dawns around 18 to 23 December",
+      "practical": "Free to enter at the visitor centre. Losing is normal; many people gather outside the mound at dawn instead, and the OPW usually livestreams it.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.dublincitybreak.com/city/dublin/articles/the-boyne-valley-s-ancient-passage-tombs-and-the-winter-solstice-alignment"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Draw timing and scale of entries confirmed from verifier's knowledge, not by search."
+    },
+    {
+      "title": "Watched Moynalty thresh corn by steam",
+      "county": "Meath",
+      "place": "Moynalty Steam Threshing Museum grounds, Moynalty",
+      "category": "festival-fair",
+      "depth": 4,
+      "what": "A village festival, 51 editions old in 2026, where steam engines drive threshing mills, horses plough and reap, and the parish feeds the crowd as it once fed the threshing crew. One of north Leinster's big rural days.",
+      "when": "A Sunday in August, usually the second (2026: 9 August, gates 9am to 7pm)",
+      "practical": "Tickets via the festival website; free field parking. Wear boots and expect smoke, noise and chaff.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.discoverboynevalley.ie/node/1493",
+        "https://www.agriland.ie/farming-news/watch-farming-history-roars-back-to-life-in-moynalty/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "One listing gave two days for 2026; the festival's own page said Sunday only."
+    },
+    {
+      "title": "Followed the All-Ireland Poc Fada across Annaverna mountain",
+      "county": "Louth",
+      "place": "Annaverna, Cooley Mountains, near Ravensdale",
+      "category": "gaa-sport",
+      "depth": 4,
+      "what": "Hurlers and camogie players drive a sliotar over a mountain course in the fewest pucks, on ground tied by legend to the boy Setanta of the Táin. Spectators hike alongside. Limerick's Colin Ryan and Cork's Molly Lynch won in 2026.",
+      "when": "August bank holiday (2026: Monday 3 August)",
+      "practical": "Free, but a genuine mountain walk: boots, rain gear, water. Follow the stewards, stay behind the players and keep your eye on the ball.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.irishexaminer.com/sport/gaa/arid-41890570.html",
+        "https://www.gaa.ie/article/m-donnelly-all-ireland-poc-fada-final-lynch-is-queen-of-the-mountain-again",
+        "https://hoganstand.com/Article/Index/341285"
+      ],
+      "verdict": "corrected",
+      "vnote": "Depth lowered from 5: it is a national final with press coverage. 2026 winners from the GAA.ie and Irish Examiner pages cited."
+    },
+    {
+      "title": "Paid respects to St Oliver Plunkett's head in Drogheda",
+      "county": "Louth",
+      "place": "St Peter's Church, West Street, Drogheda",
+      "category": "hard-history",
+      "depth": 3,
+      "what": "The preserved head of the Archbishop of Armagh, executed at Tyburn in 1681 and canonised in 1975, sits in a shrine in a busy town-centre parish church. It is the national shrine, and shoppers drop in to pray.",
+      "when": "Church open daily; feast day 1 July",
+      "practical": "Free. A working church: stay quiet, skip the flash, and do not treat it as a freak show.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.armagharchdiocese.org/shrineofstoliverplunkettdrogheda/",
+        "https://www.atlasobscura.com/places/st-olivers-head-st-peters-church",
+        "https://www.rte.ie/news/leinster/2025/0703/1521585-oliver-plunkett-commemoration"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Sources differ on the monthly Plunkett Mass time, so it is omitted."
+    },
+    {
+      "title": "Walked the candlelit St Brigid procession at Faughart",
+      "county": "Louth",
+      "place": "St Brigid's Shrine and Faughart old graveyard, north of Dundalk",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Faughart is Brigid's traditional birthplace. A streamside shrine has penitential stations and the hilltop graveyard holds her well. On the eve of her feast a community procession walks between them by candlelight behind a lone drummer.",
+      "when": "Around 31 January (2026: Saturday 31 January, 6.30pm); pilgrimage walks on 1 February",
+      "practical": "Open to all faiths and none. Bring a lantern and warm layers; narrow rural roads, little parking. \"Birthplace\" is tradition, not record.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.discoverireland.ie/louth/st-brigid-s-medieval-style-candlelit-procession",
+        "https://pilgrimagemedievalireland.com/tag/st-brigits-holy-well/",
+        "https://www.rte.ie/news/leinster/2025/0129/1493719-brigids-day-festivities-louth"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Procession date and start time shift each year; 2026 details from the Discover Ireland listing the researcher cited."
+    },
+    {
+      "title": "Joined Carlingford's leprechaun hunt knowing it dates from 1989",
+      "county": "Louth",
+      "place": "Carlingford and Slieve Foye",
+      "category": "oddity",
+      "depth": 3,
+      "what": "An invented tradition, proudly so: after a publican reported finding a tiny suit and bones on Slieve Foye in 1989, Kevin Woods, the \"leprechaun whisperer\", built an annual hunt and a tourist business around the last 236 leprechauns.",
+      "when": "Annual hunt in spring (sources give Easter, April or May; the first was Easter 1989)",
+      "practical": "Ticketed family day. The line that leprechauns are protected under the EU Habitats Directive is promotional lore, not law.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/life-and-style/people/behind-the-news-kevin-woods-the-leprechaunist-1.2077277",
+        "https://www.visitlouth.ie/things-to-do/last-leprechauns-of-ireland",
+        "https://www.irishcentral.com/travel/leprechauns-protected-european-law"
+      ],
+      "verdict": "unverified",
+      "vnote": "Origin story and organiser confirmed; no 2025 or 2026 hunt date was found, so check it still runs."
+    },
+    {
+      "title": "Found the gable that jumped at Kildemock",
+      "county": "Louth",
+      "place": "Kildemock Jumping Church, 4km south of Ardee",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "A medieval church ruin whose west gable stands a few feet inside its own foundations. Local legend says it leapt in 1715 to shut out the grave of an excommunicated man; sceptics blame a storm.",
+      "when": "Year-round",
+      "practical": "Free, unstaffed roadside graveyard with little parking. It is still a burial ground, so tread accordingly and keep off the walls.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [
+        "https://www.visitlouth.ie/things-to-do/kildemock-the-jumping-church",
+        "https://atlasobscura.com/places/jumping-wall-kildemock",
+        "https://www.discoverireland.ie/louth/kildemock-jumping-church"
+      ],
+      "verdict": "confirmed",
+      "vnote": ""
+    },
+    {
+      "title": "Stood at Clochafarmore, where Cú Chulainn died on his feet",
+      "county": "Louth",
+      "place": "Clochafarmore standing stone, near Knockbridge",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "A standing stone over 3m tall in a field known as the Field of Slaughter. Tradition says the wounded Cú Chulainn tied himself to it so he would die standing, the scene cast in bronze in the GPO.",
+      "when": "Year-round",
+      "practical": "The stone is in a working field: use the signed access, close gates, and view from the road if crops or stock are in.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.visitlouth.ie/visitor-information/5-unique-tourist-attractions-in-county-louth",
+        "https://www.travelextra.ie/off-the-beaten-track-in-irelands-county-louth"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Site and legend confirmed from verifier's knowledge; current access arrangements were not checked."
+    },
+    {
+      "title": "Climbed up to Castleroche on the old frontier of the Pale",
+      "county": "Louth",
+      "place": "Castleroche (Roche Castle), north-west of Dundalk",
+      "category": "hard-history",
+      "depth": 4,
+      "what": "A 13th-century de Verdon fortress on a crag, visible for miles, built on the edge of Gaelic Ulster. Local legend has its builder, Rohesia de Verdon, having her master builder thrown from a window, still called the murder window.",
+      "when": "Year-round",
+      "practical": "Free and unstaffed, reached across farmland: sturdy shoes, shut gates, mind livestock and unfenced drops. Very exposed. Check signage for current access.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.travelextra.ie/off-the-beaten-track-in-irelands-county-louth",
+        "https://www.komoot.com/guide/3892096/natural-monuments-in-louth"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Legend has variants (unpaid architect, or a husband), so the motive is left out. Access not checked."
+    },
+    {
+      "title": "Kept the midnight vigil at Dundalk's Ladywell on 14 August",
+      "county": "Louth",
+      "place": "Ladywell shrine, Dundalk",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "A town holy well said to lie low all year and rise around midnight before the Feast of the Assumption. People gather through the night to pray the rounds and fill bottles, with Mass and a blessing of the water.",
+      "when": "Night of 14 August into 15 August",
+      "practical": "Living devotion in a residential area: arrive on foot, queue patiently, ask before photographing anyone. Confirm arrangements with St Patrick's parish.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://askaboutireland.ie/reading-room/environment-geography/physical-landscape/louth-louthiana/louthiana-archaeological-/dundalk-ladywell",
+        "https://www.duchas.ie/en/cbes/5008821/4958968",
+        "https://aleteia.org/2018/08/15/exclusive-photos-a-pilgrimage-to-irelands-miraculous-ladywell-shrine/"
+      ],
+      "verdict": "unverified",
+      "vnote": "Long-running pattern, but the latest account found is from 2018; no 2025 or 2026 evidence."
+    },
+    {
+      "title": "Found the Long Woman's Grave above Omeath and heard Omeath Irish",
+      "county": "Louth",
+      "place": "Windy Gap, above Omeath, Cooley peninsula",
+      "category": "language-gaeltacht",
+      "depth": 4,
+      "what": "Native Irish survived around Omeath into the mid-20th century; Anne O'Hanlon, described as the dialect's last native speaker, died in 1960, and recordings survive. The cairn at the Windy Gap carries the tale of a Spanish bride who died of disappointment.",
+      "when": "Year-round",
+      "practical": "Roadside pull-in on a narrow mountain road; fog and sheep are routine. Listen to the 1930s Doegen recordings of Omeath Irish online before you go.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.louthcoco.ie/services/heritage/what_is_heritage/cultural/irish_language/",
+        "https://en.wikipedia.com/wiki/Omeath",
+        "https://duchas.ie/en/cbes/5008805/4957747"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Anne O'Hanlon's 1960 death is from secondary sources; the grave has several competing legends."
+    },
+    {
+      "title": "Can explain 2010 and 2025 without starting a row in Drogheda",
+      "county": "Louth",
+      "place": "Anywhere (best tested in a Drogheda or Dundalk pub)",
+      "category": "gaa-sport",
+      "depth": 3,
+      "what": "Louth lost the 2010 Leinster final to Meath on Joe Sheridan's last-gasp goal, which should never have stood. On 11 May 2025 they beat Meath 3-14 to 1-18 at Croke Park for a first Leinster title since 1957.",
+      "when": "Any championship summer",
+      "practical": "Sam Mulroy's name opens doors. In Meath company, let them raise 2010 first.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [
+        "https://rte.ie/sport/football/2025/0511/1512235-louth-land-leinster-crown-to-end-68-year-famine/",
+        "https://www.irishtimes.com/sport/gaelic-games/2025/05/11/sam-mulroys-storybook-second-half-sees-louth-win-leinster-for-the-first-time-since-1957",
+        "https://www.gaa.ie/article/brennan-appreciates-healthy-hatred-between-louth-and-meath"
+      ],
+      "verdict": "confirmed",
+      "vnote": "2010 detail (Sheridan carried the ball over the line) confirmed from verifier's knowledge."
+    },
+    {
+      "title": "Let the car roll \"uphill\" at the Magic Hill",
+      "county": "Louth",
+      "place": "Magic Hill, Jenkinstown, a few kilometres from Dundalk",
+      "category": "oddity",
+      "depth": 3,
+      "what": "A gravity hill: stop at the right spot, slip into neutral, and the car seems to roll uphill. It is an optical illusion created by the surrounding slopes; local lore prefers fairies.",
+      "when": "Year-round, daylight",
+      "practical": "It is a live public road. Hazard lights on, someone watching behind, and move off for any traffic. Do not try it after dark.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.visitlouth.ie/visitor-information/5-unique-tourist-attractions-in-county-louth",
+        "https://www.drogheda.ie/post/5-unique-tourist-attractions-in-county-louth"
+      ],
+      "verdict": "confirmed",
+      "vnote": ""
+    },
+    {
+      "title": "Tracked down Termonfeckin's high cross and tower house",
+      "county": "Louth",
+      "place": "Termonfeckin village",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "St Feichin's monastery left a carved high cross, dated to about the 9th or 10th century, in the village graveyard. A few minutes away stands a small tower house. Both are quiet, and you will probably be alone.",
+      "when": "Year-round",
+      "practical": "Graveyard is open. The tower house has traditionally been opened with a locally held key; that arrangement is unconfirmed, so check the notice at the gate.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.travelextra.ie/off-the-beaten-track-in-irelands-county-louth",
+        "https://www.visitlouth.ie/visitor-information/experience-the-hidden-gems-of-ardee-mid-louth"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Cross and tower house confirmed from verifier's knowledge; the keyholder arrangement was not verified."
+    },
+    {
+      "title": "Saw the Bealtaine fire lit on the Hill of Uisneach",
+      "county": "Westmeath",
+      "place": "Hill of Uisneach, between Mullingar and Athlone",
+      "category": "festival-fair",
+      "depth": 3,
+      "what": "Uisneach is the mythological centre of Ireland, where the provinces met at the Catstone and a Bealtaine fire was said to open the summer. A modern revival lights a huge fire here each May, with procession and music.",
+      "when": "Early May (2026: 9 to 10 May; 2027 announced for 8 to 9 May)",
+      "practical": "Private working farm: ticket only (2026 Saturday adult €66), no wandering up otherwise. Outside the festival, book a guided tour. It is a revival, not an unbroken rite.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://uisneach.ie/events/bealtaine-fire-festival-2026/",
+        "https://www.discoverireland.ie/westmeath/bealtaine-fire-festival-2026",
+        "https://uisneach.ie/bealtaine/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "2027 dates (8 to 9 May) are from the organiser's page per the researcher; recheck before booking."
+    },
+    {
+      "title": "Did the Seven Wonders of Fore and fetched the anchorite's key",
+      "county": "Westmeath",
+      "place": "Fore, near Castlepollard",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "St Feichin's valley lists seven wonders, among them water that flows uphill, a tree that will not burn, water that will not boil and an anchorite in a stone. The hermit's cell is locked; the key is kept in the village.",
+      "when": "Year-round",
+      "practical": "Free. Sources differ on whether the Seven Wonders pub or the Fore Abbey Coffee Shop holds the key, so ask. Do not push coins into the tree.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://ireland.com/magazine/built-heritage/seven-wonders-fore",
+        "https://www.lonelyplanet.com/ireland/north-of-mullingar/attractions/fore-valley/a/poi-sig/1221939/1322423",
+        "https://en.wikipedia.org/wiki/Fore_Abbey"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Sources differ on which village business holds the cell key."
+    },
+    {
+      "title": "Sat through a night of the All-Ireland Drama Festival in Athlone",
+      "county": "Westmeath",
+      "place": "Dean Crowe Theatre, Athlone",
+      "category": "literature-arts",
+      "depth": 4,
+      "what": "Amateur drama is a serious national sport. Nine groups that survive the spring festival circuit each get one night in Athlone, then an adjudicator dissects them in public. Kilmeen Drama Group won in 2026 with Enda Walsh's Ballyturk.",
+      "when": "Late April to early May (2026: 30 April to 8 May, awards 9 May)",
+      "practical": "Book as soon as tickets open in April; some nights sell out. Stay in your seat for the adjudication, which is half the point.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.dramafestival.ie/festival-2026",
+        "https://about.rte.ie/2026/04/23/amateur-drama-takes-centre-stage-as-the-2026-rte-all-ireland-drama-festival-launches-in-the-abbey-theatre/",
+        "https://adci.ie/?p=3490"
+      ],
+      "verdict": "confirmed",
+      "vnote": "2026 dates and winner from the festival and RTÉ pages the researcher cited; not re-searched."
+    },
+    {
+      "title": "Stood by Lough Derravaragh, where the Children of Lir became swans",
+      "county": "Westmeath",
+      "place": "Lough Derravaragh, near Multyfarnham and Castlepollard",
+      "category": "folklore-custom",
+      "depth": 3,
+      "what": "In the medieval tale, Lir's four children are turned into swans on this lake by their stepmother and spend their first 300 years here. A long, quiet, reed-edged lake that most people know only from a schoolbook.",
+      "when": "Year-round",
+      "practical": "Much of the shore is private farmland; use public access such as Donore shore near Multyfarnham. No signposted \"spot\" exists.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://castlepollard.ie/tourism/",
+        "https://www.travelextra.ie/adventure-tourism-locations-in-irelands-county-westmeath/"
+      ],
+      "verdict": "corrected",
+      "vnote": "Unverified boat-hire advice removed; Donore shore public access added from verifier's knowledge."
+    },
+    {
+      "title": "Found the Unforgettable Fire castle outside Athlone",
+      "county": "Westmeath",
+      "place": "Moydrum Castle, east of Athlone",
+      "category": "modern-life",
+      "depth": 4,
+      "what": "Moydrum, a big house burned in 1921 and never rebuilt, is the ivy-covered ruin on the sleeve of U2's 1984 album The Unforgettable Fire, shot by Anton Corbijn and strikingly close to an earlier photograph by Simon Marsden.",
+      "when": "Year-round",
+      "practical": "Private farmland with no-trespassing signs. Look from the public road only; do not cross the fence for the album-cover angle.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [
+        "https://theirishaesthete.com/2018/08/15/moydrum-1/",
+        "https://www.wikiwand.com/en/articles/Moydrum_Castle",
+        "https://u2tour.de/travelguide/guides/en/Moydrum_Castle.html"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Sources disagree on what passed between U2 and Simon Marsden; the item claims only that the images are alike."
+    },
+    {
+      "title": "Walked the life-size Stations of the Cross at Multyfarnham Friary",
+      "county": "Westmeath",
+      "place": "Franciscan Friary, Multyfarnham",
+      "category": "everyday-ritual",
+      "depth": 4,
+      "what": "A Franciscan house with medieval roots that the friars reoccupied in 1827, reusing the old nave and tower. In the grounds, life-size Stations of the Cross line a wooded path along a clear stream.",
+      "when": "Year-round, daylight",
+      "practical": "Free and open, but a working friary: keep your voice down and stay out of the way of anyone praying the stations.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Multyfarnham_Friary",
+        "https://www.tripadvisor.com/Attraction_Review-g1391443-d8544188-Reviews-Multyfarnham_Friary-Multyfarnham_County_Westmeath.html"
+      ],
+      "verdict": "confirmed",
+      "vnote": ""
+    },
+    {
+      "title": "Climbed Mullaghmeen, Westmeath's summit and Ireland's lowest county top",
+      "county": "Westmeath",
+      "place": "Mullaghmeen Forest, near Finnea and Castlepollard",
+      "category": "landscape-walk",
+      "depth": 3,
+      "what": "A 1,000-acre forest described as the largest planted beech wood in Ireland, with a waymarked trail to Westmeath's highest point (258m) and views over Lough Sheelin into Cavan. It is also the lowest county high point on the island.",
+      "when": "Year-round; bluebells in May, colour in October",
+      "practical": "Free forest car park and waymarked loops. Paths are muddy after rain.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://leinsterinsider.ie/things-to-do-in-westmeath/",
+        "https://castlepollard.ie/tourism/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Lowest county top (258m) confirmed from verifier's knowledge; \"largest in Europe\" versions of the beech claim are unverified."
+    },
+    {
+      "title": "Read The Valley of the Squinting Windows, then drove through Delvin",
+      "county": "Westmeath",
+      "place": "Delvin",
+      "category": "literature-arts",
+      "depth": 4,
+      "what": "Brinsley MacNamara's 1918 novel of small-town spite was read in Delvin as a portrait of itself. The book was publicly burned in the village and his schoolteacher father was boycotted. The title became Irish shorthand for curtain-twitching.",
+      "when": "Year-round",
+      "practical": "There is little to see, and that is fine. Read the book first, and do not ask anyone which character was their grandmother.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [],
+      "verdict": "corrected",
+      "vnote": "Facts confirmed from verifier's knowledge, not search. Depth lowered from 5."
+    },
+    {
+      "title": "Walked beside the 148 BC bog road at Corlea",
+      "county": "Longford",
+      "place": "Corlea Trackway Visitor Centre, near Kenagh",
+      "category": "ancient-sacred",
+      "depth": 3,
+      "what": "An oak-plank road laid across the bog in 148 BC, described as the largest Iron Age bog road found in Europe. A stretch is preserved indoors, and outside you stand in the worked-out bog it came from.",
+      "when": "2026 season 14 March to 4 November, daily about 10am to 6pm",
+      "practical": "Free. Entry to the trackway hall is by OPW guided tour, last one about 5pm. Closed in winter, so check dates before driving.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://heritageireland.ie/places-to-visit/corlea-iron-age-roadway/",
+        "https://www.go-to-ireland.com/what-to-see/corlea-trackway-visitor-centre/",
+        "https://www.longfordleader.ie/news/local-news/1762928/significant-uplift-visitor-numbers-to-historic-longford-tourist-attraction-increase.html"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Seasonal site; 2026 dates from Heritage Ireland per the researcher. Check 2027 opening dates."
+    },
+    {
+      "title": "Stood quietly at the grotto in Granard and knew why",
+      "county": "Longford",
+      "place": "Marian grotto behind St Mary's Church, Granard",
+      "category": "hard-history",
+      "depth": 4,
+      "what": "On 31 January 1984, fifteen-year-old Ann Lovett died after giving birth alone at this grotto; her baby son died too. The case cracked a national silence about hidden pregnancy, and Granard has carried the weight ever since.",
+      "when": "Year-round",
+      "practical": "Not an attraction. Go quietly, take no photos of people, ask locals nothing, and expect no commemoration.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.irishtimes.com/ireland/social-affairs/2024/01/31/its-time-to-let-ann-lovett-lie-in-peace-its-gone-on-for-too-long",
+        "https://www.irishexaminer.com/news/arid-41318836.html",
+        "https://en.wikipedia.org/wiki/Death_of_Ann_Lovett"
+      ],
+      "verdict": "corrected",
+      "vnote": "Removed an unsourced line attributing the absence of anniversary events to the family."
+    },
+    {
+      "title": "Climbed Granard motte and found Kitty Kiernan's hotel",
+      "county": "Longford",
+      "place": "Granard",
+      "category": "hard-history",
+      "depth": 3,
+      "what": "An Anglo-Norman motte towers over the town, topped by a statue of St Patrick. Below it the Greville Arms was the Kiernan family hotel; Kitty Kiernan, born in Granard in 1892, was engaged to Michael Collins.",
+      "when": "Year-round",
+      "practical": "Steep grassy climb. \"Highest motte in Ireland\" is a local claim. The hotel building is the point; do not assume it is trading.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.wikipedia.org/wiki/Granard"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Motte, statue and Kiernan hotel confirmed from verifier's knowledge; the hotel's current trading status was not checked."
+    },
+    {
+      "title": "Heard the tale of Midir and Étaín in Ardagh, under Brí Leith",
+      "county": "Longford",
+      "place": "Ardagh village and Ardagh Mountain (Brí Leith)",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Ardagh Mountain is Brí Leith, the otherworld home of Midir in the Wooing of Étaín. The village's Heritage and Creativity Centre keeps the story alive through storytelling, Lughnasa and Samhain lantern walks, and the Ardagh Fright Fest.",
+      "when": "Events cluster around Heritage Week in August and Halloween week",
+      "practical": "The programme changes yearly; check Creative Ardagh before travelling. Lantern walks use dark rural roads, so dress for it.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.longfordleader.ie/news/what-s-on/486214/ardagh-fright-fest-makes-spooktacular-return.html",
+        "https://creativeardagh.blogspot.com",
+        "https://www.longfordleader.ie/gallery/features/476966/roving-leader-recreating-irish-history-and-mythology-with-ardagh-heritage-and-creativity-centre.html"
+      ],
+      "verdict": "unverified",
+      "vnote": "Mythology confirmed; no 2026 programme was found, so check the centre is still running events."
+    },
+    {
+      "title": "Stood on the Ballinamuck battlefield where Humbert's 1798 campaign ended",
+      "county": "Longford",
+      "place": "Ballinamuck, north Longford",
+      "category": "hard-history",
+      "depth": 4,
+      "what": "On 8 September 1798 Humbert's French force surrendered here and were treated as prisoners of war; their Irish allies were cut down or hanged. The Rising's last major battle is told in a visitor centre in the old RIC barracks.",
+      "when": "Battlefield and memorials year-round; visitor centre hours limited",
+      "practical": "Small community-run centre, so ring ahead. Sources disagree on entry (free or about €5).",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.discoverireland.ie/longford/ballinamuck-visitor-centre",
+        "https://visitlongford.ie/activity/ballinamuck-visitor-centre/",
+        "https://trips.ie/ballinamuck/"
+      ],
+      "verdict": "corrected",
+      "vnote": "\"Where 1798 ended\" softened: Killala fell on 23 September, after Ballinamuck. Battle date added."
+    },
+    {
+      "title": "Landed on Inchcleraun, the island where Queen Medb was killed",
+      "county": "Longford",
+      "place": "Inchcleraun (Quaker Island), Lough Ree, off Newtowncashel",
+      "category": "island-coast",
+      "depth": 5,
+      "what": "An uninhabited island in the middle of Lough Ree with the ruins of an early monastery. Tradition says Medb of Connacht was killed here while bathing, by a slingshot from the shore; older tellings make the missile a lump of cheese.",
+      "when": "Late spring to early autumn, calm days only",
+      "practical": "No ferry: ask locally about guided boats from Lanesborough or Athlone. The island is grazed farmland; Lough Ree turns rough quickly, so wear the lifejacket.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://longford.ie/en/visit/explore-the-past/incheleraun-quaker-island-/",
+        "https://visitlongford.ie/activity/incheleraun-quaker-island/",
+        "https://en.wikipedia.com/wiki/Inchcleraun"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Cheese is the medieval tale; county tourism says a stone. Boat operators, prices and season were not verified."
+    },
+    {
+      "title": "Found the double-capstone dolmen at Aughnacliffe",
+      "county": "Longford",
+      "place": "Aughnacliffe, near Lough Gowna",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "A portal tomb with two capstones balanced one above the other, behind a small north Longford village. One of the strangest-looking dolmens in Ireland, and you will almost certainly have it to yourself.",
+      "when": "Year-round",
+      "practical": "Short path over fields; boots after rain. Do not climb or lean on it.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishamericanmom.com/county-longford-the-heart-of-ireland/",
+        "https://trips.ie/county-longford/walks/",
+        "https://www.longfordleader.ie/news/features/top-12-quieter-walks-in-longford-to-enjoy-during-covid-19-crisis-8090284"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Dropped a single-source \"third-largest portal tomb in Ireland\" claim."
+    },
+    {
+      "title": "Walked the Royal Canal over the River Inny at Abbeyshrule",
+      "county": "Longford",
+      "place": "Abbeyshrule",
+      "category": "landscape-walk",
+      "depth": 3,
+      "what": "The Royal Canal crosses the Inny on the Whitworth Aqueduct beside the ruins of a medieval Cistercian abbey. A flat 4.8km loop takes in both, in the corner of Longford that calls itself Goldsmith country.",
+      "when": "Year-round",
+      "practical": "Free, flat towpath on the Royal Canal Greenway. Keep an eye out for cyclists and anglers.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.longfordleader.ie/news/features/top-12-quieter-walks-in-longford-to-enjoy-during-covid-19-crisis-8090284",
+        "https://www.enjoyireland.com/longford/main_towns/"
+      ],
+      "verdict": "corrected",
+      "vnote": "Abbey foundation date softened: sources give anything from 1150 to about 1200."
+    },
+    {
+      "title": "Can tell the Mullinalaghta story to a Kilmacud Crokes fan",
+      "county": "Longford",
+      "place": "Mullinalaghta, on the Cavan border (or anywhere)",
+      "category": "gaa-sport",
+      "depth": 3,
+      "what": "On 9 December 2018 St Columba's of Mullinalaghta, a half-parish of a few hundred people, beat Dublin giants Kilmacud Crokes 1-8 to 1-6 in Tullamore, becoming the first Longford club to win the Leinster senior football title.",
+      "when": "Year-round",
+      "practical": "Tell it kindly if you live in Stillorgan.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [],
+      "verdict": "corrected",
+      "vnote": "Confirmed from verifier's knowledge, not search; date, score and venue added. Depth lowered from 5: it was national news."
+    },
+    {
+      "title": "Saw St Manchan's Shrine in its own parish church at Boher",
+      "county": "Offaly",
+      "place": "St Manchan's Church, Boher, near Ballycumber",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "A 12th-century reliquary holding the bones of a 7th-century saint, kept not in a museum but in a country church. It was stolen in June 2012 and recovered next day. Harry Clarke Studio windows from 1930 show the shrine.",
+      "when": "Year-round, church hours",
+      "practical": "Free. The shrine came back to the church in a secure case after the theft. Ring the parish before a long drive, and keep it quiet inside.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://pilgrimagemedievalireland.com/2016/07/30/the-hidden-treasures-of-co-offaly-st-manchans-church-at-boher-ballycumber/",
+        "https://roaringwaterjournal.com/tag/boher/",
+        "https://www.irishexaminer.com/news/arid-20263733.html"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Back at Boher by 2016 per the cited blog; display in 2026 was not checked."
+    },
+    {
+      "title": "Walked the togher from St Manchan's Well to St Mella's Cell",
+      "county": "Offaly",
+      "place": "Lemanaghan, between Ferbane and Ballycumber",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "Manchan's 7th-century monastery stood on a dry island in the bog. A ruined church, a holy well and a stone causeway to the tiny oratory of his mother, Mella, survive. Local tradition, honouring the saint's miraculous cow, is never to sell milk.",
+      "when": "Year-round; the saint's day is 24 January",
+      "practical": "Free, open fields, usually wet. Add nothing synthetic to the tree at the well.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://roaringwaterjournal.com/tag/harry-clarke-st-manchan/",
+        "https://pilgrimagemedievalireland.com/2016/07/30/the-hidden-treasures-of-co-offaly-st-manchans-church-at-boher-ballycumber/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Causeway, milk custom and 24 January feast confirmed from verifier's knowledge, not by search."
+    },
+    {
+      "title": "Rang ahead and was shown round Leap Castle by its owner",
+      "county": "Offaly",
+      "place": "Leap Castle, between Birr and Roscrea",
+      "category": "oddity",
+      "depth": 3,
+      "what": "A tower house with a \"Bloody Chapel\", sold as Ireland's most haunted castle. Since 1991 it has been the private home of Seán Ryan, who shows visitors round himself, so every visit is by his leave.",
+      "when": "By arrangement (the castle's site listed Monday to Saturday, 10am to 5pm in 2026)",
+      "practical": "A private home: phone or email first. Small admission or donation; figures differ by source. \"Most haunted\" is a marketing title, not a measurement.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://irelandwide.com/leap-castle-guide/",
+        "https://en.wikipedia.org/wiki/Leap_Castle",
+        "https://www.go-to-ireland.com/what-to-see/leap-castle/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Visits depend on the owner; hours and donation differ by source, so contact first."
+    },
+    {
+      "title": "Did the rounds at Seir Kieran on 5 March",
+      "county": "Offaly",
+      "place": "Seir Kieran (Clareen), about 8km east of Birr",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "St Ciarán of Saighir is honoured on his feast: after Mass people walk to the holy well, the rag-hung whitethorn bush by the road and the old monastic graveyard, saying a decade of the rosary at each stop.",
+      "when": "5 March",
+      "practical": "Living devotion: follow the crowd and the prayers. The bush stands at the roadside, so mind traffic. Leave only natural-fibre offerings, or none.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [
+        "https://offaly.ie/app/uploads/Council/Council_Services_A-Z/Heritage_Conservation/Seir_Kieran_panel.pdf",
+        "https://archaeology.ie/node/393",
+        "https://irelandsholywells.blogspot.com/2012/10"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Pattern described on Offaly County Council's heritage panel; no report of the 2026 day was sought."
+    },
+    {
+      "title": "Watched the Vintage Parade roll through Georgian Birr",
+      "county": "Offaly",
+      "place": "Birr",
+      "category": "festival-fair",
+      "depth": 3,
+      "what": "For over half a century Birr has spent a week each August looking backwards: a parade of vintage vehicles and period dress through its Georgian streets, an antiques fair, street theatre, fireworks and an arts festival grown around them.",
+      "when": "Early August (2026: 31 July to 8 August)",
+      "practical": "Most street events are free. The parade is traditionally on the opening Sunday; check the programme. Book beds early, Birr is small.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.discoverireland.ie/offaly/birr-vintage-week-arts-festival-2026",
+        "https://banagher.ie/birr-vintage-week-arts-festival/",
+        "https://www.offalyexpress.ie/news/midland-tribune/1864190/huge-crowds-attend-birr-s-57th-annual-vintage-week-parade.html"
+      ],
+      "verdict": "confirmed",
+      "vnote": "One listing gave 7 August as the 2026 end date; the parade day was not confirmed."
+    },
+    {
+      "title": "Stood under the Leviathan and found I-LOFAR behind it",
+      "county": "Offaly",
+      "place": "Birr Castle Demesne, Birr",
+      "category": "oddity",
+      "depth": 2,
+      "what": "The Earl of Rosse's giant reflector was the largest telescope on Earth from 1845 to 1917. In the same demesne stands I-LOFAR, the Irish station of a Europe-wide radio telescope, so Birr has done world-class astronomy twice.",
+      "when": "Demesne open year-round",
+      "practical": "Paid entry to the demesne. I-LOFAR has no regular public tour schedule; the antenna field is visible from the garden paths beyond the Leviathan.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leviathan_of_Parsonstown",
+        "https://www.irishtimes.com/news/science/a-new-age-of-radio-astronomy-at-birr-castle-1.3294360",
+        "https://www.tcd.ie/research/start/ilofar.php"
+      ],
+      "verdict": "confirmed",
+      "vnote": ""
+    },
+    {
+      "title": "Found the pyramid in Kinnitty churchyard",
+      "county": "Offaly",
+      "place": "Church of Ireland graveyard, Kinnitty",
+      "category": "oddity",
+      "depth": 3,
+      "what": "The Bernards of Kinnitty Castle built themselves a 30-foot stone pyramid as a family mausoleum in the early 1830s. Six of them are inside, the last buried in the early 1900s. It hides behind the village church at the foot of the Slieve Blooms.",
+      "when": "Year-round",
+      "practical": "Free. Walk up the steps through the graveyard behind the church; they can be slippery. It is a tomb in a graveyard, so no climbing.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [
+        "https://www.visitoffaly.ie/offalys-hidden-gems/",
+        "https://offalylibrariesblog.wordpress.com/2020/06/05/hidden-gems-in-co-offaly/",
+        "https://xyuandbeyond.com/things-to-do-in-county-offaly/"
+      ],
+      "verdict": "corrected",
+      "vnote": "Build date (1830 or 1834) and last-burial year vary by source, so both are softened."
+    },
+    {
+      "title": "Found the Boleyn cousins' gravestone at Clonony Castle",
+      "county": "Offaly",
+      "place": "Clonony Castle, between Cloghan and Shannon Harbour",
+      "category": "hard-history",
+      "depth": 4,
+      "what": "A Tudor tower house that passed through Henry VIII to Thomas Boleyn, Anne's father. A slab in the grounds marks Elizabeth and Mary Boleyn, second cousins of Elizabeth I, who lived out their days here.",
+      "when": "Reported open by appointment, May to September",
+      "practical": "Privately owned: contact the castle before visiting and expect a small fee (€5 to €10 reported).",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.travelextra.ie/castles-in-irelands-county-offaly/",
+        "https://trips.ie/county-offaly/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Gravestone and its inscription confirmed from verifier's knowledge; 2026 opening arrangements were not checked."
+    },
+    {
+      "title": "Climbed Croghan Hill, the old volcano above the bog",
+      "county": "Offaly",
+      "place": "Croghan Hill, north Offaly, near Rhode",
+      "category": "landscape-walk",
+      "depth": 4,
+      "what": "An extinct volcano of 234m rising straight out of the Bog of Allen, with a probable Bronze Age mound on top and a St Brigid tradition. Old Croghan Man, the Iron Age bog body, was found nearby in 2003.",
+      "when": "Year-round",
+      "practical": "Short, steep walk over grazed land: boots, closed gates, no dogs among stock. See Old Croghan Man himself in the National Museum on Kildare Street first.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.visitoffaly.ie/offalys-hidden-gems/",
+        "https://www.irishamericanmom.com/county-offaly-the-heart-of-ireland/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Access is over private grazing; arrangements were not checked."
+    },
+    {
+      "title": "Walked the Grand Canal's last stretch into the Shannon",
+      "county": "Offaly",
+      "place": "Shannon Harbour, near Banagher",
+      "category": "landscape-walk",
+      "depth": 4,
+      "what": "The Grand Canal from Dublin ends here, dropping through its final locks into the Shannon. A roofless canal hotel, old warehouses and a line of lived-in barges show both the canal age and the boat people who never left.",
+      "when": "Year-round; boats gather in summer",
+      "practical": "Free towpath walk; keep clear of moorings, which are people's homes.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://destinationirelandguide.ie/features/off-the-beaten-track-in-irelands-county-offaly/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Ruined canal hotel and the summer boat rally confirmed from verifier's knowledge, not by search."
+    },
+    {
+      "title": "Got muck on your boots at the Ploughing and watched actual ploughing",
+      "county": "Offaly",
+      "place": "Screggan, Tullamore (2025 and 2026 site; the venue moves)",
+      "category": "festival-fair",
+      "depth": 2,
+      "what": "Three days when rural Ireland assembles in one field. The test of depth is walking past the trade stands to the plots and watching a horse or vintage class plough. The 95th championships ran at Screggan in 2026.",
+      "when": "Mid-September, Tuesday to Thursday (2026: 15 to 17 September)",
+      "practical": "Wellies, an online ticket, an early start for traffic. The site moves: 2027 is reported for Rathangan, Co Kildare, so check npa.ie.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.npa.ie/2025/10/95th-national-ploughing-championships-to-return-to-screggan-tullamore-in-2026/",
+        "https://www.irishexaminer.com/farming/arid-41719242.html",
+        "https://en.wikipedia.org/wiki/National_Ploughing_Championships"
+      ],
+      "verdict": "confirmed",
+      "vnote": "County is the 2025-26 host. The 2027 move to Rathangan, Co Kildare is from another researcher's search summary and is unconfirmed."
+    },
+    {
+      "title": "Went to Clonmacnoise for St Ciarán's pattern, not the coach stop",
+      "county": "Offaly",
+      "place": "Clonmacnoise, on the Shannon near Shannonbridge",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Everyone photographs the round towers. Fewer know the monastic city still draws a pilgrimage: St Ciarán's feast is 9 September, with an open-air pattern Mass on a Sunday close to it, where Pope John Paul II prayed in 1979.",
+      "when": "A Sunday around 9 September; confirm each year",
+      "practical": "Paid OPW site; check pattern-day arrangements with the OPW or the parish. A visitor centre redevelopment contract has been signed: expect works or changed access.",
+      "origin": "brief-hint",
+      "confidence": "low",
+      "sources": [
+        "https://www.gov.ie/en/office-of-public-works/press-releases/minister-moran-welcomes-contract-signing-for-major-eu-just-transition-redevelopment-project-at-clonmacnoise-visitor-centre"
+      ],
+      "verdict": "unverified",
+      "vnote": "Feast day is certain; the pattern Sunday and its 2026 format were not verified, nor the effect of redevelopment works."
+    },
+    {
+      "title": "Climbed the Rock of Dunamase and know who wrecked it",
+      "county": "Laois",
+      "place": "Rock of Dunamase, east of Portlaoise off the N80",
+      "category": "hard-history",
+      "depth": 2,
+      "what": "A limestone crag with a shattered castle on top: raided by Vikings, part of the dowry Aoife brought Strongbow, rebuilt by William Marshal and blown apart by Cromwellian troops in 1650. No ticket desk, just the ruin.",
+      "when": "Year-round, open access",
+      "practical": "Free. Small car park by the church below. Uneven ground and unguarded drops; keep off the wall-tops.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's knowledge only; no search was possible (shared budget exhausted)."
+    },
+    {
+      "title": "Found the bearded faces on Timahoe round tower's doorway",
+      "county": "Laois",
+      "place": "Timahoe village",
+      "category": "ancient-sacred",
+      "depth": 3,
+      "what": "A 12th-century round tower about 30m tall whose raised doorway has the richest Romanesque carving on any Irish round tower, including small bearded heads with interlaced hair. It stands beside a stream on the site of St Mochua's monastery.",
+      "when": "Year-round",
+      "practical": "Free, over a footbridge from the village green. Bring binoculars; the door is well above head height and the tower is shut.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's knowledge only; no search was possible (shared budget exhausted)."
+    },
+    {
+      "title": "Walked Abbeyleix Bog, then had a pint in Morrissey's",
+      "county": "Laois",
+      "place": "Abbeyleix",
+      "category": "pub-social",
+      "depth": 3,
+      "what": "Morrissey's is an 18th-century grocery-pub with its shop shelves, tea tins and stove intact. Down the road is a raised bog that townspeople physically stopped Bord na Móna from draining in 2000 and now manage themselves.",
+      "when": "Year-round",
+      "practical": "Bog walk is free; stay on the boardwalk and tracks. Check Morrissey's opening hours before promising anyone a pint.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Bog history and the pub's character confirmed from verifier's knowledge; Morrissey's current trading was not checked by search."
+    },
+    {
+      "title": "Found Lutyens's sunken garden behind a school in Ballinakill",
+      "county": "Laois",
+      "place": "Heywood Gardens, Ballinakill",
+      "category": "literature-arts",
+      "depth": 3,
+      "what": "Edwin Lutyens laid out formal gardens here in the early 1900s: an oval sunken pool garden, a pavilion, a pleached lime walk and views framed through round openings in a wall. The big house burned in 1950; a school replaced it.",
+      "when": "Year-round, daylight hours",
+      "practical": "OPW site, free. You enter through the grounds of a working school, so drive slowly and avoid drop-off times.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's knowledge only; no search was possible (shared budget exhausted)."
+    },
+    {
+      "title": "Walked the dormitories of Donaghmore Workhouse",
+      "county": "Laois",
+      "place": "Donaghmore Workhouse and Agricultural Museum, near Rathdowney",
+      "category": "hard-history",
+      "depth": 4,
+      "what": "One of the few Irish workhouses you can still walk through much as built, opened in 1853 in the Famine's aftermath and later reused as a co-operative creamery. A local committee runs it as a museum of pauper life and farming.",
+      "when": "Limited hours, reported as weekdays with some summer weekends; confirm by phone",
+      "practical": "Phone before travelling; opening times and admission are unconfirmed. A place of real suffering, so go with that in mind.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "unverified",
+      "vnote": "History confirmed from verifier's knowledge; whether and when the museum is open in 2026 was not checked."
+    },
+    {
+      "title": "Judged the scarecrows in Durrow at the All-Ireland championships",
+      "county": "Laois",
+      "place": "Durrow, Co. Laois",
+      "category": "festival-fair",
+      "depth": 3,
+      "what": "Each summer the village fills with hundreds of home-made scarecrows, topical, political and daft, competing in the All-Ireland Scarecrow Championships. A small-town festival that grew a national following through silliness and local graft.",
+      "when": "Around late July and the August bank holiday; confirm each year",
+      "practical": "This is Durrow in Laois, not the monastic Durrow in Offaly. Past years had a small entry charge. Confirm dates before travelling.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "unverified",
+      "vnote": "Well-established festival, but no evidence of a 2025 or 2026 edition was obtained; no search was possible."
+    },
+    {
+      "title": "Went to Stradbally for the steam rally, not Electric Picnic",
+      "county": "Laois",
+      "place": "Stradbally Hall estate, Stradbally",
+      "category": "festival-fair",
+      "depth": 4,
+      "what": "Decades before Electric Picnic borrowed the same fields, the Irish Steam Preservation Society was filling the Cosby estate with traction engines every August bank holiday. A narrow-gauge woodland railway runs in the grounds on bank holiday weekends.",
+      "when": "August bank holiday weekend; confirm dates each year",
+      "practical": "Bring cash, boots and ear protection for small children. Check the society's pages for dates and prices.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "unverified",
+      "vnote": "Rally dates from the 1960s, but no evidence of a 2025 or 2026 edition was obtained; no search was possible."
+    },
+    {
+      "title": "Stopped at St Fintan's money tree at Clonenagh, hammer left at home",
+      "county": "Laois",
+      "place": "Clonenagh, on the old Dublin to Limerick road between Mountrath and Castletown",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "A roadside sycamore at St Fintan's monastic site whose water-filled fork was treated as a holy well. So many coins were hammered into the bark for luck that the tree sickened and fell in the 1990s; shoots have regrown.",
+      "when": "Year-round",
+      "practical": "Do not hammer coins into it; that is what killed the original. Busy road, small lay-by.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's knowledge only; no search was possible (shared budget exhausted)."
+    },
+    {
+      "title": "Read the prayer for a Leinster king on Killeshin's doorway",
+      "county": "Laois",
+      "place": "Killeshin church ruin, about 5km west of Carlow town",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "A ruined 12th-century church with one of Ireland's finest Romanesque doorways: four carved orders, human heads on the capitals, and a worn inscription asking a prayer for Diarmait, king of Leinster. It is in Laois, though everyone approaches from Carlow.",
+      "when": "Year-round",
+      "practical": "Free roadside graveyard. Look, do not touch: the carving is soft and wearing away.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's knowledge only; no search was possible (shared budget exhausted)."
+    },
+    {
+      "title": "Saw Mountmellick Work in the Quaker town that invented it",
+      "county": "Laois",
+      "place": "Mountmellick Museum, Mountmellick",
+      "category": "craft-work",
+      "depth": 4,
+      "what": "White-on-white embroidery, heavy cotton thread on cotton satin in bramble, oak and fern patterns, devised in this Quaker industrial town around 1825 to give women an income. The town museum shows antique pieces, and local stitchers still teach it.",
+      "when": "Museum reported open on weekdays; confirm by phone",
+      "practical": "Small admission in past years. Opening hours are unconfirmed, so phone first. Ask about classes if you sew.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "unverified",
+      "vnote": "Craft history confirmed from verifier's knowledge; the museum's 2026 opening was not checked."
+    },
+    {
+      "title": "Crossed the Great Heath, where sheep share the fairways",
+      "county": "Laois",
+      "place": "The Heath, north-east of Portlaoise",
+      "category": "landscape-walk",
+      "depth": 4,
+      "what": "The Great Heath of Maryborough is a rare surviving lowland commonage: several hundred acres with old grazing rights, prehistoric ring barrows, and a long-established golf club whose fairways are still shared with the commoners' sheep.",
+      "when": "Year-round",
+      "practical": "Open common, but golf is in play: watch for balls, give way to golfers, keep dogs on leads near sheep.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "corrected",
+      "vnote": "\"Victorian-era\" softened: the golf club's founding date was not verified. Rest confirmed from verifier's knowledge."
+    },
+    {
+      "title": "Had a pint in Sean's Bar and inspected the wattle wall",
+      "county": "Westmeath",
+      "place": "Sean's Bar, Main Street, Athlone",
+      "category": "pub-social",
+      "depth": 2,
+      "what": "A low, sawdust-floored pub beside the Shannon that dates itself to about AD 900 and holds a Guinness World Records listing as Ireland's oldest pub. A section of old wattle wall, found during renovations in 1970, is displayed inside.",
+      "when": "Year-round",
+      "practical": "West bank, beside the castle. \"Oldest pub\" rests on the wall find and the record listing; continuity is debated, so enjoy the claim rather than defend it.",
+      "origin": "verifier",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "added",
+      "vnote": "Brief hint the researcher could not reach. Added from verifier's knowledge; no search was possible (shared budget exhausted)."
+    },
+    {
+      "title": "Stood under the Jealous Wall at Belvedere and heard the Rochfort story",
+      "county": "Westmeath",
+      "place": "Belvedere House, Gardens and Park, Lough Ennell, near Mullingar",
+      "category": "oddity",
+      "depth": 2,
+      "what": "A sham Gothic ruin built around 1760 by Robert Rochfort, Earl of Belvedere, to block his view of his brother's grander house next door. He had already kept his wife confined for some thirty years over a suspected affair with another brother.",
+      "when": "Year-round; paid entry",
+      "practical": "Council-run estate with lakeside walks. Billed as Ireland's largest folly. Check opening hours in winter.",
+      "origin": "verifier",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "added",
+      "vnote": "Brief hint the researcher could not reach. Added from verifier's knowledge; no search was possible (shared budget exhausted)."
+    },
+    {
+      "title": "Stood in St Mel's Cathedral, rebuilt after the Christmas 2009 fire",
+      "county": "Longford",
+      "place": "St Mel's Cathedral, Longford town",
+      "category": "modern-life",
+      "depth": 3,
+      "what": "Longford's 19th-century cathedral was gutted by fire in the early hours of Christmas Day 2009. A five-year restoration reopened it for Christmas 2014, with its Harry Clarke Studio windows salvaged and restored. The rebuild is a point of county pride.",
+      "when": "Year-round, church hours",
+      "practical": "Free; a working cathedral, so avoid Mass times unless you are attending.",
+      "origin": "verifier",
+      "confidence": "high",
+      "sources": [],
+      "verdict": "added",
+      "vnote": "Brief hint the researcher could not reach. Added from verifier's knowledge; no search was possible (shared budget exhausted)."
+    },
+    {
+      "title": "Read the carved panels on Muiredach's Cross at Monasterboice",
+      "county": "Louth",
+      "place": "Monasterboice, north of Drogheda",
+      "category": "ancient-sacred",
+      "depth": 2,
+      "what": "An early monastic site with a round tower and two of Ireland's great high crosses: Muiredach's Cross, early 10th century, carved with biblical scenes up to the Last Judgment, and the West Cross, usually called the tallest in Ireland.",
+      "when": "Year-round, open access",
+      "practical": "Free, in a working graveyard just off the M1. Lock the car and leave nothing visible; do not touch the carving.",
+      "origin": "verifier",
+      "confidence": "high",
+      "sources": [],
+      "verdict": "added",
+      "vnote": "Essential Louth site missing from the notes. Added from verifier's knowledge; no search was possible (shared budget exhausted)."
+    },
+    {
+      "title": "Cycled Lough Boora, the cutaway bog turned sculpture park",
+      "county": "Offaly",
+      "place": "Lough Boora Discovery Park, near Kilcormac",
+      "category": "landscape-walk",
+      "depth": 3,
+      "what": "Bord na Móna's worked-out peat bog, flooded and rewilded into lakes, wetlands and cycle tracks, with large sculptures made from bog-railway and industrial salvage. A Mesolithic campsite found here in 1977 rewrote the story of early settlement in the midlands.",
+      "when": "Year-round, daylight",
+      "practical": "Free entry with a parking charge; bike hire at the visitor centre in season. Flat and exposed, so bring a windproof layer.",
+      "origin": "verifier",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "added",
+      "vnote": "The midlands' post-peat landscape was missing. Added from verifier's knowledge; no search was possible (shared budget exhausted)."
+    }
+  ],
+  "dropped": []
+}

@@ -1,0 +1,204 @@
+{
+  "job": "theme_everyday_rituals",
+  "items": [
+    {
+      "title": "Been asked to help dig a neighbour's grave",
+      "county": "All-island",
+      "place": "Rural parish graveyards, mainly in the west",
+      "category": "everyday-ritual",
+      "depth": 5,
+      "what": "In rural parishes four or five neighbours still dig the grave by hand as a last favour, while the family supplies food and drink. An Open University study calls it common but fading. Being asked means you count as a neighbour.",
+      "when": "Year-round, whenever a neighbour dies",
+      "practical": "Only at the family's invitation or through a neighbour's offer; never treat it as an experience to collect. Council-run city graveyards may not allow it.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.open.edu/openlearn/openlearn-ireland/ireland---places-culture-heritage/voluntary-gravedigging-the-west-ireland",
+        "https://www.boards.ie/discussion/comment/117670999",
+        "https://www.irishexaminer.com/maintopics/organisation-west-cork-funeral-directors-association_topic-3488033.html"
+      ],
+      "verdict": "added",
+      "vnote": "Forum posts report it alive in Tipperary and Kildare and barred in Limerick city. A Cork County Council bylaw to ban it was dropped, per search summary.",
+      "web": true
+    },
+    {
+      "title": "Turned and walked three steps with a passing funeral",
+      "county": "All-island",
+      "place": "Anywhere a funeral passes on foot",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Trí choiscéim na trócaire, the three steps of mercy: on meeting a funeral you turn and walk at least three steps with it instead of passing it by. Folklore collections record it, and a Kerry Way travel account describes passers-by turning to do it.",
+      "when": "Year-round",
+      "practical": "A quiet mark of respect for a stranger's funeral: no fuss, no photographs. If unsure, stop and stand still until it has passed.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://travelerstales.com/walking-kerry-way-2/",
+        "http://www.garrafrauns.com/stories-folklore/are-you-superstitious/",
+        "https://www.scribd.com/doc/51336356/Irish-Folk-Custom-and-Belief-by-Sean-O-Suilleabhain"
+      ],
+      "verdict": "added",
+      "vnote": "Well documented as a custom, but most sources use the past tense. How widely it survives today is unconfirmed.",
+      "web": true
+    },
+    {
+      "title": "Lined up in a GAA club guard of honour at a funeral",
+      "county": "All-island",
+      "place": "Outside the church or along the funeral route",
+      "category": "everyday-ritual",
+      "depth": 4,
+      "what": "When a club member dies the club turns out in its colours: members flank the church gate or the hearse, and the coffin may carry the club flag or a jersey. It is not only for players; committee stalwarts get one too.",
+      "when": "Year-round",
+      "practical": "You stand in one as a club member, so join the club first. Wear what the club asks, keep silent and keep the phone away.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.irishexaminer.com/sport/gaa/arid-30966216.html",
+        "https://www.echolive.ie/corknews/arid-41159395.html",
+        "https://www.irishtimes.com/ireland/2026/11/03/the-brightest-light-never-truly-fades-mourners-gather-for-ciara-mageeans-funeral/"
+      ],
+      "verdict": "added",
+      "vnote": "Press reports show it is current, including a Portaferry GAA guard of honour at a funeral in November 2026. No source explained its origins.",
+      "web": true
+    },
+    {
+      "title": "Said \"thanks\" to the bus driver on the way off",
+      "county": "All-island",
+      "place": "Any bus",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "Two separate lists of the unwritten rules of being Irish, in Evoke and the Irish Post, include thanking the driver as you get off the bus. Nobody tells newcomers. You notice that everyone ahead of you does it, then you do.",
+      "when": "Year-round",
+      "practical": "Say it as you step off. Brief and audible is enough; no speech required.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://evoke.ie/2021/08/28/life-style/are-you-even-irish-if-you-dont-follow-these-10-unwritten-rules",
+        "https://www.irishpost.com/life-style/12-unwritten-rules-irish-124526"
+      ],
+      "verdict": "added",
+      "vnote": "Both sources are light-hearted lists (Evoke's is from 2021). The same lists also name the minutes-long 'bye, bye, bye' phone sign-off.",
+      "web": true
+    },
+    {
+      "title": "Walked past a political party's bucket at a church gate collection",
+      "county": "All-island",
+      "place": "Outside a parish church after Mass",
+      "category": "modern-life",
+      "depth": 3,
+      "what": "Party branches still hold bucket collections at church gates after Mass, legal with a Garda permit under the 1962 Street and House to House Collections Act. Critics call it subtle pressure in small parishes; a bishop and Kerry County Council have asked for it to stop.",
+      "when": "Year-round, after weekend Masses",
+      "practical": "Giving is optional, and noticed. Genuine collectors carry a Garda permit; Laois and Kildare parishes warned of unauthorised bucket collectors in March 2026.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishexaminer.com/news/arid-20276475.html",
+        "https://irishcatholic.com/pressure-mounts-for-end-to-church-gate-collections",
+        "https://www.leinsterexpress.ie/news/local-news/2034761/bogus-collection-buckets-at-churches-prompts-warning-from-laois-gardai.html"
+      ],
+      "verdict": "added",
+      "vnote": "No national ban turned up, so the practice appears to continue. The articles on party collections were undated in the results.",
+      "web": true
+    },
+    {
+      "title": "Paused for the Angelus bongs before the six o'clock news",
+      "county": "All-island",
+      "place": "RTÉ One television and RTÉ Radio 1",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "A one-minute Catholic reflection, bells included, on RTÉ Radio 1 at noon and 6pm and on RTÉ One television at 6pm, in place since the broadcaster began. The television version dropped religious imagery over ten years ago. Calls to scrap it recur.",
+      "when": "Daily at noon (radio) and 6pm (radio and television)",
+      "practical": "A live argument about Church and State: a 2021 petition against it followed the Mother and Baby Homes report. Have a view, but hear the room first.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Angelus_(Irish_broadcast)",
+        "https://thejournal.ie/angleus-rte-broadcast-5325690-Jan2021",
+        "https://www.irishexaminer.com/lifestyle/people/arid-41725089.html"
+      ],
+      "verdict": "added",
+      "vnote": "RTÉ said in 2021 it had no plans to scrap it; no later change appeared. One poll cited: 68% keep, 21% go, date unclear.",
+      "web": true
+    },
+    {
+      "title": "Slipped the right amount of cash into a First Communion card",
+      "county": "All-island",
+      "place": "A neighbour's, colleague's or relative's Communion party",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "Communion season runs on cards with cash inside. An older mothers' survey put the usual card at €5 to €30; Ulster Bank surveys found children totalling about €570; An Post Money found 56% of adults give a niece or nephew €50 or more.",
+      "when": "Communion season, mostly spring; dates are set parish by parish",
+      "practical": "Cash in a card is the norm and the amount scales with closeness. Being invited is the tick. Do not ask the child for the total.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.echolive.ie/nationalnews/arid-41591329.html",
+        "https://www.her.ie/news/how-much-should-you-put-in-a-communion-card-what-the-experts-say-635804",
+        "https://www.irishtimes.com/news/ireland/irish-news/slight-dip-in-first-holy-communion-loot-but-children-spend-it-faster-1.3527030"
+      ],
+      "verdict": "added",
+      "vnote": "No 2026 survey was found. The figures come from different years, so treat them as rough guides.",
+      "web": true
+    },
+    {
+      "title": "Lit a candle in the window on Christmas Eve",
+      "county": "All-island",
+      "place": "Your own front window",
+      "category": "folklore-custom",
+      "depth": 3,
+      "what": "A candle goes in the window on Christmas Eve as a welcome for Mary and Joseph. By tradition the youngest child lights it, and some say only a Mary should put it out. The President places one in the Áras window for the diaspora.",
+      "when": "24 December, lit at nightfall",
+      "practical": "Use a safe holder or an electric candle, clear of curtains. Details vary by region, and the Penal-times origin story is popular rather than proven.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.southernstar.ie/christmas/candles-at-christmas-by-mary-mccarthy-4347161",
+        "https://www.irishcentral.com/roots/history/irish-christmas-traditions-history",
+        "https://www.irishamericanmom.com/a-candle-in-the-window-an-irish-christmas-tradition/"
+      ],
+      "verdict": "added",
+      "vnote": "Sources describe it as still practised in Ireland. The Irish name coinneal mhór na Nollag was not confirmed by results.",
+      "web": true
+    },
+    {
+      "title": "Waved a teenager off to the Debs, corsage and all",
+      "county": "All-island",
+      "place": "A family home, then a hotel reached by bus",
+      "category": "modern-life",
+      "depth": 3,
+      "what": "The Debs is the school-leavers' formal ball: dress or tux, a corsage traditionally given by the date, photos, a bus to the venue and home at dawn. The Irish Times ranks it with baptism, Communion and Confirmation as a rite of passage.",
+      "when": "Debs season, typically late summer to autumn; some schools hold a pre-Debs in January or February",
+      "practical": "You take part as a parent, relative or neighbour. Admire the outfit and take the photo. Do not ask what the night cost.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Debs_(ball)",
+        "https://www.irishtimes.com/news/education/debs-dicky-bows-and-decisions-the-trials-of-an-irish-mammy-1.2825162",
+        "https://thejournal.ie/readme/debs-ball-in-ireland-6446504-Aug2024"
+      ],
+      "verdict": "added",
+      "vnote": "Current as of a 2024 Journal piece. Main-season timing is my own knowledge; neighbours calling to see the dress was not confirmed by results.",
+      "web": true
+    },
+    {
+      "title": "Got post delivered with no house number, just a name and townland",
+      "county": "All-island",
+      "place": "Any rural address",
+      "category": "modern-life",
+      "depth": 3,
+      "what": "Over 35% of Irish addresses are non-unique: no house number or name, only a townland shared with the neighbours. Post arrives because the postman knows who lives where, forum posters say. Eircodes now give every house a code, yet An Post still asks for the townland.",
+      "when": "Year-round",
+      "practical": "Learn your Eircode and how your townland is spelt. Posters say vague addresses usually arrive, though one letter toured several cities first.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.gov.ie/en/policy-information/01f07-eircode",
+        "https://www.boards.ie/discussion/comment/96297803/",
+        "https://en.wikipedia.org/wiki/Postal_addresses_in_the_Republic_of_Ireland"
+      ],
+      "verdict": "added",
+      "vnote": "The 35% figure is from gov.ie. The postman lore is forum anecdote, not An Post policy; Republic only.",
+      "web": true
+    }
+  ]
+}

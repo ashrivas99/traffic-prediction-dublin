@@ -1,0 +1,204 @@
+{
+  "job": "geo_connacht",
+  "items": [
+    {
+      "title": "Sailed to uninhabited Caher Island for the 15 August pilgrimage Mass",
+      "county": "Mayo",
+      "place": "Caher Island, off Roonagh Quay (boats also from Inishturk)",
+      "category": "island-coast",
+      "depth": 5,
+      "what": "Once a year boats leave Roonagh, and Inishturk, for a deserted island tied to the Croagh Patrick pilgrimage. Pilgrims transfer into currachs to land, visit the holy well and hear Mass in the ruins of Teampall Phádraig.",
+      "when": "15 August, weather permitting (a Sunday in 2027 by the calendar).",
+      "practical": "No timetable found: ask the Roonagh ferry operators or Inishturk boatmen days ahead. Landing is by currach, with no shelter ashore. It is a pilgrimage: come as a guest.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.con-telegraph.ie/2024/08/13/pilgrimage-to-mayos-caher-island-this-thursday/",
+        "https://www.irishexaminer.com/lifestyle/arid-20240393.html",
+        "https://www.inishturkisland.com/caher"
+      ],
+      "verdict": "added",
+      "vnote": "Reported as going ahead in August 2024 (Connaught Telegraph). No 2026 or 2027 sailing details found. Was an unsearched lead in the existing research.",
+      "web": true
+    },
+    {
+      "title": "Went to the Brideswell Pattern on Garland Sunday",
+      "county": "Roscommon",
+      "place": "Brideswell, south Roscommon (Kiltoom and Cam parish)",
+      "category": "festival-fair",
+      "depth": 4,
+      "what": "A Roscommon village still keeps its pattern at St Brigid's well on Garland Sunday, the Sunday before Lughnasa: Pattern Mass, then a weekend of thoroughly local fun, from a GAA blitz to a memorial-cup soccer match. A pattern day that is still on the calendar.",
+      "when": "Last weekend of July: listed 24-26 July 2026 with Garland Sunday on 26 July; 25 July 2027 by the calendar.",
+      "practical": "Pattern Mass was at 12.30 on the Sunday in an earlier year; check the festival or parish for times. Go for the Mass and the well, not only the craic.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.visitroscommon.ie/roscommonfestivalandeventsjuly/",
+        "https://www.shannonside.ie/news/annual-pattern-festival-to-kick-off-in-brideswell-this-weekend-269236",
+        "https://en.wikipedia.org/wiki/Pattern_day"
+      ],
+      "verdict": "added",
+      "vnote": "Visit Roscommon listed the 2026 festival for 24-26 July; an older page gave 25-27 July. No 2026 Mass time found. Was an unsearched lead in the existing research.",
+      "web": true
+    },
+    {
+      "title": "Walked the stalls at Tubbercurry's Old Fair Day in August",
+      "county": "Sligo",
+      "place": "Tubbercurry town streets",
+      "category": "festival-fair",
+      "depth": 3,
+      "what": "A market-town fair day revived by locals in 1985, now the climax of a five-day festival: over a hundred stalls line the streets, with a funfair and nightly pub music. Fairs here are traced to a patent granted in 1750.",
+      "when": "Old Fair Day is the second Wednesday of August (11 August 2027 by the calendar), closing a five-day festival. 2025 ran 9-13 August.",
+      "practical": "Free entry by tradition. The streets fill and traders have been turned away at capacity, so arrive early and park outside the town centre.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://sligo.ie/tubbercurry-old-fair-day-festival-2025/",
+        "https://www.agriland.ie/farming-news/tubbercurry-old-fair-festival-returns/",
+        "https://interregeurope.eu/good-practices/tubbercurry-old-fair-day-festival"
+      ],
+      "verdict": "added",
+      "vnote": "2025 edition confirmed, marking 40 years since the 1985 revival. No 2026 report or 2027 dates found.",
+      "web": true
+    },
+    {
+      "title": "Borrowed the key to Kilmacduagh cathedral from the house across the road",
+      "county": "Galway",
+      "place": "Kilmacduagh monastic site, near Gort",
+      "category": "ancient-sacred",
+      "depth": 3,
+      "what": "A monastic site whose 34-metre round tower leans like Pisa's, more than half a metre off vertical. The buildings are kept locked: you knock on a neighbour's door and are handed the key, the old Irish way of minding a ruin.",
+      "when": "Year-round, daylight.",
+      "practical": "One guide names Tower View Guesthouse and a 5 euro deposit; others just say a neighbouring house. Bring the key back. Keep off graves and walls.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishstones.org/Place.aspx?i=12&p=561",
+        "https://fodors.fodors.com/world/europe/ireland/county-clare-galway-and-the-aran-islands/places/coole-park/things-to-do/sights",
+        "https://heritageireland.ie/unguided-sites/kilmacduagh-monastic-site/"
+      ],
+      "verdict": "added",
+      "vnote": "Key arrangement appears in several guides, none dated; the deposit comes from Fodor's alone. OPW lists it as an unguided site. Confirm on arrival.",
+      "web": true
+    },
+    {
+      "title": "Joined the 15 August pilgrimage to St Deirbhile's Well at Fallmore",
+      "county": "Mayo",
+      "place": "St Deirbhile's Church and Well, Fallmore, Mullet Peninsula",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "At the far end of the Mullet, a ruined 12th-century church and a holy well whose water is said to cure eye complaints. Legend says squeezing three times through the church window saves you from drowning. The well's annual pilgrimage is on 15 August.",
+      "when": "Year-round; pilgrimage to the well on 15 August.",
+      "practical": "The church is a fragile medieval ruin: knowing the window legend is enough, no need to test it. The well is living devotion, so leave offerings alone.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://museumsofmayo.com/ionad-deirbhle/saint-deirbhles-church.html",
+        "https://www.lonelyplanet.com/points-of-interest/st-deirbhile-s-church/1572483",
+        "https://en.wikipedia.com/wiki/St._Dairbhile%27s_Church"
+      ],
+      "verdict": "added",
+      "vnote": "Three sources agree on 15 August; no 2026 report found. The drowning legend is uncited folklore; a county survey gives the saint's feasts as 5 August and 26 October.",
+      "web": true
+    },
+    {
+      "title": "Found the stone sweathouse beside Parke's Castle on Lough Gill",
+      "county": "Leitrim",
+      "place": "Sweathouse beside Parke's Castle, Lough Gill shore",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Sweathouses are small beehive-shaped stone huts where country people sweated out their maladies: the home-grown Irish sauna. The Leitrim Sweathouse Project studies them and has hosted Heritage Week events at this one. Knowing what a sweathouse is at all marks you out.",
+      "when": "Year-round; the project's public events have fallen in National Heritage Week (mid-August).",
+      "practical": "Ask at Parke's Castle for the way. Most other sweathouses stand on private farmland: get permission first, and never light a fire in one.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/news/social-affairs/stories-of-the-sweathouse-a-beehive-shaped-bolthole-for-battling-maladies-1.4647674",
+        "https://www.heritageweek.ie/news/2022-county-winners",
+        "https://www.leitrim.ie/council/corporate-governance/committees-and-meetings/chief-executive-monthly-reports/7-chief-executive-monthly-management-report-july-2026.pdf"
+      ],
+      "verdict": "added",
+      "vnote": "Project still active per a July 2026 council report (podcast episodes). No 2026 sweathouse visit was listed, and open public access to this one is not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Walked the guided pilgrimage to St Brigid's Well at Greaghnafarna",
+      "county": "Leitrim",
+      "place": "St Brigid's Holy Well, Greaghnafarna",
+      "category": "ancient-sacred",
+      "depth": 5,
+      "what": "A free guided pilgrimage walk, about 2 km return, to a holy well in a Leitrim townland few outsiders could place on a map. Listed for National Heritage Week: a small local devotion that no guidebook carries, reached in the company of people who know it.",
+      "when": "Listed for 22 August 2026 (National Heritage Week). Watch heritageweek.ie listings for a 2027 date.",
+      "practical": "Free. Check the listing for meeting point and any booking. Expect rough ground: boots. A living devotion, so take your cue from the leader.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.heritageweek.ie/event-listings/leitrim-holy-well-pilgrimage",
+        "https://www.leitrim.ie/council/corporate-governance/committees-and-meetings/chief-executive-monthly-reports/7-chief-executive-monthly-management-report-july-2026.pdf"
+      ],
+      "verdict": "added",
+      "vnote": "2026 listing found; whether the walk repeats each year is not shown. Leitrim council's July 2026 report also mentions a holy wells talk with a guided walk.",
+      "web": true
+    },
+    {
+      "title": "Spent Garland Sunday at the Keash festival below Keshcorran",
+      "county": "Sligo",
+      "place": "Fr Kevin Brehony Memorial Park, Keash",
+      "category": "festival-fair",
+      "depth": 4,
+      "what": "Keash keeps Garland Sunday, the last Sunday of July and the old Lughnasa harvest gathering, with a weekend festival and a Sunday sports day in the village park below Keshcorran hill. Local notices have also advertised a run around the hill and conducted tours of the caves.",
+      "when": "Last Sunday of July (25 July 2027 by the calendar); the notices found show a Friday-to-Sunday programme.",
+      "practical": "Look for Keash and Culfadda parish notes in the Sligo Champion for the programme. The path up to the caves is steep and slippery when wet.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.pressreader.com/ireland/the-sligo-champion/20180724/282823601969983",
+        "https://www.irelandxo.com/node/40414",
+        "https://www.pressreader.com/ireland/the-sligo-champion/20170725/282900910654931"
+      ],
+      "verdict": "added",
+      "vnote": "Notices found date from 2014 to 2018; no 2026 programme was found. Confirm that it still runs before travelling.",
+      "web": true
+    },
+    {
+      "title": "Followed the mummers round Woodford's pubs on St Stephen's Day",
+      "county": "Galway",
+      "place": "Woodford village pubs and Tommy Larkin's GAA hall",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "The Woodford Mummers Féile: groups from around Ireland perform in the village pubs on 26 December, judged as they go, with formal competitions in the hall next day and prizes for step dancing, new songs and the funniest clown. East Galway's answer to the Dingle wren.",
+      "when": "26-27 December according to older sources; one report has the pub round starting at 4pm on the 26th. 2026 edition unconfirmed.",
+      "practical": "Confirm locally before driving to east Galway at Christmas. Small pubs fill fast. Watch and applaud; the mummers are performing, not posing for you.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.irishtimes.com/news/mummer-s-the-word-at-woodford-festival-1.227551",
+        "http://homepage.eircom.net/~amoran/Mummers.html",
+        "https://en.wikipedia.org/wiki/Woodford,_County_Galway"
+      ],
+      "verdict": "added",
+      "vnote": "Two searches found no 2025 or 2026 programme; every source is old. New Inn, also in Galway, had a separate mummers' festival reported in 2015.",
+      "web": true
+    },
+    {
+      "title": "Visited St Lassair's holy well at Kilronan on its pattern day",
+      "county": "Roscommon",
+      "place": "St Lassair's Well, Kilronan, near Keadue",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "A north Roscommon holy well that is still in use: a crowd gathers for the pattern-day Mass and some do the station on their own. Seventy years earlier, one account says, the pattern was the big day for Kilronan, Arigna and Glan.",
+      "when": "Year-round; the pattern-day Mass date was not found by search, so ask locally in Keadue.",
+      "practical": "A working place of prayer: leave offerings where they are and add nothing. Watch how local people make the round before copying it.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://megalithicireland.com/St Lassair's Holy Well, Kilronan.html",
+        "https://storyarchaeology.com/?p=576",
+        "https://mexlist.com/mcmanus/lasair.htm"
+      ],
+      "verdict": "added",
+      "vnote": "Sources are undated; one reports ample evidence of continued use. Pattern date not confirmed, nor the reputed backache cure of crawling under the stone slab.",
+      "web": true
+    }
+  ]
+}

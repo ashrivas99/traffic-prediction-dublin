@@ -1,0 +1,245 @@
+{
+ "batch": "a1",
+ "results": [
+  {
+   "pid": "theme_gaa_sport#14",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_gaa_sport#19",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_gaa_sport#7",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#42",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#46",
+   "searched": true,
+   "status": "confirmed",
+   "when": "",
+   "vnote": "2025 was ICC Belfast, with TG4 showing Steip Beo live on the Saturday; 2026 ran in Killarney, 28 October to 1 November. 2027 host not found.",
+   "fix": "No change required. Optionally add to place that 2026 was back in Killarney.",
+   "sources": [
+    "https://www.tg4.ie/en/information/press/press-releases/2025-2/tg4-brings-oireachtas-na-samhna-2025-from-belfast-to-audiences-worldwide/",
+    "https://www.irishtimes.com/gaeilge/sceal/2026/10/27/aird-na-ngael-ar-chill-airne/"
+   ]
+  },
+  {
+   "pid": "geo_northern_ireland#1",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_northern_ireland#4",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_northern_ireland#5",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_gaa_sport#4",
+   "searched": true,
+   "status": "corrected",
+   "when": "",
+   "vnote": "RTÉ, January 2026: GAA said preparatory work (site clearance, demolishing the old stand) would restart; funding gap remained. Nothing dated after January 2026 found, so current state unknown.",
+   "fix": "What: add that clearance and demolition of the old stand were due to restart in early 2026, with a phased build discussed; the ground may now be a works site, not simply locked gates.",
+   "sources": [
+    "https://www.rte.ie/sport/football/2026/0120/1554086-preparatory-work-to-begin-at-casement-pk-says-oneill",
+    "https://stadiumdb.com/news/2026/01/northern_ireland_casement_park_set_for_renovation_to_finally_begin_too_late_for_euro_2028"
+   ]
+  },
+  {
+   "pid": "theme_hard_history#35",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#37",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#39",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#19",
+   "searched": true,
+   "status": "corrected",
+   "when": "Final Sunday of Fleadh week, early evening (9 August in 2026); the 2027 Fleadh is 1 to 8 August in Belfast, so expect Sunday 8 August, but check the programme",
+   "vnote": "2026 senior céilí band final was Sunday 9 August, 5.30pm, Waterfront Hall/ICC Belfast; Lissadell won. Council confirms Belfast again 1 to 8 August 2027.",
+   "fix": "The final is on the closing Sunday, not Saturday. Place: 2026 venue was the Waterfront Hall (ICC Belfast), tickets £25; Belfast 2027 is confirmed by the council, dates 1 to 8 August.",
+   "sources": [
+    "https://www.waterfront.co.uk/what-s-on/senior-ce%C3%ADl%C3%AD-band-competition/",
+    "https://www.belfastcity.gov.uk/news/fleadh-cheoil-na-heireann-to-return-to-belfast-in"
+   ]
+  },
+  {
+   "pid": "theme_music_pubs#38",
+   "searched": true,
+   "status": "confirmed",
+   "when": "Most Saturday nights, with occasional Friday and Sunday sessions; ring ahead",
+   "vnote": "Tourism Ireland lists it at 40 Grange Road with sessions most Saturday nights; a concert was billed there on 5 December 2025. No later-dated evidence seen.",
+   "fix": "No change required. Sources give 1654 as the house's founding date; the fire around 2000 was not checked.",
+   "sources": [
+    "https://www.ireland.com/en-gb/myireland/attraction/4c1ac39b120d45a5b2f37cecae64fdaf/the-crosskeys-inn",
+    "https://cathalhaydenmusic.com/?p=2257"
+   ]
+  },
+  {
+   "pid": "theme_music_pubs#48",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_northern_ireland#33",
+   "searched": true,
+   "status": "corrected",
+   "when": "Mid-November, Thursday to Sunday; the 2026 edition was announced for 12 to 15 November. 2027 dates not found",
+   "vnote": "Piping Press (July 2026) reported the festival returning 12 to 15 November 2026 after a year's break, so there was no 2025 edition. 2027 dates not found.",
+   "fix": "What: soften 'each November', since 2025 was skipped; 2026 is listed as the 31st edition.",
+   "sources": [
+    "https://pipingpress.com/2026/07/07/clean-sweep-for-slot-at-all-irelands/",
+    "https://visitarmagh.com/william-kennedy-piping-festival/"
+   ]
+  },
+  {
+   "pid": "geo_northern_ireland#34",
+   "searched": true,
+   "status": "confirmed",
+   "when": "Clady Day is the last Saturday of July (25 July in 2026; 31 July in 2027 by that rule); other matches on summer evenings",
+   "vnote": "Visit Armagh gives the last Saturday of July at Markethill; Parades Commission listed an Ulster Drumming Association Lambeg parade there on 25 July 2026. No report of the day found.",
+   "fix": "No change required. Optional origin detail from Visit Armagh: began in the 19th century at a field at Clady Milltown, later moved to Markethill. Decibel and Hibernian claims not checked.",
+   "sources": [
+    "https://visitarmagh.com/?p=13806",
+    "https://www.paradescommission.org/viewparade.aspx?id=94769"
+   ]
+  },
+  {
+   "pid": "theme_music_pubs#24",
+   "searched": true,
+   "status": "corrected",
+   "when": "A long weekend in mid-November, Thursday to Sunday; the 2026 edition was announced for 12 to 15 November. 2027 dates not found",
+   "vnote": "Piping Press (July 2026) reported the festival returning 12 to 15 November 2026 after a year's break, so there was no 2025 edition. 2027 dates not found.",
+   "fix": "What: 'since 1994' holds but not unbroken; 2025 was skipped and 2026 is listed as the 31st edition.",
+   "sources": [
+    "https://pipingpress.com/2026/07/07/clean-sweep-for-slot-at-all-irelands/",
+    "https://visitarmagh.com/william-kennedy-piping-festival/"
+   ]
+  },
+  {
+   "pid": "theme_music_pubs#41",
+   "searched": true,
+   "status": "confirmed",
+   "when": "Summer evenings and Saturdays; Markethill's Clady Day is the last Saturday of July (25 July in 2026; 31 July in 2027 by that rule)",
+   "vnote": "Visit Armagh gives the last Saturday of July at Markethill; Parades Commission listed an Ulster Drumming Association Lambeg parade there on 25 July 2026. No report of the day found.",
+   "fix": "No change required. Optional origin detail from Visit Armagh: began in the 19th century at a field at Clady Milltown, later moved to Markethill. Decibel and Hibernian claims not checked.",
+   "sources": [
+    "https://visitarmagh.com/?p=13806",
+    "https://www.paradescommission.org/viewparade.aspx?id=94769"
+   ]
+  },
+  {
+   "pid": "geo_leinster_east#28",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_east#29",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_ulster_roi#34",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_ulster_roi#48",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#15",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  }
+ ]
+}

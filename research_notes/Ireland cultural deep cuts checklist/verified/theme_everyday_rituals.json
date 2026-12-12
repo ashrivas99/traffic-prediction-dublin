@@ -1,0 +1,1251 @@
+{
+  "segment": "theme_everyday_rituals",
+  "label": "everyday rituals, unwritten rules and lived moments (the blow-in integration test)",
+  "items": [
+    {
+      "title": "Sat with the family at a wake in the house",
+      "county": "All-island",
+      "place": "Anywhere (a private home)",
+      "category": "everyday-ritual",
+      "depth": 4,
+      "what": "The body is laid out at home. You go to the coffin first to pray or pause, then shake the family's hands, then take tea and sandwiches in the kitchen. Being expected at one means you belong.",
+      "when": "Year-round; the evening or two before the funeral",
+      "practical": "Go only if you knew the person or family. Obey \"house private\" in the notice. Keep it short unless pressed to stay.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.rip.ie/article.php?AID=32",
+        "https://www.rte.ie/brainstorm/2023/0118/1346067-ireland-death-rituals-funerals-wakes",
+        "https://oldmooresalmanac.com/?p=1302"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Timeless custom, confirmed from own knowledge. House wakes are commoner in rural areas and the North than in Dublin. Overlaps theme_food_drink 50."
+    },
+    {
+      "title": "Queued at a removal and said \"sorry for your trouble\"",
+      "county": "All-island",
+      "place": "Funeral home or church",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "The handshake line: you file past the family, shake every hand and say \"sorry for your trouble\" or \"sorry for your loss\". Funerals follow within days of a death and half the parish turns up.",
+      "when": "Year-round; times are in the death notice",
+      "practical": "\"Removal\" can mean the evening move to the church or the morning departure; \"reposing\" is the viewing. Follow the times in the notice.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.irishcentral.com/roots/Wake-decorum-What-to-do-at-an-Irish-wake-46111957.html",
+        "https://www.irishtimes.com/opinion/2026/09/13/rite-reason-he-was-only-88-there-is-a-cosy-familiarity-to-irish-funerals/",
+        "https://askaboutireland.ie/reading-room/history-heritage/folklore-of-ireland/folklore-in-ireland/the-life-cycle/death/death-in-ireland-today/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from own knowledge. The meaning of \"removal\" genuinely varies by region, so the practical note stays neutral."
+    },
+    {
+      "title": "Checked RIP.ie before the headlines",
+      "county": "All-island",
+      "place": "Anywhere (online and on local radio)",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "RIP.ie is where the country learns who died and when the funeral is. People check their home county by habit, and local radio still reads death notices on air. Since January 2025 funeral directors pay €100 plus VAT per notice.",
+      "when": "Year-round, daily",
+      "practical": "Free to read; condolences can be left online. Notices also carry funeral times, house-private requests and webcam links.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.rte.ie/news/2026/0202/1556400-rip-death-notices/",
+        "https://www.rte.ie/news/ireland/2025/0109/1489974-rip-death-notices/",
+        "https://www.meathchronicle.ie/2025/01/15/funeral-directors-adopt-a-wait-and-see-approach-to-new-e100-charge-for-death-notices-on-rip-ie/"
+      ],
+      "verdict": "corrected",
+      "vnote": "Dropped a February 2026 pricing statement that could not be re-checked. The €100 charge from January 2025 matches own knowledge."
+    },
+    {
+      "title": "Decoded a death notice and sent a Mass card",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "Notices are written in code. \"House private\" means do not call to the home. \"Family flowers only, donations in lieu\" means give to the named charity. The classic response is a Mass card, arranging a Mass to be said for the dead.",
+      "when": "Year-round",
+      "practical": "Mass cards come from a parish office, religious order or church shop. Non-Catholics can send a sympathy card or leave an online condolence.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://sendflowers.ie/guides/funeral-flowers/",
+        "https://sendflowers.ie/guides/condolence/"
+      ],
+      "verdict": "corrected",
+      "vnote": "Depth 4 to 3. Removed a florist-sourced tip about sending flowers a fortnight later; the notice codes are confirmed from own knowledge."
+    },
+    {
+      "title": "Went to a month's mind Mass",
+      "county": "All-island",
+      "place": "Parish church",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "A requiem Mass about a month after a death, sometimes followed by a meal. Mostly family and close friends attend, and the notice usually says \"all welcome\". Turning up shows you still remember after the funeral crowd has gone.",
+      "when": "Year-round; roughly a month after the death",
+      "practical": "Catholic rite; anyone may attend, but only practising Catholics take Communion. Date and time appear on RIP.ie or in the parish newsletter.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Month%27s_mind",
+        "https://rip.ie/practical-information/months-mind-guidelines-and-template-139"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Timeless custom, confirmed from own knowledge."
+    },
+    {
+      "title": "Stood at the family plot on Cemetery Sunday",
+      "county": "All-island",
+      "place": "Any parish graveyard (example: Rahoon Cemetery, Galway)",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Once a year each graveyard has its Mass and blessing of the graves. Families spend the days before scrubbing headstones and planting flowers, then stand at their own plot. People plan summer holidays around the date.",
+      "when": "June to September, one date per graveyard (Rahoon in Galway: 13 September in 2026)",
+      "practical": "Open to all. Stand back from family plots, never walk on graves, expect traffic. Dates are in parish newsletters, not on any national calendar.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cemetery_Sunday",
+        "https://irishcatholic.com/cemetery-masses-a-unique-part-of-irish-summer",
+        "https://www.galwaycity.ie/news/2025/rahoon-cemetery-cemetery-sunday-13th-september-2026-mass-at-12pm"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Weekday check passes: 13 September 2026 is a Sunday. Overlaps theme_calendar 40 and theme_ancient_sacred 65."
+    },
+    {
+      "title": "Put a name on the November dead list",
+      "county": "All-island",
+      "place": "Parish church",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "November is the month of remembering the dead. Parishes collect the names of your dead on a list or in envelopes and remember them at Masses all month, usually with a special Mass for those who died in the past year.",
+      "when": "November",
+      "practical": "A living devotion, not a show. An offering with the list is customary but optional. Attending a remembrance Mass for the year's dead also counts.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://dublindiocese.ie/?p=39087"
+      ],
+      "verdict": "corrected",
+      "vnote": "Dropped the Dublin diocese campaign name, which could not be re-checked; the custom itself is confirmed from own knowledge."
+    },
+    {
+      "title": "Watched a funeral on the parish webcam",
+      "county": "All-island",
+      "place": "Anywhere (online)",
+      "category": "modern-life",
+      "depth": 3,
+      "what": "Parish webcams, widespread since Covid, let emigrants and workmates watch funerals live; the death notice often carries the link. Cemetery Sunday Masses and blessings of the graves are streamed too.",
+      "when": "Year-round",
+      "practical": "Look for the link in the death notice or on the parish site. Leaving a condolence message online afterwards is the expected follow-up.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.galwaycity.ie/news/2025/rahoon-cemetery-cemetery-sunday-13th-september-2026-mass-at-12pm",
+        "https://www.pressreader.com/ireland/the-irish-mail-on-sunday/20200830/281582358018206"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from own knowledge; wording generalised from the single Rahoon example."
+    },
+    {
+      "title": "Heard \"I will, yeah\" and correctly understood no",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "Irish English runs on implication. \"I will, yeah\" is a refusal, \"we must go for a pint\" is not a plan, and \"I'll let you go\" means I am leaving. Newcomers interviewed in the Irish Times regularly remark on how indirect it is.",
+      "when": "Year-round",
+      "practical": "Tone carries the meaning. If you need a real answer, propose a day and a time and see whether it survives.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/tags/melanie-labor"
+      ],
+      "verdict": "corrected",
+      "vnote": "A verbatim Irish Times quote could not be re-checked, so it is paraphrased. The speech code itself is solid."
+    },
+    {
+      "title": "Took the tea on the third offer, then picked Barry's or Lyons",
+      "county": "All-island",
+      "place": "Anyone's kitchen",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "The polite dance is refuse, refuse, accept: taking tea on the first offer is forward and a flat no is not believed. Then comes the loyalty question: Cork's Barry's or Dublin-rooted Lyons?",
+      "when": "Year-round; every house call",
+      "practical": "Say how you take it and accept the biscuit. The triple refusal is half parody now (see Mrs Doyle), but a first no is still rarely treated as final.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishcentral.com/travel/moving-to-ireland/surprises-about-living-in-ireland"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from own knowledge; brand home cities added (Barry's Cork 1901, Lyons Dublin 1902)."
+    },
+    {
+      "title": "Answered \"what's the craic?\" without listing actual events",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "The greeting is not a request for information. Acceptable answers include \"not a bother\", \"divil a bit\" and \"any craic yourself?\". Listing what you actually did all week is the giveaway.",
+      "when": "Year-round",
+      "practical": "Also heard as \"what's the story?\" (Dublin), \"well?\" and \"how's the form?\". Regional versions differ; copy the locals around you.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/tags/guo-rujing"
+      ],
+      "verdict": "corrected",
+      "vnote": "Removed an attribution to a named Irish Times interviewee that could not be re-checked. The greeting code is confirmed from own knowledge."
+    },
+    {
+      "title": "Turned up on time and were the first one there",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "Stated times are opening bids: a party called for eight fills at half nine. Newcomers interviewed in the Irish Times remark on how relaxed people are about time. The tick is learning the local delay and adding it yourself.",
+      "when": "Year-round",
+      "practical": "Does not apply to funerals, Mass, match throw-ins, trains or work meetings, which start on time.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/tags/filip-klubicka"
+      ],
+      "verdict": "corrected",
+      "vnote": "A verbatim quote and arrival year could not be re-checked, so the Irish Times reference is paraphrased."
+    },
+    {
+      "title": "Said yes to \"sure, stay the night\" and it was meant",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "The flip side of the vague \"we must meet up\": concrete offers of a bed, a lift or a dinner are meant. Accepting, instead of politely booking a hotel, is how acquaintances become friends.",
+      "when": "Year-round",
+      "practical": "Refuse once for form, accept on the second ask, bring something for the house and strip the bed after.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/life-style/people/2023/10/21/brianna-parkins-lessons-ive-learned-from-living-in-ireland-for-five-years",
+        "https://www.irishtimes.com/tags/charlene-mathieson"
+      ],
+      "verdict": "corrected",
+      "vnote": "Dropped a specific claim about what one Irish Times column says, as it could not be re-checked; sources kept."
+    },
+    {
+      "title": "Answered a compliment with \"Thanks, Penneys\"",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "A compliment on clothes must be deflected by naming the shop and the price, ideally Penneys (Primark's original Irish name; first shop on Mary Street, Dublin, 1969). Just saying \"thank you\" is notions.",
+      "when": "Year-round",
+      "practical": "State the price for full marks: \"Penneys, a tenner.\"",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "1969 Mary Street origin confirmed from verifier's own knowledge; no web search was available."
+    },
+    {
+      "title": "Announced \"there's a grand stretch in the evenings\"",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "The annual remark, from about St Brigid's Day (1 February) on, that the evenings are getting longer. Saying it first, unironically, to a neighbour or shop assistant is the purest Irish small talk.",
+      "when": "February to April",
+      "practical": "The only acceptable reply is agreement. Companion lines: \"the evenings are closing in\" (September) and \"great drying out\" (any dry, windy day).",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's own knowledge; no web search was available."
+    },
+    {
+      "title": "Sang a party piece when the room called for one",
+      "county": "All-island",
+      "place": "House party, lock-in or wedding",
+      "category": "music-dance",
+      "depth": 4,
+      "what": "At a house party, lock-in or wedding the sing-song goes round and everyone is asked in turn. You need one song or recitation ready. The room hushes for each singer and shouts encouragement between verses.",
+      "when": "Year-round; late in the night",
+      "practical": "Refusing twice is modesty; a third refusal is taken as final. Never talk through someone else's song. Short is better than good.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's own knowledge; no web search was available."
+    },
+    {
+      "title": "Stood your round without being asked",
+      "county": "All-island",
+      "place": "Any pub",
+      "category": "pub-social",
+      "depth": 2,
+      "what": "In a group at the pub you buy in rounds, in turn, and everyone keeps silent count. Missing your round is remembered for years; leaving just before it is worse.",
+      "when": "Year-round",
+      "practical": "Opt out aloud at the start if you are not drinking or cannot afford it. Soft drinks and zero-alcohol pints count as part of the round.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's own knowledge; no web search was available."
+    },
+    {
+      "title": "Asked who left the immersion on",
+      "county": "All-island",
+      "place": "Any house with a hot press",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "The immersion is the electric element that heats the water cylinder, which lives in the hot press, the airing cupboard where towels go. Leaving it on is the cardinal household sin, and comedian Des Bishop built a famous routine on it.",
+      "when": "Year-round",
+      "practical": "Electricity is a dear way to heat water, hence the anxiety. Use the timer or the sink/bath switch. Heat pumps are slowly retiring the ritual.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.irishtimes.com/life-and-style/homes-and-property/using-two-bars-of-the-superser-was-like-holding-a-party-1.3407328",
+        "https://aprettyhappyhome.com/?p=30012",
+        "https://engineerfix.com/what-is-a-hot-press-in-ireland/"
+      ],
+      "verdict": "corrected",
+      "vnote": "Replaced an unverifiable Irish Times quotation with the well-known Des Bishop routine (verifier's own knowledge)."
+    },
+    {
+      "title": "Been shown into the good room",
+      "county": "All-island",
+      "place": "An older family home",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "The front parlour kept for visitors, the priest, the doctor and wakes, with the good china and nobody allowed to sit in it. If an older household steers you in there, you are company; the kitchen means family.",
+      "when": "Year-round",
+      "practical": "Mostly older and rural houses; open-plan living has thinned it out. Being moved to the kitchen is the promotion.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://lovetovisitireland.com/why-every-irish-home-had-a-room-that-nobody-was-allowed-to-sit-in/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from own knowledge; the single cited source is popular history, so treat the detail as colour."
+    },
+    {
+      "title": "Put a Child of Prague out before a wedding",
+      "county": "All-island",
+      "place": "The garden of the bride's or groom's home",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "The Infant of Prague statue goes outside the night before a wedding to secure a dry day: under a hedge, in the garden or facing out, versions differ. Some hold that a statue whose head broke off by accident works best.",
+      "when": "The eve of a wedding or any big outdoor day",
+      "practical": "Borrow a granny's statue and never behead one on purpose. A living folk devotion, so go easy on the mockery.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://rte.ie/brainstorm/2025/1221/1512414-child-of-prague-statue-ireland-weddings-weather-folklore/",
+        "https://pilgrimagemedievalireland.com/2013/11/10/irish-traditions-and-the-infant-of-prague",
+        "https://roaringwaterjournal.com/2015/10/04/infant-of-prague/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Timeless folk custom, confirmed from own knowledge."
+    },
+    {
+      "title": "Thawed out in front of a Superser",
+      "county": "All-island",
+      "place": "An older kitchen, rental or parish hall",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "The wheeled bottled-gas heater of Irish kitchens, bedsits and parish halls. The Irish Times recalled that lighting two bars \"was like holding a party\". Still found in older rural houses and cold rentals.",
+      "when": "Winter",
+      "practical": "Ventilate the room: bottled-gas heaters add damp and carry a carbon monoxide risk. A fading nostalgia item as homes are retrofitted.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/life-and-style/homes-and-property/using-two-bars-of-the-superser-was-like-holding-a-party-1.3407328"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Quote matches the Irish Times headline; the safety note is sound."
+    },
+    {
+      "title": "Mastered the pull-cord, the pump and the electric shower",
+      "county": "All-island",
+      "place": "Any Irish bathroom",
+      "category": "modern-life",
+      "depth": 2,
+      "what": "Irish plumbing is its own dialect: a pull-cord or isolator switch before the electric shower works, a pump that roars, separate hot and cold taps, a tank in the attic. A long boards.ie thread calls it \"an altered reality\".",
+      "when": "Year-round",
+      "practical": "In most houses only the kitchen cold tap is mains-fed drinking water; the rest comes from the attic tank. Switch the shower isolator off afterwards.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.boards.ie/discussion/2057168316/irish-plumbing-an-altered-reality",
+        "https://mybuildingsupplies.ie/blog/post/irish-hot-water-systems-explained-step-by-step-guide"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from own knowledge; drinking-water note widened from older houses to most houses."
+    },
+    {
+      "title": "Watched the Late Late Toy Show in new pyjamas",
+      "county": "All-island",
+      "place": "Your own sofa (RTÉ One)",
+      "category": "modern-life",
+      "depth": 2,
+      "what": "RTÉ's annual toy special, running since 1975, is the unofficial start of Christmas: children test toys, the host wears awful jumpers, adults cry. The 2026 show aired on Friday 4 December with a Back to the Future theme.",
+      "when": "A Friday in late November or early December, 9.35pm on RTÉ One and RTÉ Player",
+      "practical": "Studio tickets go by lottery and are near impossible. Watching at home with sweets is the real ritual; RTÉ Player streams it.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://about.rte.ie/2026/12/04/the-late-late-toy-show-goes-back-to-the-future/",
+        "https://www.rte.ie/lifestyle/living/2026/1127/1599972-everything-you-need-to-know-about-the-late-late-toy-show-2026/",
+        "https://en.wikipedia.org/wiki/The_Late_Late_Toy_Show"
+      ],
+      "verdict": "corrected",
+      "vnote": "Dropped the host tally. The 2026 date and theme rest on RTÉ's own URLs (4 December is a Friday), not re-searched. Overlaps theme_calendar 55."
+    },
+    {
+      "title": "Listened to Liveline and took a side",
+      "county": "All-island",
+      "place": "Anywhere (RTÉ Radio 1)",
+      "category": "modern-life",
+      "depth": 2,
+      "what": "RTÉ Radio 1's weekday phone-in where the nation gives out about everything. Joe Duffy presented his last show on 27 June 2025 after 37 years at RTÉ; Kilkenny man Kieran Cuddihy, formerly of Newstalk, took over in early 2026.",
+      "when": "Weekday afternoons after the lunchtime news, about 1.45pm to 3pm; check the RTÉ Radio 1 schedule",
+      "practical": "Listen live or on catch-up. Ringing in yourself is the black-belt version. \"Talk to Joe\" was the old catchphrase and people still say it.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.irishexaminer.com/news/arid-41721444.html?type=app",
+        "https://about.rte.ie/2025/05/08/joe-duffy-hangs-up-his-mic-on-liveline-as-he-confirms-joe-duffy-hangs-up-his-mic-on-liveline-as-he-confirms-retirement-from-rte-after-37-years",
+        "https://www.rte.ie/lifestyle/living/2025/1201/1546170-cuddihy-on-liveline-youve-got-to-embrace-the-spontaneity"
+      ],
+      "verdict": "corrected",
+      "vnote": "Depth 3 to 2; time slot added from own knowledge. Cuddihy's exact first broadcast date was not checked."
+    },
+    {
+      "title": "Watched Reeling in the Years for the year you landed",
+      "county": "All-island",
+      "place": "Anywhere (RTÉ One and RTÉ Player)",
+      "category": "modern-life",
+      "depth": 2,
+      "what": "RTÉ's archive series gives each year from 1962 to 2019 half an hour of news footage set to that year's hits, with captions instead of a narrator. The 2010s run first aired in April 2021. Watch your arrival year.",
+      "when": "Repeated on RTÉ One through the year",
+      "practical": "Arrived in 2020 or later? No 2020s series exists yet, so that tick is pending. Earlier decades are a fast course in shared memory.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.rte.ie/tv/programmes/1209275-reeling-in-the-years",
+        "https://about.rte.ie/2021/03/18/the-date-is-set-for-a-new-decade-of-reeling-in-the-years",
+        "https://www.thejournal.ie/reeling-in-the-years-new-series-5384781-Mar2021"
+      ],
+      "verdict": "corrected",
+      "vnote": "Removed an unverified ratings-record claim; added the 1962 to 2019 span from own knowledge."
+    },
+    {
+      "title": "Had an informed opinion on RTÉ skipping Eurovision",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "modern-life",
+      "depth": 2,
+      "what": "Ireland takes Eurovision personally, with seven wins, a joint record. But RTÉ neither entered nor broadcast the 2026 contest over Israel's participation, and showed a Father Ted repeat on final night instead.",
+      "when": "The contest is held in May; RTÉ's withdrawal was announced in December 2025. Check its position for each new contest.",
+      "practical": "Charged subject tied to Gaza; views differ, including among Irish fans. Listen before you joke. Spain, the Netherlands, Iceland and Slovenia also withdrew in 2026.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.rte.ie/entertainment/2025/1204/1547300-rte-to-boycott-eurovision-song-contest-over-israel",
+        "https://www.rte.ie/entertainment/2026/0512/1572865-eurovision-ireland/",
+        "https://www.irishexaminer.com/lifestyle/artsandculture/arid-41912257.html"
+      ],
+      "verdict": "corrected",
+      "vnote": "Depth 3 to 2. Researcher's source says RTÉ confirmed in September 2026 it will also skip 2027; not re-checked, so kept out of the item text."
+    },
+    {
+      "title": "Lived through a Leaving Cert results morning",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "modern-life",
+      "depth": 3,
+      "what": "The country stops for the Leaving: radio phone-ins, points anxiety, front-page photos of jumping students. In 2026 more than 60,000 students got results in late August, and CAO round one offers followed on Wednesday 26 August.",
+      "when": "Exams in June; results in the second half of August, CAO round one offers days later",
+      "practical": "You tick this through a neighbour's, colleague's or your own child. Ask \"how did they get on?\" and never ask for the points.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://thejournal.ie/leaving-cert-results-2026-7137391-Aug2026/",
+        "https://www.irishtimes.com/ireland/education/2026/08/26/cao-points-2026-live-updates-as-round-one-offers-to-be-released/",
+        "https://www.echolive.ie/nationalnews/arid-41899252.html"
+      ],
+      "verdict": "corrected",
+      "vnote": "Student total softened from \"more than 70,000\". Researcher gives results day as Friday 21 August 2026; plausible but not re-searched, so the text says late August."
+    },
+    {
+      "title": "Bought a sliced pan because a Status Red was coming",
+      "county": "All-island",
+      "place": "Your nearest supermarket",
+      "category": "modern-life",
+      "depth": 2,
+      "what": "When Met Éireann issues a red warning the country buys bread and milk. Before Storm Éowyn on 24 January 2025, a rare red wind warning covering every county, bread aisles were cleared while retailers pleaded for calm.",
+      "when": "Storm season, roughly autumn to early spring",
+      "practical": "Laugh at the bread but obey the warning: red means stay indoors, and Éowyn brought record winds and long power cuts.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.thejournal.ie/shoppers-panic-buy-bread-aisles-cleared-out-storm-eowyn-6603163-Jan2025/",
+        "https://www.rte.ie/brainstorm/2025/0124/945461-psychology-white-sliced-pan-panic-buying-weather-events",
+        "https://www.thejournal.ie/storm-eowyn-status-red-wind-warnings-6602452-Jan2025/"
+      ],
+      "verdict": "corrected",
+      "vnote": "\"First whole-country red warning since Ophelia\" was wrong: Storm Emma brought a nationwide red snow-ice warning in 2018. Reworded."
+    },
+    {
+      "title": "Deployed a Father Ted quote and got the next line back",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "literature-arts",
+      "depth": 2,
+      "what": "The 1990s Channel 4 sitcom is a shared national text: \"down with this sort of thing\", \"that would be an ecumenical matter\", \"small, far away\". RTÉ filled its Eurovision-final slot in May 2026 with a Father Ted repeat.",
+      "when": "Year-round; repeats are constant",
+      "practical": "Watch all three series first. Co-writer Graham Linehan is now a divisive figure; most people separate the show from him.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.rte.ie/entertainment/2026/0512/1572865-eurovision-ireland/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Quotes and series count confirmed from own knowledge; the May 2026 repeat rests on the RTÉ source."
+    },
+    {
+      "title": "Voted 1, 2, 3 down a ballot paper",
+      "county": "All-island",
+      "place": "Your local polling station",
+      "category": "modern-life",
+      "depth": 3,
+      "what": "Under PR-STV you rank candidates 1, 2, 3 and transfers decide the last seats. Any resident can vote in local elections; Dáil votes need Irish or British citizenship; presidential and referendum votes need Irish citizenship.",
+      "when": "Next local and European elections are due in 2029; other polls as called",
+      "practical": "Register well ahead at checktheregister.ie; polling stations are usually primary schools. EU citizens can also vote in European elections here.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://electoralcommission.ie/?p=9964",
+        "https://www.irishtimes.com/politics/2024/11/29/explainer-how-does-proportional-representation-work",
+        "https://thejournal.ie/european-and-local-elections-explainer-6393698-Jun2024"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Eligibility rules and the 2029 date confirmed from own knowledge of Irish electoral law; no web search was available."
+    },
+    {
+      "title": "Followed a count to the last transfer",
+      "county": "All-island",
+      "place": "A count centre, or RTÉ and local radio",
+      "category": "modern-life",
+      "depth": 4,
+      "what": "Votes are counted by hand and it can take days. Party tallymen lean over the barriers at the box-opening and predict the result before the first count. The 2026 by-elections in Dublin Central and Galway West were the latest outing.",
+      "when": "Typically from 9am the morning after polling day, for one to several days",
+      "practical": "Follow on RTÉ or local radio. Getting into a count centre usually needs a pass through a candidate, party or media; public access varies, so ask first.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/politics/2026/05/27/why-does-vote-counting-take-so-long-in-ireland/",
+        "https://www.rte.ie/brainstorm/2024/0608/1449257-ireland-election-votes-counting-proportional-representation",
+        "https://www.rte.ie/news/bye-election-2026/results/"
+      ],
+      "verdict": "corrected",
+      "vnote": "Removed exact count totals (nine and eleven) for the 2026 by-elections: not re-checked, and the researcher's turnout figures already conflicted."
+    },
+    {
+      "title": "Made the declaration at a citizenship ceremony",
+      "county": "Kerry",
+      "place": "INEC, Killarney (most ceremonies); some are held at the Convention Centre Dublin",
+      "category": "modern-life",
+      "depth": 4,
+      "what": "New citizens declare fidelity to the nation and loyalty to the State together, thousands at a time, and are citizens from that moment. Most recent ceremonies have been at Killarney's INEC, with others at the Convention Centre Dublin.",
+      "when": "Several times a year, by invitation once naturalisation is approved; 2026 ceremonies were listed for April, June and November–December",
+      "practical": "Invitation only, limited guests. Dates and venues are set late and can change, so book refundable travel. Certificates follow by post.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishimmigration.ie/upcoming-citizenship-ceremony-tuesday-14th-and-wednesday-15th-of-april-2026/",
+        "https://www.mrci.ie/2026/05/27/upcoming-irish-citizenship-ceremonies-22nd-23rd-june-2026/",
+        "https://rnlsolicitors.ie/citizenship-ceremonies-november-december-2026/"
+      ],
+      "verdict": "corrected",
+      "vnote": "Depth 5 to 4. Dropped unchecked claims (April 2026 cancellation, 4,000-plus crowd, venue of each date). Dublin venue added. Overlaps theme_hard_history 77."
+    },
+    {
+      "title": "Done a Tidy Towns litter pick in a hi-vis",
+      "county": "All-island",
+      "place": "Your own town, village or suburb",
+      "category": "modern-life",
+      "depth": 3,
+      "what": "The national competition, running since 1958, where volunteer committees weed, paint and plant for adjudicators' marks. Ballinahown, Co Westmeath won in 2026; Carrick-on-Shannon, Co Leitrim won in 2025.",
+      "when": "Volunteer work spring to autumn; results announced in autumn (24 October in 2025)",
+      "practical": "Most towns and many Dublin suburbs have a group. Turn up at a weekly clean-up; they supply the litter picker and vest.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.travelextra.ie/ballinahown-in-co-westmeath-named-2026-tidy-towns-champion/",
+        "https://www.irishexaminer.com/news/arid-41928230.html",
+        "https://www.irishtimes.com/ireland/2025/10/24/carrick-on-shannon-in-co-leitrim-named-tidy-towns-winner-for-2025"
+      ],
+      "verdict": "corrected",
+      "vnote": "Dropped \"68th year\" and \"936 entries\" (unchecked). Pages naming Abbeyleix are stale: it won in 2023. The 2026 winner rests on three press sources."
+    },
+    {
+      "title": "Got mucky at the Ploughing",
+      "county": "Offaly",
+      "place": "Screggan, near Tullamore (2025 and 2026 site)",
+      "category": "festival-fair",
+      "depth": 3,
+      "what": "The National Ploughing Championships: three days, a temporary town in a field, real ploughing contests at the edges and every politician in wellies. The 95th, at Screggan near Tullamore on 15–17 September 2026, drew a reported 243,000.",
+      "when": "Mid-September, Tuesday to Thursday; the site moves, so check npa.ie for the 2027 venue",
+      "practical": "Buy tickets ahead, wear wellies and allow hours for traffic. Find the actual ploughing plots for full marks.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.agriland.ie/farming-news/total-of-243000-attend-2026-national-ploughing-championships/",
+        "https://www.npa.ie/2025/10/95th-national-ploughing-championships-to-return-to-screggan-tullamore-in-2026/",
+        "https://www.irishexaminer.com/news/arid-41910997.html"
+      ],
+      "verdict": "corrected",
+      "vnote": "A 2027 move to Rathangan, Co Kildare came from a search summary only; removed pending npa.ie confirmation. Overlaps theme_calendar 47, geo_leinster_midlands 52."
+    },
+    {
+      "title": "Walked Darkness Into Light at 4.15am",
+      "county": "All-island",
+      "place": "Venues nationwide, ten or more around Dublin",
+      "category": "modern-life",
+      "depth": 2,
+      "what": "Pieta's 5km dawn walk for suicide prevention, begun in the Phoenix Park in 2009: whole towns in yellow T-shirts walking from dark into sunrise. The 2026 walk was on Saturday 9 May, with ten or more venues around Dublin.",
+      "when": "A Saturday in early May, 4.15am start",
+      "practical": "Register with Pieta. Many walk in memory of someone, so the mood is quiet and kind. Bring layers and a torch.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.nova.ie/darkness-into-light-10-locations-around-dublin-to-walk-for-suicide-prevention/",
+        "https://en.wikipedia.org/wiki/Darkness_into_Light",
+        "https://www.kilkennypeople.ie/news/home/376469/join-the-darkness-into-light-movement-in-kilkenny-and-inistioge.html"
+      ],
+      "verdict": "confirmed",
+      "vnote": "9 May 2026 is a Saturday and fits the usual pattern; 2009 Phoenix Park origin from own knowledge. Overlaps theme_calendar 21."
+    },
+    {
+      "title": "Been to a station Mass in a neighbour's kitchen",
+      "county": "All-island",
+      "place": "A private house in a rural parish; strongest in Munster and the west",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "Mass said in a family home for the townland, rotating house to house; the host paints everything, then feeds everyone. Commonly traced to Penal times. Fading as priest numbers fall, but Cloyne and Killaloe dioceses still describe the practice.",
+      "when": "Traditionally spring and autumn rounds; set parish by parish",
+      "practical": "You need an invitation, so this is earned through neighbours. Stay for the tea afterwards; leaving straight after Mass misses the point.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.killaloediocese.ie/wp-content/uploads/2026/10/The-tradition-of-the-station-mass.pdf",
+        "https://www.cloynediocese.ie/eucharist",
+        "https://www.farmersjournal.ie/life/features/margaret-leahy-stations-hang-sandwiches-and-shoe-the-donkey-781632"
+      ],
+      "verdict": "corrected",
+      "vnote": "County changed from Cork to All-island: the stations are a rural custom in several dioceses. Survival is uneven and no current count was found."
+    },
+    {
+      "title": "Footed turf on a bog until your back gave out",
+      "county": "All-island",
+      "place": "A family turf bank on a midlands or western bog (Offaly, Roscommon, Galway, Mayo, Kerry)",
+      "category": "craft-work",
+      "depth": 4,
+      "what": "Footing is standing cut sods on end against each other to dry, after cutting and turning; back-breaking family work. Households with turbary rights may still cut for their own use; retail and online sale has been banned since 2022.",
+      "when": "Cut in late spring; footing roughly May to July in dry spells",
+      "practical": "Invitation only onto a family's bank. Contested ground: bogs are carbon stores and cutting on protected raised bogs is illegal.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishexaminer.com/farming/arid-40936655.html",
+        "https://www.irishexaminer.com/news/spotlight/arid-41368042.html",
+        "https://www.yahoo.com/news/ireland-peat-bogs-climate-action-081201765.html"
+      ],
+      "verdict": "corrected",
+      "vnote": "County changed from Offaly to All-island; depth 5 to 4. Sale rule clarified from own knowledge: the 2022 rules ban retail and online sale, not own-use cutting."
+    },
+    {
+      "title": "Bought a GAA club lotto ticket and didn't win",
+      "county": "All-island",
+      "place": "Your local shop, pub or club page",
+      "category": "gaa-sport",
+      "depth": 3,
+      "what": "Clubs fund themselves with a weekly lotto: pick your numbers for a couple of euro and the jackpot rolls over, sometimes into five figures. Local papers print the results. The GAA also runs an annual National Club Draw.",
+      "when": "Weekly draws, year-round",
+      "practical": "Buy in the local shop or pub, from a member or online. No membership or knowledge of hurling required.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.westernpeople.ie/local-notes-the-eugene-mcloughlin-memorial-tractor-run-charlestown-presentation-of-cheques-_arid-77486.html",
+        "https://www.longfordleader.ie/news/gaa/1973764/longford-gaa-club-news.html",
+        "https://www.gaa.ie/article/st-mary-s-convoy-benefiting-from-national-club-draw"
+      ],
+      "verdict": "corrected",
+      "vnote": "Removed a specific Charlestown jackpot figure taken from a search summary; the custom itself is universal."
+    },
+    {
+      "title": "Sat on a team of four at a fundraising table quiz",
+      "county": "All-island",
+      "place": "A pub, clubhouse or parish hall",
+      "category": "pub-social",
+      "depth": 2,
+      "what": "The default Irish fundraiser: teams of four in a pub or hall, a quizmaster with a bad microphone and a raffle at half-time. Expect about €10 a head, or €40 a table.",
+      "when": "Year-round, busiest autumn to spring",
+      "practical": "Phones away or be shamed. Buy raffle tickets regardless; the money is the point. Expect one disputed answer.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://waterford-news.ie/community/local-notes-local-lotto-sympathies-riddle-of-the-week-sliabh-gcua-annual-running-club-news-and_arid-82107.html"
+      ],
+      "verdict": "corrected",
+      "vnote": "Depth 3 to 2: most residents have done one. The price is a typical example, not a listing."
+    },
+    {
+      "title": "Watched a tractor run crawl through the village",
+      "county": "All-island",
+      "place": "Rural towns and villages in every county; Mayo's local notes list several each December",
+      "category": "festival-fair",
+      "depth": 3,
+      "what": "Dozens of tractors, vintage or strung with fairy lights, drive a slow loop for charity while the parish waves. December brings Christmas-lights runs with Santa; summer brings vintage and memorial runs.",
+      "when": "Year-round; Christmas-lights runs in December, vintage and memorial runs in summer",
+      "practical": "Watch from a safe verge and put money in the bucket. Listed in local notes and on club social pages; check dates each year.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.westernpeople.ie/local-notes-lions-on-hand-to-lend-festive-support_arid-79901.html",
+        "https://www.westernpeople.ie/local-notes-swinford-active-retirement-enjoy-their-christmas-party-_arid-81506.html",
+        "https://www.westernpeople.ie/local-notes-the-eugene-mcloughlin-memorial-tractor-run-charlestown-presentation-of-cheques-_arid-77486.html"
+      ],
+      "verdict": "corrected",
+      "vnote": "County changed from Mayo to All-island; named 2025 Mayo runs came from search summaries and are generalised. Overlaps theme_gaa_sport 56."
+    },
+    {
+      "title": "Played 25 at a card drive for a turkey",
+      "county": "All-island",
+      "place": "Parish halls, clubhouses and pubs in rural parishes",
+      "category": "pub-social",
+      "depth": 4,
+      "what": "Twenty-Five and its cousin Forty-Five are the kitchen-table card games of rural Ireland. Parish halls run weekly drives, and before Christmas the prize is a turkey or ham. The five of trumps beats everything.",
+      "when": "Weekly, mostly autumn to spring; turkey drives in late November and December",
+      "practical": "Learn the trump order first (five, jack, ace of hearts). Charity drives tolerate beginners; serious tables do not. Small entry fee, cash.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishcentral.com/twenty-five-the-card-game-that-ruled-the-irish-kitchen-table",
+        "https://www.farmersjournal.ie/life/l2/folklore-the-prize-of-a-fattened-turkey-is-an-essential-part-of-tradition-894053",
+        "https://www.nenaghlive.ie/news/tipperary-community-notes-ballingarrythe-commons-to-borris-in-ossory-9361599"
+      ],
+      "verdict": "corrected",
+      "vnote": "County changed from Tipperary to All-island; dropped an unplaceable 22 December 2026 listing and the Upperchurch example. Depth 5 to 4. Overlaps theme_gaa_sport 61."
+    },
+    {
+      "title": "Turned out for a St Stephen's Day charity match or run",
+      "county": "All-island",
+      "place": "Your local GAA pitch, park or seafront",
+      "category": "gaa-sport",
+      "depth": 3,
+      "what": "26 December is St Stephen's Day here, rarely Boxing Day, and parishes shake off the dinner with a charity match, run or walk: married against singles, a club fun run or a GOAL Mile.",
+      "when": "26 December, late morning",
+      "practical": "Turn up and pay into the bucket. Both day names are heard in the North. Check local notes or the club's social pages for the time.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.westernpeople.ie/local-notes-swinford-active-retirement-enjoy-their-christmas-party-_arid-81506.html",
+        "https://www.westernpeople.ie/local-notes-kiltimagh-gaa-clubs-festive-charity-match-raises-3000_arid-6493.html",
+        "https://waterford-news.ie/community/local-notes-local-lotto-sympathies-riddle-of-the-week-sliabh-gcua-annual-running-club-news-and_arid-82107.html"
+      ],
+      "verdict": "corrected",
+      "vnote": "Named 2025 examples (Swinford, Dungarvan) came from search summaries and are generalised; GOAL Mile added from own knowledge."
+    },
+    {
+      "title": "Read your parish's local notes in the provincial paper",
+      "county": "All-island",
+      "place": "Your local weekly paper",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "Papers such as the Western People, Roscommon Herald and Waterford News & Star print parish-by-parish notes: lotto numbers, sympathies, quiz results, even a riddle of the week. Reading your own parish's column weekly means you live there now.",
+      "when": "Weekly",
+      "practical": "Buy the paper in the local shop or read online. Each parish has a correspondent who will take a notice for your own event.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://waterford-news.ie/community/local-notes-local-lotto-sympathies-riddle-of-the-week-sliabh-gcua-annual-running-club-news-and_arid-82107.html",
+        "https://www.westernpeople.ie/local-notes-performing-choirs-at-november-harmonies-event-in-ballintubber-abbey-_arid-79211.html",
+        "https://www.roscommonherald.ie/community/local-notes-christmas-switch-on-set-dancing-trad-session_arid-20333949.html"
+      ],
+      "verdict": "corrected",
+      "vnote": "Depth 4 to 3: you have to seek it out, but it is not rare. Mostly a provincial habit; Dublin has few equivalents."
+    },
+    {
+      "title": "Looked up your townland in the Dúchas Schools' Collection",
+      "county": "All-island",
+      "place": "Online at dúchas.ie",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "In 1937–39 schoolchildren in the 26 counties wrote down their elders' lore on wakes, cures, fairy forts and place names. The copybooks are digitised on dúchas.ie and browsable by school and place. Reading your own area's is the deepest local briefing going.",
+      "when": "Year-round",
+      "practical": "Free online. Many entries are in Irish and none cover Northern Ireland. Search by county, parish or school name.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [
+        "https://duchas.ie/en/cbes/4701689/4692817",
+        "https://www.duchas.ie/en/cbes/5044858/5044465"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Dates (1937–39) and 26-county scope confirmed from verifier's own knowledge."
+    },
+    {
+      "title": "Sat through a parish variety show or local panto",
+      "county": "All-island",
+      "place": "A parish or community hall",
+      "category": "literature-arts",
+      "depth": 3,
+      "what": "Winter in a parish hall: a variety show, panto or singers' night, with neighbours in costume and jokes about the county council. Roscommon Herald local notes list singers' nights and variety shows beside the set dancing.",
+      "when": "Mostly late autumn to early spring",
+      "practical": "Tickets from the local shop or at the door. The raffle is compulsory. The in-jokes need about three years' residence.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.roscommonherald.ie/community/local-notes-singers-night-variety-show-fitness-classes_arid-20333711.html",
+        "https://www.roscommonherald.ie/community/local-notes-christmas-switch-on-set-dancing-trad-session_arid-20333949.html"
+      ],
+      "verdict": "corrected",
+      "vnote": "Depth 4 to 3. Otherwise confirmed from own knowledge."
+    },
+    {
+      "title": "Queued for something free on Culture Night",
+      "county": "All-island",
+      "place": "Museums, studios and churches in most towns (example: the Butter Museum, Cork)",
+      "category": "festival-fair",
+      "depth": 2,
+      "what": "One Friday evening each September, museums, studios, churches and odd buildings across the country open late and free. It began in Dublin in 2006. Cork's Butter Museum has used the night for a session on the station Mass.",
+      "when": "A Friday evening in mid to late September; confirm the date each year",
+      "practical": "Free, but popular events book out online in advance. Pick two or three venues, not ten.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://thebuttermuseum.com/culture-night-at-the-butter-museum-the-station-mass/"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Annual event confirmed from own knowledge (2006 Dublin origin); the Butter Museum example rests on its own URL."
+    },
+    {
+      "title": "Bought Old Moore's Almanac for the predictions",
+      "county": "All-island",
+      "place": "Any newsagent",
+      "category": "oddity",
+      "depth": 3,
+      "what": "The yearly almanac sold in newsagents, with predictions, fair days and moon phases, tracing itself to Theophilus Moore in 1764. Still bought for kitchen tables and for the sport of checking last year's forecasts.",
+      "when": "New edition each autumn for the year ahead",
+      "practical": "A few euro in newsagents. The predictions are entertainment.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://oldmooresalmanac.com/?p=1302"
+      ],
+      "verdict": "corrected",
+      "vnote": "Depth 4 to 3. The 1764 founding claim is confirmed from own knowledge; removed an unverifiable aside about its website."
+    },
+    {
+      "title": "Lasted to the afters, day two and the Siege of Ennis",
+      "county": "All-island",
+      "place": "A hotel function room near the couple's home place",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "The wedding marathon: ceremony, a long hotel dinner with speeches, evening guests arriving for \"the afters\", a band then a DJ, a céilí dance such as the Siege of Ennis, late food, then a \"day two\" gathering.",
+      "when": "Year-round, busiest in summer and around Christmas",
+      "practical": "Invitation only. A card with cash is the usual gift. Treat the sequence as typical, not universal.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.rte.ie/lifestyle/living/2022/0324/1016985-7-wedding-traditions-the-good-the-bad-and-the-funny",
+        "https://weddingdates.ie/blog/wedding-traditions-and-superstitions"
+      ],
+      "verdict": "corrected",
+      "vnote": "Depth 4 to 3: most residents have been through one. Sequence confirmed from own knowledge."
+    },
+    {
+      "title": "Marked Nollaig na mBan on 6 January",
+      "county": "All-island",
+      "place": "Strongest in Cork and Kerry; now marked nationwide, including Dublin",
+      "category": "folklore-custom",
+      "depth": 3,
+      "what": "Women's Christmas: on 6 January the women who ran Christmas go out together while the men mind the house. Rooted in Cork and Kerry and traced to at least the late 1800s, it faded mid-century and has revived as a night for female friendship.",
+      "when": "6 January",
+      "practical": "Book early, especially in Cork, where restaurants fill. For men the tick is doing the housework that day, not gatecrashing the dinner.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [
+        "https://www.nationalgeographic.com/history/article/the-history-of-ireland-women-christmas-nollaig-na-mban",
+        "https://www.echolive.ie/corklives/arid-41768876.html",
+        "https://www.rte.ie/lifestyle/living/2026/0106/1549425-where-to-celebrate-nollaig-na-mban-this-festive-season"
+      ],
+      "verdict": "corrected",
+      "vnote": "County changed from Cork to All-island, with Cork and Kerry named as the stronghold. Overlaps theme_calendar 1 and geo_cork_kerry 23."
+    },
+    {
+      "title": "Braved Dublin on 8 December, the country shoppers' day",
+      "county": "Dublin",
+      "place": "Henry Street and Grafton Street",
+      "category": "folklore-custom",
+      "depth": 3,
+      "what": "The Feast of the Immaculate Conception, when Catholic schools closed, was the day country people came up to Dublin for the Christmas shopping. The surge has faded since Black Friday took over, but the folk memory survives.",
+      "when": "8 December",
+      "practical": "Counts only if you can explain it to another blow-in. \"Culchie\" is townspeople's word for country people: affectionate between friends, less so from strangers.",
+      "origin": "own-knowledge",
+      "confidence": "high",
+      "sources": [
+        "https://www.rte.ie/brainstorm/2025/1218/1265469-christmas-traditions-ireland-december-8th-margadh-mor-christmas-box-american-letter",
+        "https://jrnl.ie/2487444",
+        "https://thecity.ie/2015/12/10/is-december-8-still-a-bumper-shopping-day-in-dublin/"
+      ],
+      "verdict": "corrected",
+      "vnote": "Title reworded: \"Culchie Christmas\" could not be confirmed as a name in use; \"culchie shopping day\" is the familiar one. Dropped a 2015 survey figure."
+    },
+    {
+      "title": "Been handed a Christmas box by a shopkeeper",
+      "county": "All-island",
+      "place": "An independent shop, butcher or pub where you are a regular",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Shopkeepers once gave loyal customers a \"Christmas box\": a candle, a cake, a bottle. RTÉ Brainstorm lists it among older customs with the Margadh Mór and the American letter. It survives as a calendar, a drink on the house or something extra from the butcher.",
+      "when": "December",
+      "practical": "Earned by being a regular in an independent shop or pub; never ask for one.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.rte.ie/brainstorm/2025/1218/1265469-christmas-traditions-ireland-december-8th-margadh-mor-christmas-box-american-letter"
+      ],
+      "verdict": "corrected",
+      "vnote": "Depth 5 to 4. The historic custom is confirmed from own knowledge; its modern survival is anecdotal."
+    },
+    {
+      "title": "Jumped in the sea on Christmas morning",
+      "county": "Dublin",
+      "place": "Forty Foot, Sandycove (also Salthill in Galway, Myrtleville in Cork and many beaches)",
+      "category": "island-coast",
+      "depth": 2,
+      "what": "The Christmas Day swim: a shrieking dash into water of about 9 or 10 degrees before the dinner, often for charity. Year-round swimmers sniff at the once-a-year crowd, which is part of the fun.",
+      "when": "25 December, morning",
+      "practical": "Check conditions and local notices; cold-water shock is real. Go in slowly, never alone, and dress fast afterwards.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's own knowledge; no web search was available. Organised swims can be called off in storms. Overlaps theme_gaa_sport 50."
+    },
+    {
+      "title": "Survived the 12 Pubs of Christmas in a jumper",
+      "county": "All-island",
+      "place": "Any town with twelve pubs",
+      "category": "pub-social",
+      "depth": 2,
+      "what": "A December pub crawl: twelve pubs, one drink in each, Christmas jumpers and invented rules (no pointing, swap hands). Loved by twentysomethings, dreaded by bar staff.",
+      "when": "December weekends",
+      "practical": "Many pubs refuse 12 Pubs groups, so plan the route and behave. Water and food are not cheating.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's own knowledge; no web search was available."
+    },
+    {
+      "title": "Stood at Dublin Airport arrivals the week before Christmas",
+      "county": "Dublin",
+      "place": "Dublin Airport arrivals halls",
+      "category": "modern-life",
+      "depth": 3,
+      "what": "The emigrants come home: banners, parents in tears, children in Santa hats, and a television crew filming it for the news. Collecting someone here is the mirror image of the old \"American wake\" for those leaving.",
+      "when": "Roughly 19 to 24 December",
+      "practical": "Short-stay parking is dear and the halls are packed. Emigration is raw in many families, so read the room.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's own knowledge; no web search was available."
+    },
+    {
+      "title": "Kept a Trócaire box on the table through Lent",
+      "county": "All-island",
+      "place": "Your own kitchen",
+      "category": "folklore-custom",
+      "depth": 3,
+      "what": "Each Lent since 1973 the aid charity Trócaire has sent a cardboard collection box home through schools and churches, and coins go in for six weeks. With Pancake Tuesday and ashes on Ash Wednesday, it is how even lapsed households still mark Lent.",
+      "when": "Ash Wednesday to Easter; Ash Wednesday falls on 10 February in 2027",
+      "practical": "Boxes are free from parishes and returned through the church or online.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Date check: Easter 2027 is 28 March, so Ash Wednesday is 10 February. The 1973 start is from own knowledge; no search available."
+    },
+    {
+      "title": "Returned the one-finger salute on a back road",
+      "county": "All-island",
+      "place": "Any rural road",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "On rural roads oncoming drivers lift an index finger, or two, or the whole hand, off the wheel. It means hello, thanks and I see you. Not returning it marks you as a stranger.",
+      "when": "Year-round",
+      "practical": "A finger lift, not a wave: keep the hand on the wheel. The count varies by region; Cork also accepts an open palm or thumbs up.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://www.irishtimes.com/news/environment/10-ways-you-know-you-re-in-rural-ireland-1.1941297",
+        "https://www.peoplesrepublicofcork.com/articles/road-wave-cork-driving-etiquette",
+        "https://irishtimes.com/opinion/letters/2023/05/30/greetings-on-the-road"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Timeless custom, confirmed from own knowledge."
+    },
+    {
+      "title": "Pulled into the hard shoulder and got the hazards flash",
+      "county": "All-island",
+      "place": "National and regional roads with a hard shoulder",
+      "category": "everyday-ritual",
+      "depth": 3,
+      "what": "On main roads slower drivers ease into the hard shoulder to let you past, and you thank them with a flash of hazards or a raised hand. Nobody teaches it. Failing to acknowledge a courtesy reads as rude.",
+      "when": "Year-round",
+      "practical": "The Rules of the Road allow pulling in briefly where the shoulder is clear of walkers, cyclists and junctions. Never on motorways.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://changinglanes.ie/the-insiders-guide-to-rural-roads/",
+        "https://getingear.pages.dev/articles/features/the-unwritten-rules-of-irish-driving/"
+      ],
+      "verdict": "corrected",
+      "vnote": "Practical note firmed up from own knowledge: the Rules of the Road do permit briefly using a non-motorway hard shoulder to let traffic pass."
+    },
+    {
+      "title": "Read a stranger's car reg for year and county",
+      "county": "All-island",
+      "place": "Any car park",
+      "category": "modern-life",
+      "depth": 2,
+      "what": "Plates read year, county, number: 262-D-1234 is a Dublin car registered July to December 2026. The 131/132 half-year split began in 2013, partly from fear that a \"13\" plate would hurt sales. You will soon judge neighbours by it.",
+      "when": "Year-round; new-plate fever each January and July",
+      "practical": "Codes are mostly two letters (SO Sligo, KY Kerry, MO Mayo), single letters for Dublin, Cork, Galway, Limerick, Waterford and Tipperary. Northern Ireland uses a UK-style system.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.com/wiki/Vehicle_registration_plates_of_Ireland",
+        "https://csmonitor.com/Business/2013/0103/Did-you-buy-that-car-in-2013-Why-Ireland-changed-its-license-plates",
+        "https://www.odo.ie/guides/irish-registration-plates-guide"
+      ],
+      "verdict": "corrected",
+      "vnote": "Fixed the county-code note: single letters belong to six counties (D, C, G, L, W, T), not only to cities."
+    },
+    {
+      "title": "Stopped saying \"the British Isles\" and \"the mainland\"",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "hard-history",
+      "depth": 2,
+      "what": "The Irish Government does not use \"British Isles\"; a minister told the Dáil in 2005 it has no official standing. Many hear it as a claim, not geography. \"These islands\" or \"Britain and Ireland\" is house style, and \"the mainland\" for Britain gets a look.",
+      "when": "Year-round",
+      "practical": "Nobody will fight you; they will quietly file you. It remains standard usage in Britain, so correct visitors gently.",
+      "origin": "brief-hint",
+      "confidence": "high",
+      "sources": [
+        "https://jrnl.ie/1140112",
+        "https://www.originalsite.historyireland.com/?p=2999",
+        "https://www.irishtimes.com/opinion/letters/these-islands-1.2094534"
+      ],
+      "verdict": "confirmed",
+      "vnote": "The Dáil answer dates from 2005 (Dermot Ahern), per verifier's own knowledge; no newer restatement was looked for."
+    },
+    {
+      "title": "Handled Derry/Londonderry, \"the North\" and \"Éire\" without flinching",
+      "county": "All-island",
+      "place": "Anywhere; sharpest in Derry and along the border",
+      "category": "hard-history",
+      "depth": 3,
+      "what": "Names are politics: the North, Northern Ireland or the Six Counties; Derry or Londonderry; Ireland, the Republic or the South; and \"Éire\" in English, which reads as a British usage. Knowing what each choice signals is real fluency.",
+      "when": "Year-round",
+      "practical": "Follow the lead of whoever you are talking to and never say \"Southern Ireland\". Post-conflict ground: listen first.",
+      "origin": "brief-hint",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishnews.com/opinion/cormac-moore-eire-the-republic-northern-ireland-and-the-north-whats-in-a-name-CMHWZJLCEJFVLN3DFUCUXI4CRY/",
+        "https://www.irishtimes.com/culture/hugh-linehan-what-s-wrong-with-calling-this-country-the-republic-of-ireland-1.4681918",
+        "https://www.inyourpocket.com/81449f"
+      ],
+      "verdict": "corrected",
+      "vnote": "County changed from Derry to All-island (a naming code, not a site visit); depth 4 to 3. Overlaps geo_northern_ireland's Derry item."
+    },
+    {
+      "title": "Been told, unprompted, that Cork is the real capital",
+      "county": "Cork",
+      "place": "Anywhere a Corkonian is present",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "Cork's civic religion: the Rebel County, the \"real capital\", the People's Republic of Cork, a long-running local humour site that even codifies the Cork road wave. The tick is hearing the claim within ten minutes of meeting a Corkonian.",
+      "when": "Year-round",
+      "practical": "Agree, or slag back about something Dublin does worse. Either is acceptable; indifference is not.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [
+        "https://www.peoplesrepublicofcork.com/articles/road-wave-cork-driving-etiquette"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's own knowledge."
+    },
+    {
+      "title": "Sang Amhrán na bhFiann and knew why rugby adds Ireland's Call",
+      "county": "All-island",
+      "place": "Any GAA ground; the Aviva Stadium (Lansdowne Road) for rugby",
+      "category": "gaa-sport",
+      "depth": 3,
+      "what": "The anthem is sung in Irish before GAA matches, the crowd roaring over the last line. The all-island rugby team adds \"Ireland's Call\", written in 1995, so players and fans from the unionist tradition have a song; at away games only that one is played.",
+      "when": "GAA championship season; rugby internationals in spring and autumn",
+      "practical": "Stand and face the flag. Phonetic lyrics are fine; mocking either song is not.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's own knowledge (Ireland's Call: Phil Coulter, 1995); wording tightened to \"away games\". No web search was available."
+    },
+    {
+      "title": "Eaten a hang sandwich out of a car boot",
+      "county": "All-island",
+      "place": "A match car park, a bog or a parish hall",
+      "category": "food-drink",
+      "depth": 3,
+      "what": "\"Hang\" is ham in country pronunciation. The hang sandwich, white sliced pan, butter and ham, fuels stations, bog days and matches. The Farmers Journal files it with the stations and the dance Shoe the Donkey as rural essentials.",
+      "when": "Year-round; peak at summer matches and on the bog",
+      "practical": "Comes wrapped in the bread bag or tinfoil with tea from a flask. Take one when it is offered.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.farmersjournal.ie/life/features/margaret-leahy-stations-hang-sandwiches-and-shoe-the-donkey-781632"
+      ],
+      "verdict": "confirmed",
+      "vnote": "Definition confirmed from verifier's own knowledge; the Farmers Journal headline matches."
+    },
+    {
+      "title": "Fed a sack of cans into a Re-turn machine",
+      "county": "All-island",
+      "place": "Any supermarket in the Republic",
+      "category": "modern-life",
+      "depth": 2,
+      "what": "Since 1 February 2024 drinks cans and plastic bottles carry a deposit (15c up to 500ml, 25c above), refunded by reverse vending machines in shops. Hoarding a sack of empties, then queueing behind someone with three sacks, is a new national ritual.",
+      "when": "Year-round",
+      "practical": "Containers must be uncrushed with the barcode readable. The voucher is spent or cashed at that shop.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Start date and deposit amounts confirmed from verifier's own knowledge; no web search was available."
+    },
+    {
+      "title": "Been refused wine at the till at 10.01pm",
+      "county": "All-island",
+      "place": "Any supermarket or off-licence in the Republic",
+      "category": "modern-life",
+      "depth": 2,
+      "what": "Off-licence sales stop at 10pm and do not start until 10.30am, or 12.30pm on Sundays, and supermarket tills enforce it. Every newcomer learns this once, holding a bottle, a minute too late.",
+      "when": "Year-round",
+      "practical": "Republic only; Northern Ireland differs. Licensing reform has long been promised, so check current hours.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Hours match the law as the verifier knows it to mid-2026; licensing reform was pending and could not be checked by search."
+    },
+    {
+      "title": "Ordered a chicken fillet roll at a deli counter",
+      "county": "All-island",
+      "place": "Any Centra, Spar or petrol-station deli",
+      "category": "food-drink",
+      "depth": 2,
+      "what": "The national lunch: a breaded chicken fillet, plain or spicy, in a demi-baguette with butter or mayo, cheese and salad, built to order at a Centra, Spar or petrol-station deli. Ordering one fluently is residency.",
+      "when": "Year-round, busiest at lunchtime",
+      "practical": "Answer fast: plain or spicy, butter or mayo. Lunchtime queues move quickly.",
+      "origin": "own-knowledge",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "confirmed",
+      "vnote": "Confirmed from verifier's own knowledge; no web search was available. Overlaps theme_food_drink 20."
+    },
+    {
+      "title": "Thanked the bus driver on the way off",
+      "county": "Dublin",
+      "place": "Any Dublin bus; the habit holds on most buses nationwide",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "Passengers call \"thanks\" or \"thanks a million\" to the driver as they get off, even from the middle doors. Nobody is taught it and nearly everybody does it. Stepping off in silence is noticed.",
+      "when": "Year-round",
+      "practical": "Costs nothing. A raised hand does if the bus is packed. The same goes for coaches and rural Local Link services.",
+      "origin": "verifier",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "added",
+      "vnote": "Added from verifier's own knowledge: a brief hint the researcher could not source. No web search was possible, so no URL."
+    },
+    {
+      "title": "Ended a phone call with bye, bye, bye-bye-bye",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "An Irish phone call does not end, it tapers: \"right so\", \"go on\", \"good luck\", then a volley of byes fading as the phone leaves the ear. A single crisp \"goodbye\" sounds like you are annoyed.",
+      "when": "Year-round",
+      "practical": "\"I'll let you go\" starts the countdown. Listen for the volley on any bus, then join in when it stops feeling like acting.",
+      "origin": "verifier",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "added",
+      "vnote": "Added from verifier's own knowledge: a brief hint the researcher could not source. No web search was possible, so no URL."
+    },
+    {
+      "title": "Got slagged, slagged back, and learned what \"notions\" means",
+      "county": "All-island",
+      "place": "Anywhere",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "Slagging is teasing as affection: people mock the ones they like and are merely polite to the rest. Its policing arm is \"notions\", the charge of getting above yourself, aimed at anything from a new accent to an oat flat white.",
+      "when": "Year-round",
+      "practical": "Laugh, then return fire at the same strength. Stay off grief, family and anything genuinely sore. Self-deprecation is always safe.",
+      "origin": "verifier",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "added",
+      "vnote": "Added from verifier's own knowledge: a brief hint the researcher could not source. No web search was possible, so no URL."
+    },
+    {
+      "title": "Paused for the Angelus bongs before the Six One news",
+      "county": "All-island",
+      "place": "RTÉ One at 6pm; RTÉ Radio 1 at noon and 6pm",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "RTÉ still broadcasts the Angelus bell: a minute of chimes over quiet film at 6pm on television before the main evening news, and at noon and 6pm on Radio 1. On air since 1950, and argued over for decades.",
+      "when": "Daily at noon and 6pm",
+      "practical": "A Catholic call to prayer that many now treat as a minute's pause. Knowing the news starts at one minute past six is the tick.",
+      "origin": "verifier",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "added",
+      "vnote": "Added from verifier's own knowledge (brief hint left unsourced). Still broadcast as far as known to mid-2026; check the RTÉ schedule. No search possible."
+    },
+    {
+      "title": "Put cash in a First Communion card in May",
+      "county": "All-island",
+      "place": "A parish church, then a house with a bouncy castle",
+      "category": "folklore-custom",
+      "depth": 3,
+      "what": "Communion season: on Saturdays in May, seven- and eight-year-olds in white dresses and small suits make their First Holy Communion, then tour the relatives collecting cards with cash. Expect a bouncy castle in the garden or a hotel lunch.",
+      "when": "Mostly Saturdays in May, with some in April and June",
+      "practical": "If invited, a card with a note inside is the gift; ask a colleague the going rate. Plenty of families attend who rarely go to Mass.",
+      "origin": "verifier",
+      "confidence": "medium",
+      "sources": [],
+      "verdict": "added",
+      "vnote": "Added from verifier's own knowledge: a brief hint the researcher could not source. No web search was possible, so no URL."
+    }
+  ],
+  "dropped": []
+}

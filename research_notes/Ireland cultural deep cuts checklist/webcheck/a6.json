@@ -1,0 +1,233 @@
+{
+ "batch": "a6",
+ "results": [
+  {
+   "pid": "geo_leinster_east#38",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_east#42",
+   "searched": true,
+   "status": "unsettled",
+   "when": "Listed as daily guided tours at 10.30am and 2.30pm, mid-April to mid-October; the 2026 season was not confirmed, so check with Jerpoint Park before travelling.",
+   "vnote": "Visit Kilkenny and Lonely Planet list daily tours at 10.30am and 2.30pm, mid-April to mid-October, but the listings are undated; no 2026 timetable found.",
+   "fix": "",
+   "sources": [
+    "https://visitkilkenny.ie/member/jerpoint-park",
+    "https://www.lonelyplanet.com/points-of-interest/jerpoint-park/1392397"
+   ]
+  },
+  {
+   "pid": "geo_leinster_east#43",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_east#44",
+   "searched": true,
+   "status": "confirmed",
+   "when": "Second Sunday of July (11 July in 2027). Recent editions are reported by the Kilkenny People; no 2026 notice was found, so confirm with Mullinavat parish.",
+   "vnote": "Kilkenny People confirms the second-Sunday-of-July rule and reports recent climbs, one on Sunday 14 July (matches 2024), with the Bishop of Ossory saying Mass. No 2026 notice found.",
+   "fix": "",
+   "sources": [
+    "https://www.kilkennypeople.ie/news/what-s-on/1553715/an-ancient-tradition-is-set-to-continue-in-kilkenny-this-weekend.html",
+    "https://www.kilkennypeople.ie/news/what-s-on/1559041/crowds-turn-out-for-tory-hill-climb-on-kilkenny-s-fraochan-sunday.html"
+   ]
+  },
+  {
+   "pid": "geo_leinster_east#45",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_east#47",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_food_drink#67",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#6",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#53",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_midlands#57",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_midlands#58",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "Latest edition the search found ran 28 July to 5 August 2024. No 2025 or 2026 edition or announcement turned up, so whether it still runs is unproven.",
+   "fix": "",
+   "sources": [
+    "https://laoistourism.ie/directory/tag/family-festival/",
+    "https://www.leinsterexpress.ie/news/arts---entertainment/1562741/what-s-on-at-the-laois-scarecrow-festival.html"
+   ]
+  },
+  {
+   "pid": "geo_leinster_midlands#59",
+   "searched": true,
+   "status": "confirmed",
+   "when": "August bank holiday weekend; the 2026 rally ran Saturday 1 to Monday 3 August, three days for the first time. 2027 dates not yet seen.",
+   "vnote": "The 62nd National Steam Rally ran 1 to 3 August 2026 at Stradbally Hall, per the society's site and a Laois Nationalist report of huge crowds.",
+   "fix": "",
+   "sources": [
+    "https://irishsteam.net/?p=819",
+    "https://www.laois-nationalist.ie/news/hats-off-to-the-stradbally-steam-rally_arid-107190.html"
+   ]
+  },
+  {
+   "pid": "geo_leinster_midlands#62",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#43",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#44",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#45",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#47",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#50",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_ancient_sacred#56",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#26",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#4",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#1",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#10",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#14",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  }
+ ]
+}

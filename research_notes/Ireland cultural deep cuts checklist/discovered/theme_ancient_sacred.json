@@ -1,0 +1,82 @@
+{
+  "job": "theme_ancient_sacred",
+  "items": [
+    {
+      "title": "Found the seven straining stones in Killery graveyard",
+      "county": "Sligo",
+      "place": "Killery old graveyard, near Ballintogher",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "A circle of seven round stones in a country graveyard, one with a thread tied round it. Schoolchildren recorded the sprain cure in the 1930s: take the thread, wear it nine days, leave a new one in its place and say a prayer.",
+      "when": "Year-round",
+      "practical": "Burial ground: go quietly, move no stones, and leave the thread for people who need it. Ask locally whether the cure is still made.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.duchas.ie/en/cbes/4701724/4696157/4707998",
+        "https://www.duchas.ie/en/cbes/4602763/4602257"
+      ],
+      "verdict": "added",
+      "vnote": "Search returned only 1930s Schools' Collection accounts; nothing confirmed the stones or the thread custom today. Needs a current source.",
+      "web": true
+    },
+    {
+      "title": "Found St Colmcille's Well in its field off Ballycullen Road",
+      "county": "Dublin",
+      "place": "St Colmcille's Well, Ballycullen Road, Oldcourt",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "A holy well in a small field on the east side of Ballycullen Road, where south Dublin's housing estates meet the hills, with a twentieth-century statue of the saint. Its pattern day is the Sunday after Colmcille's feast, 9 June.",
+      "when": "Year-round; pattern day is the Sunday after 9 June",
+      "practical": "Free. Ask the local parish whether a gathering or Mass is held that year. Don't drink untreated well water; leave no synthetic offerings.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://ihwcbc.omeka.net/exhibits/show/countydublin"
+      ],
+      "verdict": "added",
+      "vnote": "A holy-wells catalogue gives the location and pattern day; the search did not confirm that a Mass or gathering is currently held.",
+      "web": true
+    },
+    {
+      "title": "Found Lady's Well at Mulhuddart, the pattern that would not revive",
+      "county": "Dublin",
+      "place": "Lady's Well, Church Road, Tyrrelstown, Mulhuddart",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "A holy well on Church Road, recorded in the national buildings inventory, whose pattern fell on Lady Day, 8 September. Early-2000s efforts to revive it were not sustained, and a 2011 visitor found nobody collecting water. A suburban well between living custom and heritage.",
+      "when": "Year-round; the traditional day is 8 September",
+      "practical": "Free, beside a public road in Tyrrelstown: mind traffic. Don't expect a pattern on the day. Untreated water, so don't drink it.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.buildingsofireland.ie/buildings-search/building/11353010/ladys-well-church-road-tyrrelstown-mulhuddart-dublin",
+        "http://irelandsholywells.blogspot.com/2011/09/our-ladys-well-mulhuddart.html",
+        "https://ihwcbc.omeka.net/exhibits/show/countydublin"
+      ],
+      "verdict": "added",
+      "vnote": "Results say revival efforts were not sustained and a 2011 visit found no pattern. No newer status was found, so treat it as a site, not an event.",
+      "web": true
+    },
+    {
+      "title": "Found St Conall's Well and its healing-stone cairn near Bruckless",
+      "county": "Donegal",
+      "place": "St Conall's Well, Aighan, near Bruckless",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "A holy well named for the saint who founded the sixth-century monastery on Inishkeel, with a cairn and bullaun at Aighan. An 1870s account says notches in the cairn held a dumbbell-shaped healing stone when pilgrims were not using it.",
+      "when": "Year-round",
+      "practical": "Rural site near Bruckless: ask locally for directions and access, and close gates. Handle nothing on the cairn and take nothing away.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.welovedonegal.com/bruckless-st-conalls.html",
+        "https://www.irishhistory.com/?p=52517",
+        "https://www.irishhistory.com/?p=52363"
+      ],
+      "verdict": "added",
+      "vnote": "Results describe the healing stone in the past tense and say the old pilgrimage has largely faded, though the well still draws visitors.",
+      "web": true
+    }
+  ]
+}

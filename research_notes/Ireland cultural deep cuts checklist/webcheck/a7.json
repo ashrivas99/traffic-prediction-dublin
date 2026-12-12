@@ -1,0 +1,232 @@
+{
+ "batch": "a7",
+ "results": [
+  {
+   "pid": "geo_munster_north_east#2",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_munster_north_east#6",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_food_drink#4",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_midlands#35",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_midlands#15",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "No 2025 or 2026 hunt date found. Only undated older notices surfaced, one naming a Sunday 7 April. First hunt on Easter Sunday 1989 is supported.",
+   "fix": "",
+   "sources": [
+    "https://www.dundalkdemocrat.ie/news/local-news/54974/Leprechaun-hunting-season-begins-.html",
+    "https://www.dailyedge.ie/article.php?id=107505"
+   ]
+  },
+  {
+   "pid": "geo_leinster_midlands#19",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_food_drink#51",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#39",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "Search returned nothing on Carberry's or Tí Chairbre; only other Drogheda sessions surfaced. Trading status, hours and session nights remain unverified.",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_connacht#20",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_ancient_sacred#21",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#12",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_hard_history#20",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_music_pubs#21",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_midlands#1",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_midlands#11",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_midlands#8",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_midlands#9",
+   "searched": true,
+   "status": "unsettled",
+   "when": "A Sunday in mid to late June, when it runs (2026 was listed for 21 June; the 2025 edition, set for 15 June, was called off)",
+   "vnote": "One events listing gives 21 June 2026 at the Porchfields; no organiser programme or report that it ran was found. 2025 was cancelled for soft ground after heavy rain.",
+   "fix": "",
+   "sources": [
+    "https://somo.social/e/trim-haymaking-festival-2026-621",
+    "https://www.meathchronicle.ie/?p=123249"
+   ]
+  },
+  {
+   "pid": "theme_hard_history#66",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_ulster_roi#43",
+   "searched": true,
+   "status": "unsettled",
+   "when": "",
+   "vnote": "Wikipedia's Orange walk article says Drum's annual picnic includes a small-scale march; no date, organiser page or recent edition was found.",
+   "fix": "",
+   "sources": [
+    "https://en.wikipedia.com/wiki/Orange_walk"
+   ]
+  },
+  {
+   "pid": "geo_ulster_roi#47",
+   "searched": true,
+   "status": "confirmed",
+   "when": "Annual in spring, late March to mid-April (2026: 25 to 29 March; 2025: 10 to 15 April); 2027 dates not found",
+   "vnote": "2026 edition programmed for 25 to 29 March per carrickmacross.ie and the Anglo-Celt; 2025 ran 10 to 15 April. Many events free. 2027 dates not found.",
+   "fix": "",
+   "sources": [
+    "https://carrickmacross.ie/feile-patrick-byrne-2026/",
+    "https://www.anglocelt.ie/?p=129775"
+   ]
+  },
+  {
+   "pid": "geo_leinster_midlands#45",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_midlands#51",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "geo_leinster_midlands#52",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  },
+  {
+   "pid": "theme_food_drink#50",
+   "searched": false,
+   "status": "not-searched",
+   "when": "",
+   "vnote": "",
+   "fix": "",
+   "sources": []
+  }
+ ]
+}
