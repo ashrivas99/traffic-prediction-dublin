@@ -1,0 +1,162 @@
+{
+  "job": "theme_food_drink",
+  "items": [
+    {
+      "title": "Bought a picnic over the counter at Cosgrove's deli in Sligo",
+      "county": "Sligo",
+      "place": "M. Cosgrove & Son, 32 Market Street, Sligo town",
+      "category": "food-drink",
+      "depth": 3,
+      "what": "A family delicatessen that one directory listing dates to 1898, run in a traditional style a reviewer says would be called a refill shop if it opened today. Reviewers call it a Sligo institution; buying a picnic here before Strandhill or Glencar is the habit to copy.",
+      "when": "Year-round, shop hours",
+      "practical": "Small old-style shop with mixed service reviews: be patient, buy something, ask before photographing. Opening hours not confirmed by my search.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.tripadvisor.ie/Restaurant_Review-g186635-d28094474-Reviews-M_Cosgrove_Son_Delicatessen_Food_Shop-Sligo_County_Sligo_Western_Ireland.html",
+        "https://www.tripadvisor.com/ShowUserReviews-g186635-d28094474-r1018046493-M_Cosgrove_Son_Delicatessen_Food_Shop-Sligo_County_Sligo_Western_Ireland.html",
+        "https://sligo-so.irelands-advisor.com/m-cosgrove-son-delicatessen-food-shop"
+      ],
+      "verdict": "added",
+      "vnote": "Listed and reviewed on Tripadvisor as trading; the 1898 founding date rests on one directory listing.",
+      "web": true
+    },
+    {
+      "title": "Queued for curry cheese chips at Luigi's in Longford in the small hours",
+      "county": "Longford",
+      "place": "Luigi's, 6 Main Street, Longford town",
+      "category": "food-drink",
+      "depth": 3,
+      "what": "Longford's Irish-Italian chipper and pizzeria. The Daily Edge wrote that mention chippers to anyone from around Longford and there is only ever one response. Known for chunky homemade chips, curry cheese chips and a crush at the counter in the small hours.",
+      "when": "Year-round; late-night opening",
+      "practical": "Expect a scrum at the counter around 3am. Its fame rests on reviews and local pride, so judge the chips yourself.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.dailyedge.ie/luigis-2609653-Feb2016/",
+        "https://www.tripadvisor.ie/ShowUserReviews-g315879-d1540182-r392589360-Luigi_s-Longford_County_Longford.html",
+        "https://www.irelandbeforeyoudie.com/underrated-irish-county-becoming-must-visit-destination/"
+      ],
+      "verdict": "added",
+      "vnote": "Current listings and a 2026 travel article still call it Longford's favourite chipper; opening hours not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Toured Ballykilcavan, the Laois farm brewing beer from its own barley",
+      "county": "Laois",
+      "place": "Ballykilcavan Farm and Brewery, near Stradbally",
+      "category": "food-drink",
+      "depth": 4,
+      "what": "One family has farmed here since 1639, thirteen generations. The brewery sits in an old stone grain store in the farmyard and brews with barley grown on the farm and water from its own well. The owner leads the tours through field, hop garden and brewhouse.",
+      "when": "Selected dates or by appointment; a public tour ran on 10 October 2026",
+      "practical": "Pre-book through the brewery's tours page and allow one to two hours. Tasting is over-18s only, so bring a driver.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.discoverireland.ie/laois/ballykilcavan-brewery",
+        "https://laoistourism.ie/directory/list/plan-your-trip-to-laois-and-things-to-do-laois/tours-of-laois-with-your-own-tour-guide/brewery-tours-of-laois/ballykilcavan-farm-and-brewery/",
+        "https://sheridanscheesemongers.com/products/meet-the-brewer-ballykilcavan-brewery-october-2026"
+      ],
+      "verdict": "added",
+      "vnote": "A Meet the Brewer tour was listed for 10 October 2026; no 2027 dates found yet.",
+      "web": true
+    },
+    {
+      "title": "Can explain what Cavan Cola was and why it never came back",
+      "county": "Cavan",
+      "place": "Anywhere in Cavan and the neighbouring counties",
+      "category": "food-drink",
+      "depth": 4,
+      "what": "A cola made by family-run Cavan Mineral Water and once sold across Cavan, Monaghan, Sligo, Leitrim, Louth and Meath. Finches took over in 1993 and phased it out; it was off sale by 2001. Revival campaigns failed, leaving T-shirts, labels and prints as relics.",
+      "when": "Year-round; it is a memory, not a drink",
+      "practical": "You cannot buy the drink, only merchandise. Ask a Cavan person about it and let them talk.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cavan_Cola",
+        "https://www.thejournal.ie/cavan-cola-1899380-Jan2015/"
+      ],
+      "verdict": "added",
+      "vnote": "Discontinued by 2001; my search found no relaunch, only T-shirts, labels and prints on sale.",
+      "web": true
+    },
+    {
+      "title": "Ordered a fish supper at Joe's in Sion Mills",
+      "county": "Tyrone",
+      "place": "Joe's Traditional Fish and Chips, Sion Mills",
+      "category": "food-drink",
+      "depth": 3,
+      "what": "A village chippy named among the UK's 50 best fish and chip takeaways for 2025 by Fry Magazine after two rounds of mystery-diner visits, and the only Tyrone chippy on that list. A reason to stop in a village most people drive straight through.",
+      "when": "Year-round; opening hours not confirmed",
+      "practical": "In the North a supper means with chips. Check opening hours first. Pairs with the Sion Mills cricket-ground entry elsewhere in this research.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://wearetyrone.com/news/tyrone-chippy-selected-as-one-of-the-best-in-the-uk/"
+      ],
+      "verdict": "added",
+      "vnote": "The award is for 2025; no 2026 ranking or current opening hours found.",
+      "web": true
+    },
+    {
+      "title": "Eaten Lough Neagh pollan, the lough's own protected fish, in season",
+      "county": "Antrim",
+      "place": "Lough Neagh shore; Lough Neagh Fishermen's Co-operative, Toomebridge",
+      "category": "food-drink",
+      "depth": 5,
+      "what": "A fish that may carry the name only when caught in Lough Neagh, registered as an EU Protected Designation of Origin in 2018. The fishermen's co-operative holds the rights and issues permits. Search results show it smoked or battered at food events, not on any regular menu.",
+      "when": "Closed season 31 October to 31 January; otherwise depends on the catch",
+      "practical": "Ask the co-operative what is being landed and buy only from licensed sellers. The lough is in ecological crisis and its eel fishery is closed.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.daera-ni.gov.uk/news/protected-status-lough-neagh-pollan-fish",
+        "https://www.newsletter.co.uk/news/lough-neagh-pollan-gets-thumbs-european-commission-302030",
+        "https://www.mast.is/static/files/01Frettir/Afurdaheiti/pfn-lough-neagh-pollan-pdo-spec.pdf"
+      ],
+      "verdict": "added",
+      "vnote": "Protected status confirmed; no current seller, restaurant or 2026 catch status found. Check availability before promising it.",
+      "web": true
+    },
+    {
+      "title": "Gone to the Roscommon Lamb Festival in early May",
+      "county": "Roscommon",
+      "place": "Roscommon town and Roscommon Mart, with events in Boyle, Castlerea and Strokestown",
+      "category": "festival-fair",
+      "depth": 4,
+      "what": "A food and farming festival built on the county's sheep-farming heritage: prize lambs, shearing, sheepdogs, barbecue competitions and craft fairs, with pet-lamb and Bo Peep contests for children in past years. Events have spread to Boyle, Castlerea, Strokestown and smaller villages.",
+      "when": "Traditionally early May, around the bank holiday; 2027 dates not confirmed",
+      "practical": "Check the festival's own site before travelling; my search found no current programme. At mart and farm events keep clear of pens and animals.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.longfordleader.ie/news/farming/309804/roscommon-all-set-for-lamb-festival.html",
+        "https://www.localenterprise.ie/Roscommon/News/Roscommon-Lamb-Festival-2019.html",
+        "https://www.farmersjournal.ie/tag/Roscommon-Lamb-Festival"
+      ],
+      "verdict": "added",
+      "vnote": "No 2026 or 2027 programme found; newest clearly dated coverage returned was 2019. Confirm it still runs.",
+      "web": true
+    },
+    {
+      "title": "Booked the Friday afternoon tour at O'Hara's brewery in Bagenalstown",
+      "county": "Carlow",
+      "place": "Carlow Brewing Company (O'Hara's), Bagenalstown",
+      "category": "food-drink",
+      "depth": 3,
+      "what": "Carlow Brewing Company, better known as O'Hara's, brews in Bagenalstown. Local guides single out its pale ale and red, and a Borris café braises beef in the stout. A 2019 county guide lists brewery tours on Friday afternoons by prior appointment.",
+      "when": "Friday afternoons by appointment, per a 2019 guide; not confirmed for 2026 or 2027",
+      "practical": "Ring or email the brewery first: the tour detail is from a 2019 county guide. Over-18s; bring a driver.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlow_Brewing_Company",
+        "https://carlowmuseum.com/wp-content/uploads/2021/11/a-guide-to-carlow-2019.pdf",
+        "https://carlowtourism.com/wp-content/uploads/2016/05/Carlow-Food-Trail.pdf"
+      ],
+      "verdict": "added",
+      "vnote": "Brewery confirmed in Bagenalstown; whether it still takes visitors in 2026 was not confirmed.",
+      "web": true
+    }
+  ]
+}

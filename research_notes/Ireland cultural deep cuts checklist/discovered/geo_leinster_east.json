@@ -1,0 +1,202 @@
+{
+  "job": "geo_leinster_east",
+  "items": [
+    {
+      "title": "Found Cranavane holy well and its children's bathing trough near Kildavin",
+      "county": "Carlow",
+      "place": "Cranavane holy well, near Kildavin",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "A tucked-away well with a stone trough where sick or weak children were once bathed. One listing says its pattern was once banned. Locals revived it: a community Mass has been held at the well each May since the early 2000s.",
+      "when": "Well year-round; community Mass in May, often on or near 3 May (the date moves; 2027 not confirmed).",
+      "practical": "Living devotion down a quiet lane: visit respectfully and leave nothing synthetic. Ask Kildavin parish for the Mass date. The trough is not for bathing now.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://pilgrimagemedievalireland.com/category/patron-day/page/2/",
+        "https://www.travelextra.ie/holy-wells-in-irelands-county-carlow"
+      ],
+      "verdict": "added",
+      "vnote": "May Mass reported by a pilgrimage blog as running since the early 2000s; no 2026 notice found. The 'pattern once banned' detail rests on one travel listing.",
+      "web": true
+    },
+    {
+      "title": "Rested a pint on the coffin-board counter at Osborne's in Clonegal",
+      "county": "Carlow",
+      "place": "Osborne's Bar, Clonegal",
+      "category": "pub-social",
+      "depth": 4,
+      "what": "A village pub at the southern end of the Wicklow Way whose bar-top is reputedly made from coffin lids. Carlow Tourism and Lonely Planet both repeat the claim. A reminder that Irish publicans were often the grocer and the undertaker as well.",
+      "when": "Year-round; rural pub hours, so check before travelling.",
+      "practical": "Ring ahead for opening hours. 'Reputedly' is the honest word for the coffin story. Do not confuse it with the family's namesake pub in Rathanna.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://carlowtourism.com/food-drink/osbornes-bar-lounge/",
+        "https://wanderlog.com/place/details/10896542/osbornes-pub"
+      ],
+      "verdict": "added",
+      "vnote": "Listed by Carlow Tourism in Clonegal; current trading hours not confirmed. Results also describe a separate Osborne's in Rathanna, a former grocery pub since revived.",
+      "web": true
+    },
+    {
+      "title": "Watched snap-net men fish from wooden cots on the tidal Nore",
+      "county": "Kilkenny",
+      "place": "Tidal River Nore, south Kilkenny (also the tidal Barrow and Suir)",
+      "category": "craft-work",
+      "depth": 5,
+      "what": "Salmon fishing with a snap net worked from flat-bottomed wooden boats called cots, passed from father to son on the tidal Barrow, Nore and Suir. It is on Ireland's National Inventory of Intangible Cultural Heritage, yet few people beyond the river parishes have seen it.",
+      "when": "A short licensed summer season (mid-May to mid-August, per a 2013 source); current season and quota not confirmed.",
+      "practical": "Watch from the bank; it cannot be booked. The fishery is tightly licensed and illegal netting is prosecuted, so never ask to buy an untagged salmon.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://nationalinventoryich.ccs.gov.ie/snap-net-fishing/",
+        "https://eurotoquesireland.wordpress.com/2013/05/28/producer-profile-mick-trisha-murphy-river-nore-wild-salmon/",
+        "https://kclr96fm.com/documentary/programme-1-memories-of-salmon-fishing-on-the-river-nore/"
+      ],
+      "verdict": "added",
+      "vnote": "On the national heritage inventory. The season and the figure of 30 Nore licences come from a 2013 profile; whether nets fished in 2026 is unconfirmed.",
+      "web": true
+    },
+    {
+      "title": "Inquired for the Hole in the Wall and stayed for a song",
+      "county": "Kilkenny",
+      "place": "The Hole in the Wall, 17 High Street, Kilkenny city (down an alley)",
+      "category": "pub-social",
+      "depth": 3,
+      "what": "A tiny tavern in the inner house of a 1582 merchant's townhouse, reached by an alley off High Street. A cardiologist bought it derelict in 1999. Locals sing, recite and tell stories. An old verse runs: 'If ever you go to Kilkenny, inquire for the Hole in the Wall'.",
+      "when": "Year-round, on the nights it opens; opening pattern not confirmed.",
+      "practical": "Check its listings before going: it is small and fills fast. Stay quiet during songs and recitations, and applaud the brave.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://discoverireland.ie/kilkenny/the-hole-in-the-wall",
+        "https://www.smithwicksexperience.com/the-final-draft/hole-in-the-wall-pub-visit-kilkenny-historcal-pubs",
+        "https://duchas.ie/en/cbes/4758542/4753073"
+      ],
+      "verdict": "added",
+      "vnote": "Listed on Discover Ireland with its Archer music venue; which nights it currently opens was not confirmed by the results.",
+      "web": true
+    },
+    {
+      "title": "Went to the 14 August Mass at St Canice's Well, Kilkenny",
+      "county": "Kilkenny",
+      "place": "St Canice's (Kenny's) Well, Kilkenny city",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "The city's own holy well, named for its patron saint and known as St Kenny's Well. Its pattern days are 11 October and 14 August, and Mass is said at the well every 14 August, while most other Kilkenny well patterns are recorded as lapsed.",
+      "when": "14 August each year; the saint's day is 11 October. 2027 not confirmed.",
+      "practical": "A parish Mass, not a performance: stand quietly and do not film. Confirm the time with St Canice's parish beforehand.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://ihwcbc.omeka.net/exhibits/show/countykilkenny/countykilkenny",
+        "https://www.kilkennypeople.ie/news/features/1378011/some-of-the-folklore-associated-with-different-holy-wells-across-kilkenny.html",
+        "https://www.travelextra.ie/holy-wells-in-irelands-county-kilkenny/"
+      ],
+      "verdict": "added",
+      "vnote": "Annual Mass stated in a holy-wells survey; no 2026 parish notice was found. Dunnamaggin's St Leonard's pattern is described as lapsed.",
+      "web": true
+    },
+    {
+      "title": "Walked the Punchestown course with the locals on Walking Sunday",
+      "county": "Kildare",
+      "place": "Punchestown racecourse, near Naas",
+      "category": "gaa-sport",
+      "depth": 4,
+      "what": "Before the festival's racing starts on Tuesday, local people walk the track on Walking Sunday, described as one of the area's great social events. The course includes Ireland's only banks course, home of the roughly four-mile La Touche Cup, which Enda Bolger has won a record 15 times.",
+      "when": "The Sunday before the Punchestown Festival (late April or early May); 2027 date not confirmed.",
+      "practical": "Confirm the day and arrangements with Punchestown. Wear boots. Jump racing, the banks race especially, draws animal-welfare criticism.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.el-balad.com/16925475",
+        "https://www.irishexaminer.com/sport/racing/arid-20061156.html",
+        "https://www.travelextra.ie/punchestown-in-irelands-county-kildare-a-walking-tour/"
+      ],
+      "verdict": "added",
+      "vnote": "Reported as the festival's opening event in recent coverage; the 2027 date and whether entry is free were not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Followed the Made of Athy plaques from Johnny Marr to Leonard Cohen",
+      "county": "Kildare",
+      "place": "Athy town",
+      "category": "music-dance",
+      "depth": 4,
+      "what": "A local project fixing plaques around town to claim every musician with an Athy link: Johnny Marr, Mani of the Stone Roses, Planxty's Liam O'Flynn, Neil Hannon, Jack L, even Leonard Cohen. Begun in 2018, it had 26 plaques by May 2025. Small-town pride as a competitive sport.",
+      "when": "Year-round",
+      "practical": "Free and self-guided. Plaques are on shopfronts and houses, so look from the street. Ask in the town library or a pub for the list.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.irishtimes.com/ireland/2025/05/24/athy-bernie-sanders-kildare-plaques",
+        "https://www.leinsterleader.ie/news/home/428639/made-of-athy-project-unveils-three-more-plaques-and-hosts-festival.html",
+        "https://www.hotpress.com/culture/michael-d-higgins-unveil-leonard-cohens-made-athy-plaque-22770171"
+      ],
+      "verdict": "added",
+      "vnote": "Active as of May 2025, with 26 plaques and more planned. No printed trail map was confirmed by the results.",
+      "web": true
+    },
+    {
+      "title": "Stood in St Conleth's Park knowing what 'Newbridge or Nowhere' means",
+      "county": "Kildare",
+      "place": "St Conleth's Park, Newbridge",
+      "category": "gaa-sport",
+      "depth": 3,
+      "what": "In 2018 the GAA moved Kildare's home qualifier against Mayo to Croke Park. Kildare refused under the slogan 'Newbridge or Nowhere', risked expulsion, and the GAA backed down. The redeveloped ground reopened in October 2024. County stubbornness turned into folk memory.",
+      "when": "Kildare home fixtures: league from late January, championship from April, club finals in autumn.",
+      "practical": "Buy tickets online ahead. It is officially Cedral St Conleth's Park since 2023; locals will forgive you for dropping the sponsor.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newbridge_or_Nowhere",
+        "https://www.leinsterleader.ie/news/sport/1068628/kildare-gaa-st-conleth-s-park-the-history-the-transformation-and-newbridge-or-nowhere.html",
+        "https://www.gov.ie/en/department-of-culture-communications-and-sport/press-releases/redeveloped-st-conleths-park-stadium-officially-opened"
+      ],
+      "verdict": "added",
+      "vnote": "Redeveloped stadium is open. Sources give its capacity as either 12,000 or 15,000.",
+      "web": true
+    },
+    {
+      "title": "Found the 'Mexican' granite church front at Valleymount",
+      "county": "Wicklow",
+      "place": "St Joseph's Church, Valleymount, by the Blessington Lakes",
+      "category": "oddity",
+      "depth": 4,
+      "what": "An 1803 country chapel given a pinnacled granite front and porch around 1835. The national buildings survey calls the facade unique, 'inspired perhaps by Latin American or Maltese forms'; others simply say Mexican. Nobody has documented who designed it or why, so every explanation is folklore.",
+      "when": "Year-round; interior around Mass times.",
+      "practical": "A working parish church: view the front any time, go inside only around services. Pairs with nearby Ballyknockan. The returned-emigrants story is unconfirmed.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://theirishaesthete.com/2024/10/11/25723/",
+        "https://www.buildingsofireland.ie/buildings-search/building/16401002/saint-josephs-catholic-church-valleymount-or-cross-valleymount-wicklow"
+      ],
+      "verdict": "added",
+      "vnote": "Standing and in parish use per the buildings survey. The origin of the design is undocumented in the results.",
+      "web": true
+    },
+    {
+      "title": "Spent a July weekend at the Phil Murphy sessions in Carrig-on-Bannow",
+      "county": "Wexford",
+      "place": "Carrig-on-Bannow",
+      "category": "music-dance",
+      "depth": 4,
+      "what": "A traditional music weekend that spreads across one south Wexford village: concerts, pub sessions, ceilis and workshops. It reached its 34th year in 2026, when fiddler Martin Hayes headlined with Brian Donnellan. Small, rooted, and well off the big-festival circuit.",
+      "when": "Late July; the 2026 concerts were on 25 and 26 July. 2027 dates not found.",
+      "practical": "Concert tickets sold online (Eventbrite in 2026); pub sessions are free. In a session, listen first and never talk over a song.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.eventbrite.ie/e/2026-phil-murphy-weekend-martin-hayes-brian-donnellan-tickets-1992623130423",
+        "https://www.theirishplace.com/events/phil-murphy-weekend/",
+        "https://euroveloireland.ie/poi/carrig-on-bannow"
+      ],
+      "verdict": "added",
+      "vnote": "Ran in July 2026, billed as its 34th year. 2027 dates were not found.",
+      "web": true
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "job": "theme_gaa_sport",
+  "items": [
+    {
+      "title": "Lifted, or at least tried, a historic Irish lifting stone",
+      "county": "All-island",
+      "place": "Stones countrywide; see the liftingstones.org list of Irish stone locations",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "Rural communities once kept a heavy stone as a test of strength. In about five years David Keohan has located over 40, most traced through the Dúchas schools' folklore archive, and lifters now travel to them. A 2026 report describes a lift on a Mayo island ending a 60-year gap.",
+      "when": "Year-round",
+      "practical": "Check the liftingstones.org list first. Ask permission where a stone sits on private or church ground, lift within your limits, and put it back exactly where it was.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.rte.ie/brainstorm/2026/0501/1519039-stonelifting-cloch-ban-annestown-waterford-boston-no-fame-games/",
+        "https://www.liftingstones.org/articles/irish-stone-locations",
+        "https://www.ireland-live.ie/west/mayo-live/kilmaine-mayo-ireland-local-history-inis-turk-stone-lifting-9191270"
+      ],
+      "verdict": "added",
+      "vnote": "Active revival in 2026: RTÉ and US radio coverage, plus Keohan's book The Wind Beneath the Stone. Access to individual stones was not checked.",
+      "web": true
+    },
+    {
+      "title": "Had a go at Dublin's first established lifting stone",
+      "county": "Dublin",
+      "place": "Dublin; launched at a St Patrick's Festival 2026 event pictured at Dundrum. Permanent location not confirmed",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "The stone-lifting revival reached the capital in March 2026. St Patrick's Festival hosted a talk on rediscovered stones, and strongwoman Ayshea Ullah took on An Creatlach Cloch Chathair Átha Cliath, billed as the first established Dublin lifting stone. A brand-new tradition with old roots.",
+      "when": "Launched March 2026 at St Patrick's Festival; access since then not confirmed",
+      "practical": "Find out where the stone is kept before promising anyone a lift: RTÉ's report does not say. It is heavy, so watching counts.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.rte.ie/lifestyle/living/2026/0310/1562652-galway-woman-set-to-lift-dublins-first-established-lifting-stone/",
+        "https://www.rte.ie/lifestyle/living/2025/1128/1546324-stone-lifting-were-connecting-with-what-it-means-to-be-irish"
+      ],
+      "verdict": "added",
+      "vnote": "RTÉ, 10 March 2026, confirms the stone and the event. Its weight and permanent home were not in the results.",
+      "web": true
+    },
+    {
+      "title": "Cheered a skiff crew at a Ringsend regatta",
+      "county": "Dublin",
+      "place": "Stella Maris and St Patrick's rowing clubs, Ringsend; also Seapoint, Scotsman's Bay (Dalkey regatta), Skerries, Bray, Greystones, Wicklow",
+      "category": "island-coast",
+      "depth": 4,
+      "what": "East Coast Rowing Council clubs race traditional skiffs, a sport that grew out of hobbling, the old trade of rowing out to meet incoming ships. Each club hosts one regatta a summer. Ringsend has two clubs and two regatta days, inside the city.",
+      "when": "Mid-May to the August bank holiday. In 2026: Stella Maris 21 June, St Patrick's 4 or 5 July (sources differ). Fixtures are set the previous November.",
+      "practical": "Free to watch from the shore. Confirm the date with the host club: several 2026 dates moved after the first list. 2027 fixtures not seen.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.wicklowrowingclub.ie/articles/169812",
+        "https://www.fingalrowingclub.ie/ourseasonsofar",
+        "https://en.wikipedia.org/wiki/East_Coast_Rowing_Council"
+      ],
+      "verdict": "added",
+      "vnote": "2026 season ran 17 May (Seapoint) to 3 August (Wicklow) per club pages. Bray's date changed and Greystones appears not to have run.",
+      "web": true
+    },
+    {
+      "title": "Watched the All-Ireland horseshoe pitching championships",
+      "county": "All-island",
+      "place": "Venue moves: Athy, Kildare, hosted in 2023; Carndonagh, Donegal, was named as host for a later August",
+      "category": "gaa-sport",
+      "depth": 5,
+      "what": "Horseshoe pitching has clubs, an All-Ireland championship weekend and throwers who travel to compete in England. Gouleyduff club hosted at Athy in July 2023. Inishowen's club was reported practising twice a week at the rugby grounds on Moss Road, Carndonagh. Few outside the clubs know it exists.",
+      "when": "A weekend in late July or August (28 to 30 July in 2023); current date not confirmed",
+      "practical": "Ask the host club for dates and venue. Stand well behind the pitching line: these are thrown iron shoes.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.leinsterleader.ie/news/home/1268853/the-winners-from-kildare-s-hosting-of-all-ireland-horseshoe-pitching-championships.html",
+        "https://www.donegallive.ie/news/other-sport/1836381/horse-shoe-wins-for-inishowen-throwers-on-english-soil.html"
+      ],
+      "verdict": "added",
+      "vnote": "Athy 2023 confirmed by the Leinster Leader. The year of the Carndonagh championships is unclear from the Donegal Live page. 2027 venue unknown.",
+      "web": true
+    },
+    {
+      "title": "Watched Achill yawls race for a memorial cup",
+      "county": "Mayo",
+      "place": "Achill Sound and Currane Pier, Achill",
+      "category": "island-coast",
+      "depth": 4,
+      "what": "Cruinniú Bádóirí Acla is a summer series of races for Achill's traditional sailing yawls, most of them named for a local remembered in a cup. In 2026 crews raced at Achill Sound on 8 August, then from the Sound to Ted's Bar the next day.",
+      "when": "July to September, weekends and evenings when tides allow. Main 2026 races: 8, 9 and 22 August. 2027 dates to be confirmed.",
+      "practical": "Free from the shore. Weather and tide move races at short notice; Achill Tourism points to the Achill Yawl Sailing Facebook page for updates.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://achilltourism.com/experience-achill/cruinniu-badoiri-acla-achill-yawl-festival/",
+        "https://www.go-to-ireland.com/festivals/achill-yawl-festival/",
+        "https://www.mayo-ireland.ie/en/towns-villages/achill-island/achill-island-baoiri.html"
+      ],
+      "verdict": "added",
+      "vnote": "Ran in 2026 per Achill Tourism's listing. 2027 dates and locations not yet published.",
+      "web": true
+    },
+    {
+      "title": "Took a ferry to Comórtas Peile na nOileán, the islands' football tournament",
+      "county": "All-island",
+      "place": "An offshore island; Inis Mór, Galway, hosted the edition the Irish News reported",
+      "category": "gaa-sport",
+      "depth": 5,
+      "what": "The annual inter-island GAA tournament: men's and women's football teams from islands off Donegal, Cork, Mayo and Galway gather on one island. Arranmore represents Ulster. It is Gaelic football at its smallest and most seafaring, and few mainlanders know it happens.",
+      "when": "Annual; date and host for 2027 not confirmed",
+      "practical": "Confirm the host island, then check ferry times and book a bed early: island accommodation is scarce. Go as a supporter, not a spectacle-hunter.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishnews.com/tags/inter-island-gaa/"
+      ],
+      "verdict": "added",
+      "vnote": "Existence and format confirmed by an undated Irish News item. The 2026 host and date, and whether the host changes yearly, were not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Watched Slaney cots race at the Edermine Ferry regatta",
+      "county": "Wexford",
+      "place": "Edermine Ferry Rowing Club, River Slaney",
+      "category": "island-coast",
+      "depth": 5,
+      "what": "The cot is the Slaney's own traditional river boat. Four Slaney Rowing Association clubs (Edermine, Ferrycarrig, St Kearns and Killurin) were reported racing eight of them at Edermine's annual regatta, for trophies engraved with crews back to the 1970s. River rowing nobody outside Wexford hears about.",
+      "when": "August (reported in the Wexford People of 21 August 2018); recent dates not confirmed",
+      "practical": "Small club event with little online notice. Contact Edermine Ferry Rowing Club or the Slaney Rowing Association before travelling.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.pressreader.com/ireland/wexford-people/20180821/283708365291438"
+      ],
+      "verdict": "added",
+      "vnote": "Only a 2018 Wexford People report was found. Nothing in the results confirms the regatta ran in 2026.",
+      "web": true
+    },
+    {
+      "title": "Watched an All-Ireland GAA rounders final",
+      "county": "All-island",
+      "place": "Finals venue not confirmed",
+      "category": "gaa-sport",
+      "depth": 4,
+      "what": "Rounders is the GAA's least-watched game, yet it has its own All-Ireland finals day. The Irish News previewed one whose senior men's decider was a Cavan v Monaghan derby. Knowing the GAA runs a bat-and-ball championship at all is the test.",
+      "when": "Finals day once a year; date not shown in the results",
+      "practical": "Check GAA Rounders fixtures for the finals date and venue. Expect a small crowd.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.irishnews.com/gaa/gaelic-football/gaa-rounders-finals-launced-with-cavan-v-monaghan-derby-in-senior-mens-final-YDP35MFS2VHQXO3BOX35DKJ3I4/"
+      ],
+      "verdict": "added",
+      "vnote": "Known only from an Irish News headline. The year, venue and date of the finals were not shown in the results.",
+      "web": true
+    }
+  ]
+}
