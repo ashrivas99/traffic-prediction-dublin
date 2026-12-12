@@ -1,0 +1,197 @@
+{
+  "job": "geo_munster_north_east",
+  "items": [
+    {
+      "title": "Took the boat from Crovraghan pier for the July Mass on Canon Island",
+      "county": "Clare",
+      "place": "Canon Island (Canons' Island), Fergus estuary, from Crovraghan Pier, Kildysart",
+      "category": "island-coast",
+      "depth": 5,
+      "what": "Medieval Augustinian abbey ruins on an island where the Fergus meets the Shannon. Since Fr Michael Hillery revived the pilgrimage in 1990, parishioners from both shores cross from Kildysart each July, some in currachs, for Mass in the ruined church. About 45 minutes by boat.",
+      "when": "A Sunday afternoon in early July (2 July 2023, 7 July 2024); 2026 date not confirmed",
+      "practical": "Date and boat times appear in the Kildysart parish newsletter. Lifejackets are compulsory and limited at the pier. It is a parish Mass, not an excursion.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://kildysartparish.org/contacts-2/canon-island/",
+        "http://www.patrickcomerford.com/2021/04/canon-island-monastic-retreat-among-29.html",
+        "https://kildysartparish.org/2024/06/"
+      ],
+      "verdict": "added",
+      "vnote": "Parish notices confirm the 2023 and 2024 pilgrimages; no 2025 or 2026 notice surfaced in the results.",
+      "web": true
+    },
+    {
+      "title": "Cheered the currach crews off Doonbeg pier on the August bank holiday Monday",
+      "county": "Clare",
+      "place": "Doonbeg Pier; also Seafield, Quilty",
+      "category": "island-coast",
+      "depth": 4,
+      "what": "West Clare still builds and races currachs, including a five-hand boat peculiar to the area. The Kilkee-based West Clare Currach Club runs the Doonbeg regatta, which hosted the All-Ireland championships in 2025; a Maharees crew from Kerry won. Quilty's Leon club holds its own regatta off Seafield.",
+      "when": "August bank holiday Monday (4 August 2025, races from 11am); 2026 date not confirmed",
+      "practical": "Free to watch from Doonbeg pier. Locals often say canoe, not currach. Keep clear of the slip when crews launch. Check doonbeg.info for dates.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://doonbeg.info/doonbeg-regatta",
+        "https://www.clare.fm/podcasts/all-ireland-currach-regatta-doonbeg-2025/",
+        "https://clarechampion.ie/west-clare-currach-racing-goes-from-strength-to-strength"
+      ],
+      "verdict": "added",
+      "vnote": "Results confirm the 2025 All-Ireland regatta at Doonbeg; nothing surfaced on a 2026 running.",
+      "web": true
+    },
+    {
+      "title": "Spent a day mending a Burren dry stone wall beside the farmer",
+      "county": "Clare",
+      "place": "The Burren; host farms vary",
+      "category": "craft-work",
+      "depth": 4,
+      "what": "The Burren's field walls are a farming craft under threat from ageing farmers and lost know-how. Burrenbeo's Conservation Volunteers repair them alongside local farmers, and a July celebration of dry stone walling added guided wall walks in 2025. Winterage's quieter cousin.",
+      "when": "Volunteer days as advertised by Burrenbeo; dry stone walling event in July (2025)",
+      "practical": "Sign up through Burrenbeo Trust; places are limited. Gloves, boots, rain gear. On a working farm you follow the farmer's lead and leave gates as found.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://clarecoco.ie/your-council/[news]/celebration-of-burren-s-trademark-dry-stone-walling-this-july.html",
+        "https://burrenbeo.com/wp-content/uploads/2025/01/2024-BCV-newsletter.pdf",
+        "https://www.clarelive.ie/news/local-news/1849069/celebration-of-the-burren-s-historic-dry-stone-walling-to-take-place-this-weekend.html"
+      ],
+      "verdict": "added",
+      "vnote": "A 2024 volunteer newsletter and a July 2025 walling event appear in results; the 2026 programme was not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Paid the rounds at St Ita's grave in Killeedy on 15 January",
+      "county": "Limerick",
+      "place": "Killeedy graveyard and St Ita's Well, near Raheenagh, west Limerick",
+      "category": "ancient-sacred",
+      "depth": 5,
+      "what": "St Ita, 'foster-mother of the saints of Ireland', founded her convent at Killeedy. On her feast, hundreds still gather in the old graveyard to pay rounds at her grave and visit the well once sought out for children's smallpox. West Limerick's own midwinter pattern.",
+      "when": "15 January",
+      "practical": "A living devotion: join the rounds quietly or stand back, and ask before photographing anyone. January mud; park considerately on narrow roads.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.limerickleader.ie/news/home/357389/killeedy-all-set-to-honour-its-patron-saint-on-st-itas-day.html",
+        "https://duchas.ie/en/cbes/4921979/4915076",
+        "https://en.wikipedia.org/wiki/%C3%8Dte_of_Killeedy"
+      ],
+      "verdict": "added",
+      "vnote": "A Limerick Leader report describes hundreds paying rounds, but its date is unclear. The 'local school holiday' claim was not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Went to Kilfinane in October for the Joyce Brothers music weekend",
+      "county": "Limerick",
+      "place": "Kilfinane, Ballyhoura country",
+      "category": "music-dance",
+      "depth": 4,
+      "what": "Kilfinane honours two local brothers each autumn: P.W. Joyce, the great collector of Irish tunes and place-names, and Robert Dwyer Joyce, who wrote 'The Wind That Shakes the Barley'. Workshops, pub sessions and a traditional Mass in a Ballyhoura hill village few visitors reach.",
+      "when": "October; the 2026 edition was listed for 9-11 October (one listing says 8-11)",
+      "practical": "Small village festival; check the Limerick.ie listing for the programme. Ask before joining a session or recording. Few beds locally, so book early.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.discoverireland.ie/limerick/the-joyce-brothers-music-festival-2026",
+        "https://www.limerick.ie/ga/node/107919"
+      ],
+      "verdict": "added",
+      "vnote": "Listed for October 2026, so that edition has passed. Which Joyce brothers are honoured is background knowledge, not from the search summary.",
+      "web": true
+    },
+    {
+      "title": "Took a fiddle class at the Mulvihill traditional music week in west Limerick",
+      "county": "Limerick",
+      "place": "West Limerick; host village per the Limerick.ie listing",
+      "category": "music-dance",
+      "depth": 4,
+      "what": "A week named for fiddlers Brendan and Martin Mulvihill: master-level music and dance classes, midday concerts, nightly sessions around local pubs, history walks and a fiddle legacy competition. A small west Limerick school, far from the Willie Clancy crowds.",
+      "when": "Autumn; the listings seen were for October, year not confirmed",
+      "practical": "Find the village, dates and class booking on the Limerick.ie listing before travelling. Bring your instrument; ask before recording a tutor or a session.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.limerick.ie/discover/whats-on/festivals/brendan-martin-mulvihill-traditional-music-week"
+      ],
+      "verdict": "added",
+      "vnote": "Limerick.ie listing found; the host village and 2026 dates were not confirmed by the results.",
+      "web": true
+    },
+    {
+      "title": "Asked in the shop for the key to Fethard's medieval Holy Trinity Church",
+      "county": "Tipperary",
+      "place": "Holy Trinity Church, Fethard",
+      "category": "ancient-sacred",
+      "depth": 4,
+      "what": "A fifteenth-century church still used for worship every Sunday morning, inside Fethard's medieval town wall. Outside service times it is locked, and the visitor listing tells you to get the key from the nearby shop. Being trusted with it is the tick.",
+      "when": "Year-round; Sunday morning service, otherwise by key",
+      "practical": "Ask politely which shop holds the key; the arrangement may have changed. Lock up, return it promptly, leave a donation. A working parish church.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.discoverireland.ie/tipperary/holy-trinity-church"
+      ],
+      "verdict": "added",
+      "vnote": "The Discover Ireland listing states the key-from-the-shop arrangement; not confirmed as current for 2026.",
+      "web": true
+    },
+    {
+      "title": "Tracked down the coal miners' museum in the old school at The Commons",
+      "county": "Tipperary",
+      "place": "The Commons and Earlshill, Slieveardagh hills, near Ballingarry",
+      "category": "craft-work",
+      "depth": 5,
+      "what": "Tipperary had coal mines. On the Slieveardagh hills former miners and local enthusiasts formed a mining group in 2013, with a museum in the old school at The Commons, the Earlshill colliery and powder house adopted as a monument, and a Tipperary Coalmines site of virtual tours.",
+      "when": "By arrangement; no opening hours found",
+      "practical": "Contact Slieveardagh Rural Development or the mining group first. Don't wander onto old workings; go with a local guide. Killenaule's heritage centre covers the mines too.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.heritagecouncil.ie/earlshill-colliery-and-powder-house-slieveardagh-county-tipperary",
+        "https://coalmines-of-tipperary.blogspot.com",
+        "https://www.discoverireland.ie/tipperary/slieveardagh-heritage-centre"
+      ],
+      "verdict": "added",
+      "vnote": "Museum and mining group confirmed in results; opening hours, contact details and 2026 status were not found.",
+      "web": true
+    },
+    {
+      "title": "Joined the 15 August rosary at Tobar Mhuire well in Modeligo",
+      "county": "Waterford",
+      "place": "Tobar Mhuire (Lady's Well), Modeligo, west Waterford",
+      "category": "ancient-sacred",
+      "depth": 5,
+      "what": "A Lady's well in a small west Waterford parish whose church shares the dedication. The Pilgrimage in Medieval Ireland blog records local people still gathering at the well on the Feast of the Assumption to say the rosary: a pattern shrunk to its devotional core.",
+      "when": "15 August",
+      "practical": "A parish devotion, not an event: ask locally for the time, join in quietly or stand back, no photographs of people praying. Take nothing, leave nothing.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://pilgrimagemedievalireland.com/tag/tobar-mhuire/"
+      ],
+      "verdict": "added",
+      "vnote": "Single blog source of uncertain date; whether the 15 August gathering continued to 2026 is unconfirmed.",
+      "web": true
+    },
+    {
+      "title": "Followed the sessions round Dungarvan's pubs at TuneFest in June",
+      "county": "Waterford",
+      "place": "Dungarvan",
+      "category": "music-dance",
+      "depth": 3,
+      "what": "Four days of traditional music in Dungarvan, the harbour town beside the Déise Gaeltacht, billed as a returning 'tunefest'. Less famous than the Clare weeks, which is the point: a way into west Waterford's music on its home ground.",
+      "when": "June; the 2026 edition was listed for 18-21 June",
+      "practical": "Check the festival's own channels for programme and venues. At sessions buy a drink, listen first, and ask before joining in or recording.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://avondhupress.ie/tunefest-2026-4-days-of-trad-music-in-dungarvan/",
+        "https://imro.ie/industry-news/irish-traditional-music-in-the-limelight-as-four-day-tunefest-returns-to-dungarvan/"
+      ],
+      "verdict": "added",
+      "vnote": "Listed for 18-21 June 2026 in results; programme details were not seen, so the pub-session format is assumed.",
+      "web": true
+    }
+  ]
+}

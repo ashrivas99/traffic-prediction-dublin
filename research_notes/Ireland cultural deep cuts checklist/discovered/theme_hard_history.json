@@ -1,0 +1,205 @@
+{
+  "job": "theme_hard_history",
+  "items": [
+    {
+      "title": "Stood silently at Stormont for the All Souls walk for the Disappeared",
+      "county": "Down",
+      "place": "Stormont Estate, Belfast: Carson's statue to the steps of Parliament Buildings",
+      "category": "hard-history",
+      "depth": 5,
+      "what": "Each year around All Souls' Day, families of people abducted, killed and secretly buried during the Troubles walk in silence to Parliament Buildings and lay a black wreath with a white lily for each person still missing. WAVE Trauma Centre organises it; 2026 was the twentieth walk.",
+      "when": "On or near All Souls' Day, 2 November (held Monday 2 November 2026)",
+      "practical": "Family-led and silent. Ask WAVE Trauma Centre whether supporters may join; otherwise stand well back. No close photographs of mourners, no flags, no commentary.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.rte.ie/news/2026/1102/1597576-the-disappeared/",
+        "https://www.itv.com/news/utv/2026-11-02/renewed-appeal-ahead-of-all-souls-silent-walk-for-the-disappeared-at-stormont",
+        "https://www.irishtimes.com/crime-law/2026/11/02/renewed-plea-over-five-ni-people-secretly-murdered-and-buried-who-remain-missing/"
+      ],
+      "verdict": "added",
+      "vnote": "Held 2 November 2026, the 20th walk. Five people remain missing; a search near Lurgan was reported as continuing.",
+      "web": true
+    },
+    {
+      "title": "Spent the longest day at Belfast City Hall's Day of Reflection",
+      "county": "Antrim",
+      "place": "Belfast City Hall",
+      "category": "hard-history",
+      "depth": 4,
+      "what": "Since a 2002 Healing Through Remembering report, 21 June has been kept as a day to reflect on the conflict, chosen as the longest day to balance pain and hope. City Hall hosts a free gathering with a short film, readings and a Thought Tree, then lights up yellow.",
+      "when": "21 June every year",
+      "practical": "Free, no booking. Council pages gave conflicting 2026 start times, so check before travelling. Day trip from Dublin by Enterprise train. Come to listen, not to debate.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.belfastcity.gov.uk/events/day-of-reflection",
+        "https://www.belfastcity.gov.uk/news/fifth-annual-day-of-reflection-to-be-held-at-city",
+        "https://healingthroughremembering.org/?p=592"
+      ],
+      "verdict": "added",
+      "vnote": "Fifth annual City Hall event took place on Sunday 21 June 2026; councillors were reported to have agreed to hold it every year.",
+      "web": true
+    },
+    {
+      "title": "Walked from Mullingar's old workhouse to the Robinstown famine graveyard",
+      "county": "Westmeath",
+      "place": "Old workhouse site to Robinstown Famine Graveyard, Mullingar",
+      "category": "hard-history",
+      "depth": 5,
+      "what": "The Mullingar Famine Graveyard Committee, the local volunteers who restored a long-neglected paupers' burial ground, lead a Heritage Week walk along the route the dead were carried, with a re-enacted famine burial using a retractable coffin. Famine memory kept by neighbours rather than the State.",
+      "when": "Heritage Week, August (22 August in 2026)",
+      "practical": "Check Heritage Week listings each August. Carlow has a similar April walk to the famine graveyard on the SETU campus. Walk quietly; this is unmarked burial ground.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.westmeathexaminer.ie/2026/08/16/bishop-denis-nulty-to-lead-famine-walk-for-heritage-week/",
+        "https://topic.ie/mullingar-famine-walk-highlights-new-chapter-in-local-research/",
+        "https://www.carlow-nationalist.ie/news/victims-of-the-great-famine-remembered-at-graveyard-memorial_arid-96650.html"
+      ],
+      "verdict": "added",
+      "vnote": "Ran 22 August 2026, led by Bishop Denis Nulty and described as the second such walk. A 2027 date is not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Sat facing the whitewashed screen in Dromcollogher's cinema-fire memorial garden",
+      "county": "Limerick",
+      "place": "Dromcollogher Memorial Library and Memorial Garden",
+      "category": "hard-history",
+      "depth": 4,
+      "what": "Forty-eight people died when the village cinema burned in September 1926. The library stands on the site; for the 2026 centenary it gained a memorial garden with timber seating facing a whitewashed screen, and an avenue of 48 oaks was announced, one for each victim.",
+      "when": "Year-round; anniversary 5 September",
+      "practical": "Free, beside the village library; check library hours. Read the 48 names. Descendants still live locally. Whether the oak avenue is planted yet is not confirmed.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.limerick.ie/node/111146",
+        "https://www.irishtimes.com/ireland/2026/09/05/local-tragedies-as-worthy-of-commemoration-as-national-events-taoiseach-says-in-dromcollogher/",
+        "https://www.gov.ie/en/department-of-culture-communications-and-sport/press-releases/minister-odonovan-announces-the-launch-of-the-dromcollogher-centenary-commemorative-programme/"
+      ],
+      "verdict": "added",
+      "vnote": "State commemoration held 5 September 2026 with the Taoiseach; memorial garden and enhanced library opened. Sources differ on 4 or 5 September 1926.",
+      "web": true
+    },
+    {
+      "title": "Stepped inside a barrel-top wagon at a Traveller-led living history exhibition",
+      "county": "Meath",
+      "place": "Meath Travellers Workshop exhibition (workshop based in Navan; venue per Heritage Week listing)",
+      "category": "craft-work",
+      "depth": 4,
+      "what": "Meath Travellers Workshop's Heritage Week exhibition invites visitors into a restored barrel-top wagon and traditional tent, with tinware, a flat cart, campfire storytelling and bread tasting, presented by Travellers themselves. Ireland's first National Traveller Heritage Strategy was launched in August 2026.",
+      "when": "Heritage Week, August",
+      "practical": "Check heritageweek.ie each August for dates and venue. Cork Public Museum has a permanent Traveller-curated display with a wagon. Go as a guest; ask before photographing people.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.heritageweek.ie/event-listings/traveller-living-history-exhibition",
+        "https://ctwn.ie/traveller-culture-heritage/cork-public-museum/",
+        "https://www.offalyindependent.ie/2026/08/18/tullamore-traveller-activist-welcomes-irelands-first-traveller-heritage-strategy/"
+      ],
+      "verdict": "added",
+      "vnote": "Listing shows 20 to 23 August but results did not confirm which year; treat dates and venue as unverified.",
+      "web": true
+    },
+    {
+      "title": "Stood with survivors at the June vigil at Bessborough's folly",
+      "county": "Cork",
+      "place": "Graveyard folly, former Bessborough mother and baby home, Blackrock, Cork city",
+      "category": "hard-history",
+      "depth": 5,
+      "what": "Each June survivors and families gather at the folly by the graveyard of the former Bessborough mother and baby home, where 923 children died between 1922 and 1998 and only 64 have known graves. More than 250 came in 2026, with apartments approved for the grounds.",
+      "when": "A Sunday in late June (28 June in 2026)",
+      "practical": "Survivor-led: come to listen, not to tour. Survivor groups have held separate vigils, so check their announcements. Grounds are privately held outside such events.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/ireland/social-affairs/2026/06/28/bessborough-vigil-hears-survivors-will-chain-themselves-to-diggers-to-stop-building-work/",
+        "https://www.echolive.ie/corknews/arid-41869380.html",
+        "https://www.thejournal.ie/bessborough-apartments-mother-and-baby-home-7084344-Jun2026/"
+      ],
+      "verdict": "added",
+      "vnote": "Vigil held 28 June 2026 and a national rally on 18 July 2026. Permission for 140 apartments on the site is contested by survivors.",
+      "web": true
+    },
+    {
+      "title": "Heard evensong at St Patrick's on the annual Huguenot Commemoration",
+      "county": "Dublin",
+      "place": "St Patrick's Cathedral, Dublin 8",
+      "category": "hard-history",
+      "depth": 4,
+      "what": "Each autumn the cathedral keeps an Annual Huguenot Commemoration at choral evensong with the Irish Section of the Huguenot Society, whose forebears worshipped in the Lady Chapel, once called the French Chapel, after fleeing persecution. A refugee story inside a cathedral most Dubliners only visit with guests.",
+      "when": "First Sunday of October in 2025 and 2026, at 3.15pm evensong",
+      "practical": "A church service, free to attend as a worshipper: sit quietly, no photographs. Confirm the date on the cathedral's service list each autumn.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.irishtimes.com/ireland/social-affairs/2026/10/02/church-services/",
+        "https://www.huguenotsinireland.com/?p=395",
+        "https://www.irishtimes.com/ireland/social-affairs/2025/10/03/church-services"
+      ],
+      "verdict": "added",
+      "vnote": "Listed in Irish Times church notices for October 2025 and October 2026. A 2027 date did not appear in results.",
+      "web": true
+    },
+    {
+      "title": "Found Limerick's Jewish cemetery down an alley off the Dublin Road",
+      "county": "Limerick",
+      "place": "Jewish burial ground, Kilmurry, Castletroy, opposite the Hurler pub",
+      "category": "hard-history",
+      "depth": 5,
+      "what": "A tiny burial ground restored in 1990 at the urging of former mayor Jim Kemmy and now kept by Limerick Civic Trust and the council as a small green space. Only about six headstones stand, the remnant of the small community remembered for the 1904 boycott against it.",
+      "when": "Year-round, daylight",
+      "practical": "Free; reported as open through an alleyway from the Dublin Road. Men traditionally cover their heads. Leave a small stone rather than flowers.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://jguideeurope.org/en/site/jewish-cemetery-of-limerick/",
+        "https://www.irishtimes.com/history/2025/12/28/concern-over-uk-media-coverage-after-vandalism-at-limerick-jewish-cemetery",
+        "https://www.patrickcomerford.com/2017/07/a-hidden-cemetery-tells-story-of.html?m=1"
+      ],
+      "verdict": "added",
+      "vnote": "Vandalism at the cemetery was reported in December 2025; results do not show its present condition or confirm current access.",
+      "web": true
+    },
+    {
+      "title": "Brought yourself to Crossakiel for the Red Flag commemoration of Jim Connell",
+      "county": "Meath",
+      "place": "Jim Connell Monument, Crossakiel, near Kells; festival events also in Navan",
+      "category": "festival-fair",
+      "depth": 5,
+      "what": "Jim Connell, a Meath man, wrote the socialist anthem The Red Flag. Each year trade unionists from Ireland and Britain carry their banners to his monument in Crossakiel, unveiled in 1998 where he addressed 600 people in 1918. It now anchors a three-day Red Flag Festival.",
+      "when": "Late May weekend (29 to 31 May in 2026)",
+      "practical": "Open to all; unions bring banners. In 2026 the monument commemoration was on the Sunday at 2.30pm. Small village with little public transport: drive or share a lift.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.anglocelt.ie/2026/05/19/crossakiel-and-navan-to-host-jim-connell-festival/",
+        "https://www.meath.ie/discover/discover-boyne-valley/famous-meath-people/jim-connell",
+        "https://siptu.ie/jim-connell-and-the-red-flag"
+      ],
+      "verdict": "added",
+      "vnote": "Red Flag Festival ran 29 to 31 May 2026 in Navan and Crossakiel, organised with Meath Council of Trade Unions. 2027 dates not found.",
+      "web": true
+    },
+    {
+      "title": "Stood at the back of the 5 January Kingsmill roadside service",
+      "county": "Armagh",
+      "place": "Kingsmill Memorial Wall at Kingsmill crossroads, and the memorial outside Bessbrook Town Hall",
+      "category": "hard-history",
+      "depth": 5,
+      "what": "On 5 January 1976 ten Protestant workmen were shot dead at Kingsmill in south Armagh; one man survived. Every anniversary a short roadside service at the memorial wall remembers them. The 50th in 2026 drew about 70 people, with almost 500 at Bessbrook Town Hall the day before.",
+      "when": "5 January each year, morning",
+      "practical": "A bereaved community's service, organised by victims' group FAIR: stand back, no close photographs, no commentary. The Bessbrook memorial can be visited quietly any day.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.rte.ie/news/ulster/2026/0105/1551546-service-kingsmill",
+        "https://www.irishtimes.com/ireland/2026/01/01/they-have-been-denied-justice-families-to-mark-50th-anniversary-of-kingsmill-massacre/",
+        "https://armaghi.com/news/bessbrook-news/solemn-commemorations-take-place-to-mark-50th-anniversary-of-kingsmills-massacre/288763"
+      ],
+      "verdict": "added",
+      "vnote": "50th anniversary services were held on 4 and 5 January 2026; the roadside service is described as annual. Next anniversary is 5 January 2027.",
+      "web": true
+    }
+  ]
+}

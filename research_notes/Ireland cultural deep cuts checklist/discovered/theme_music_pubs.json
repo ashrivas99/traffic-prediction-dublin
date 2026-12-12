@@ -1,0 +1,196 @@
+{
+  "job": "theme_music_pubs",
+  "items": [
+    {
+      "title": "Did a turn at a north Kerry rambling house",
+      "county": "Kerry",
+      "place": "Listowel (Kerry Writers' Museum), Knockanure or Brosna",
+      "category": "folklore-custom",
+      "depth": 5,
+      "what": "The rambling house, the old custom of neighbours gathering for songs, recitations, stories and dance, runs monthly again in north Kerry. Listowel's is in the Kerry Writers' Museum; Knockanure, Brosna and Scartaglen keep their own nights. Knowing whose night falls when is the test.",
+      "when": "As listed: Listowel last Thursday of the month from 8pm; Knockanure first Thursday; Brosna second Thursday; Scartaglen second Monday. Confirm before travelling",
+      "practical": "Community nights, not shows. Listen first, have a song or recitation ready in case you are asked, and confirm the night with the venue or Kerry Comhaltas.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://kerrywritersmuseum.com/whats-on/",
+        "https://kerrycomhaltas.ie/content_page/350489/",
+        "https://moyvane.com/knockanure-notes-9th-november-2025/"
+      ],
+      "verdict": "added",
+      "vnote": "Listowel schedule is on the museum's own page; Brosna is 'until further notice' on Kerry Comhaltas; Knockanure appears in 2025 and 2026 parish notes. December 2026 nights not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Sat in on the Ennis rambling house at Cois na hAbhna",
+      "county": "Clare",
+      "place": "Cois na hAbhna, Ennis (hosted by Cloughleigh CCÉ)",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Cloughleigh Comhaltas branch hosts The Rambling House at Cois na hAbhna, the Comhaltas centre in Ennis: a monthly night in the old visiting-house manner rather than a pub session, run through the dark half of the year by locals for locals.",
+      "when": "Second Tuesday of each month, September to May, 7.30pm (one listing says 7pm); a March 2027 date is listed",
+      "practical": "Check the Cois na hAbhna events page for the date and start time. Go to listen; perform only if invited.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://coisnahabhna.ie/events/the-rambling-house-with-cloughleigh-cce-8/",
+        "https://coisnahabhna.ie/events/the-rambling-house-with-cloughleigh-cce-11/"
+      ],
+      "verdict": "added",
+      "vnote": "Venue listings run to March 2027, so the series is current. Two listings give different start times.",
+      "web": true
+    },
+    {
+      "title": "Sang, or just listened, at the Skerries Folk Club singing circle",
+      "county": "Dublin",
+      "place": "Skerries, north County Dublin (venue per the Skerries Folk Club listing)",
+      "category": "music-dance",
+      "depth": 4,
+      "what": "Since 2022 Skerries Folk Club has gathered a circle on the last Sunday of the month to share songs one after another, singers and listeners both welcome. It is a commuter train from town and nowhere near the Temple Bar map.",
+      "when": "Last Sunday of each month; confirm time and venue",
+      "practical": "Listeners are welcome, so you may pass when your turn comes. Silence while someone sings; ask before filming. The organiser advises checking details before travelling.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.dublininquirer.com/in-skerries-a-circle-gathers-to-share-songs-one-after-another/",
+        "https://www.visitdublin.com/skerries-folk-club-singing-session",
+        "https://www.visitdublin.com/open-music-session-pop-up-gaeltacht-skerries-folk-club-jan-2027"
+      ],
+      "verdict": "added",
+      "vnote": "Dublin Inquirer feature plus Visit Dublin listings; the club has a January 2027 event listed, so it is active. Venue and time not shown in results.",
+      "web": true
+    },
+    {
+      "title": "Danced the Friday night céilí at Comhaltas headquarters in Monkstown",
+      "county": "Dublin",
+      "place": "Cultúrlann na hÉireann, Monkstown",
+      "category": "music-dance",
+      "depth": 4,
+      "what": "Comhaltas lists a Friday night céilí at its Cultúrlann headquarters in Monkstown: set and céilí dancing to live music from 9pm to midnight. No stage show, just Dublin dancers who know the figures and, by custom, steer newcomers through them.",
+      "when": "Friday nights, 9pm to midnight, as listed; confirm it is running",
+      "practical": "Ring the contact on the Comhaltas listing before going. Wear shoes that slide and say yes when asked up: getting a figure wrong is forgiven.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://comhaltas.ie/events/detail/friday_night_ceili_at_the_culturlann/"
+      ],
+      "verdict": "added",
+      "vnote": "Comhaltas event listing found; the result did not show whether it was running in late 2026.",
+      "web": true
+    },
+    {
+      "title": "Bought messages and a pint in Joyce's of Borris, bar, grocer and undertaker",
+      "county": "Carlow",
+      "place": "Joyce's Bar & Grocery, Borris",
+      "category": "pub-social",
+      "depth": 4,
+      "what": "Joyce's describes itself as bar, grocery, accommodation and undertaker, trading since 1923. With O'Shea's hardware-pub in the same village and Mick Doyle's pub, grocery and hardware in nearby Graiguenamanagh, County Kilkenny, this stretch of the Barrow valley still treats a licence as one counter among several.",
+      "when": "Year-round; check opening hours",
+      "practical": "The undertaking side is a working business serving local bereavements, not a photo opportunity. Buy something from the grocery. Mick Doyle's own site admits to TV and WiFi.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://joycesbar.ie/",
+        "https://mickdoyles.ie/"
+      ],
+      "verdict": "added",
+      "vnote": "Both pubs' own sites are live and describe the combined trades; Joyce's gives 1923. Current hours not shown in results.",
+      "web": true
+    },
+    {
+      "title": "Heard a tale told at Cork Yarnspinners on a first Thursday",
+      "county": "Cork",
+      "place": "Cork city (venue: check the Storytellers of Ireland listing)",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Cork Yarnspinners call themselves Cork's own storytelling community and meet live on the first Thursday of each month. Storytellers of Ireland's listings also show a monthly storytelling circle in Billy Byrne's pub in Kilkenny and Yarnspinners nights in Northern Ireland libraries.",
+      "when": "First Thursday of each month; confirm",
+      "practical": "Check venue and date on the Storytellers of Ireland events page or the group's Facebook page. Phone away while a story is being told.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.storytellersofireland.org/events-1"
+      ],
+      "verdict": "added",
+      "vnote": "Listed on the Storytellers of Ireland events page, but that page's festival listing still showed 2025, so confirm the group is meeting.",
+      "web": true
+    },
+    {
+      "title": "Took the floor at a Belfast céilí called by Ronán Eastwood",
+      "county": "Antrim",
+      "place": "Belfast: Titanic Slipways (Belfast TradFest) or the Black Box",
+      "category": "music-dance",
+      "depth": 3,
+      "what": "Belfast is having a céilí revival. Caller Ronán Eastwood, whose family link goes back to a 1941 Belfast céilí, leads everything from the Titanic Céilí on the slipways, billed as Ireland's biggest, to Céilí for Lunch and the Big Gay Céilí at the Black Box.",
+      "when": "Titanic Céilí during Belfast TradFest (a TradFest céilí was listed for 27 July 2026); Céilí for Lunch was listed for 16 January 2026; 2027 dates not found",
+      "practical": "Every dance is called, so beginners manage. Book TradFest and Black Box events ahead. The slipways are outdoors: dress for Belfast weather.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishnews.com/entertainment/fun-movement-and-meeting-new-people-ronan-eastwood-takes-us-inside-belfasts-ceili-revival-3JY2NVAA25CQDEOBOOO7YRO5XY/",
+        "https://www.belfasttraditionalmusic.com/titanic-cil",
+        "https://www.blackboxbelfast.com/event/ceili-for-lunch/"
+      ],
+      "verdict": "added",
+      "vnote": "2026 events appear in Belfast TradFest, Black Box and Irish News results; no 2027 dates were in the results.",
+      "web": true
+    },
+    {
+      "title": "Lasted a full céilí at the Dan Furey weekend in Labasheeda",
+      "county": "Clare",
+      "place": "Labasheeda, on the Shannon Estuary",
+      "category": "music-dance",
+      "depth": 5,
+      "what": "A weekend of set dancing to top céilí bands in a small village on the Clare bank of the Shannon Estuary. This is the set-dancing circuit most blow-ins never see: a floor, a band and a place few could find on a map.",
+      "when": "21 to 23 August 2026 was listed; 2027 dates not found, so expect late August and check",
+      "practical": "Céilís move fast and the floor expects you to know your sets: take classes first. It is a small village, so sort a bed and a lift early.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://visitclare.ie/events/dan-furey-weekend-of-set-dancing/"
+      ],
+      "verdict": "added",
+      "vnote": "Visit Clare listing gives 21 to 23 August 2026; nothing found for 2027.",
+      "web": true
+    },
+    {
+      "title": "Followed the Bonn Óir Seán Ó Riada final and had an opinion",
+      "county": "Cork",
+      "place": "Cork (final venue not shown in results; check)",
+      "category": "music-dance",
+      "depth": 5,
+      "what": "A prestigious solo gold medal for traditional musicians, separate from the Fleadh, with finalists from around the country named in their local papers. The 2026 contest was for metal reed instruments such as accordion, concertina and harmonica; Ennis concertina player Ríona Hely won.",
+      "when": "Final on a Friday early in the year (2025 winners were reported on 30 January 2025); 2027 date not found",
+      "practical": "Results showed neither the venue nor how to get a seat. A live RTÉ Raidió na Gaeltachta broadcast is recalled, not confirmed: check before planning a trip.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.ucc.ie/en/cacsss/news/2026/riona-hely-wins-bonn-oir-sean-o-riada-competition-2026.html",
+        "https://www.rte.ie/culture/2025/0130/1493669-winners-announced-for-bonn-oir-sean-o-riada-competition-2025",
+        "https://www.clareecho.ie/ennis-concertina-player-wins-comortas-bonn-oir-sean-o-riada/"
+      ],
+      "verdict": "added",
+      "vnote": "2025 and 2026 finals are reported by RTÉ, UCC and the Clare Echo. The Cork location is from memory and the UCC link, not stated in the results.",
+      "web": true
+    },
+    {
+      "title": "Followed the 10pm pub session trail at Ballydehob's trad festival",
+      "county": "Cork",
+      "place": "Ballydehob, West Cork",
+      "category": "festival-fair",
+      "depth": 4,
+      "what": "A small West Cork village festival that reached its fifteenth year in 2026. Each night has a concert, and from 10pm a session trail fills the village pubs with traditional music. Small enough that players and audience share the same rooms.",
+      "when": "Late March: 27 to 29 or 30 March 2026 (listings differ); 2027 dates not found",
+      "practical": "Book a bed early; the village is tiny. In the pubs, session manners apply: no requests, quiet for a song, ask before filming.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.purecork.ie/whats-on/11141385/",
+        "https://www.discoverireland.ie/cork/ballydehob-traditional-music-festival-2026"
+      ],
+      "verdict": "added",
+      "vnote": "2026 edition listed as the fifteenth anniversary; two listings disagree on the end date; no 2027 dates in results.",
+      "web": true
+    }
+  ]
+}

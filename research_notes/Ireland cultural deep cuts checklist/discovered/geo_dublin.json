@@ -1,0 +1,182 @@
+{
+  "job": "geo_dublin",
+  "items": [
+    {
+      "title": "Walked Chesterfield Avenue at dusk under working gas lamps",
+      "county": "Dublin",
+      "place": "Chesterfield Avenue, Phoenix Park",
+      "category": "craft-work",
+      "depth": 3,
+      "what": "The Phoenix Park's main avenue is still lit by gas: 224 lamps tended by brothers Jim and Frank Flanagan, whose family has done the job since 1890. Dublin is among a handful of European cities, with London, Berlin and Prague, that keep gas street lighting.",
+      "when": "Year-round, at dusk",
+      "practical": "Free. The lamps run on timers, so nobody lights them by hand. Donal Fallon's 2023 book The Lamplighters of the Phoenix Park tells the story.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.visitdublin.com/guides/phoenix-park-lamplighters",
+        "https://www.irishtimes.com/ireland/dublin/2022/09/26/phoenix-park-lamplighters-keep-flame-alight-for-dying-tradition",
+        "https://www.irishtimes.com/culture/books/review/2023/11/04/book-review-the-lamplighters-of-the-phoenix-park"
+      ],
+      "verdict": "added",
+      "vnote": "Sources date from 2022 and 2023; they disagree on whether the brothers are third or fourth generation.",
+      "web": true
+    },
+    {
+      "title": "Saw the Lord Mayor cast a spear into Dublin Bay",
+      "county": "Dublin",
+      "place": "Dublin Port and Dublin Bay; a recent ceremony was reported at Poolbeg Yacht and Boat Club, Ringsend",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "In 1488 Lord Mayor Thomas Mayler threw a spear into the bay to mark the city's eastern limit. Each Lord Mayor now repeats it, is handed a bicorne hat and becomes Honorary Admiral of Dublin Port. The port bills it as a 538-year-old tradition.",
+      "when": "Once a year, usually early in each Lord Mayor's term; the 2026 ceremony launched the South Docks Festival",
+      "practical": "The cast happens afloat and public access is not confirmed. Follow Dublin Port's news page and the South Docks Festival for the date and vantage points.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://www.dublinport.ie/dublin-lord-mayor-and-dublin-port-continue-538-year-old-casting-of-the-spear-tradition-launching-south-docks-festival/",
+        "https://www.dublinport.ie/lord-mayor-ray-mcadam-continues-annual-casting-of-the-spear-tradition-at-dublin-port/",
+        "https://afloat.ie/port-news/dublin-port/item/72264-dublin-port-hosts-annual-casting-of-the-spear-ceremony"
+      ],
+      "verdict": "added",
+      "vnote": "Dublin Port reports a 2026 ceremony, but the results conflict on its date and on which Lord Mayor threw; check the port's site.",
+      "web": true
+    },
+    {
+      "title": "Joined the quayside for Ringsend's Blessing of the Boats",
+      "county": "Dublin",
+      "place": "Poolbeg Yacht and Boat Club, Ringsend",
+      "category": "island-coast",
+      "depth": 4,
+      "what": "Each May a Ringsend priest blesses the yachts and small boats moored at Poolbeg Yacht and Boat Club, and a flotilla heads out past Poolbeg Lighthouse. It is the old docklands village's own sea rite, and few people outside Ringsend know it happens.",
+      "when": "A Sunday in May (12 May in 2024; held again in May 2025)",
+      "practical": "A club and parish occasion, not a show: watch from the quay unless invited aboard. Check the club or the NewsFour local paper for the date.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.newsfour.ie/2025/06/the-blessing-of-the-boats-a-sacred-tradition-afloat/",
+        "https://afloat.ie/sail/sailing-clubs/sailing-club-latest-news/poolbeg-yacht-and-boat-club/item/63138-flotilla-gathers-for-poolbeg-yacht-and-boat-club-s-blessing-of-boats-ceremony-on-dublin-s-river-liffey"
+      ],
+      "verdict": "added",
+      "vnote": "Reported in May 2024 and May 2025; no 2026 report appeared in the results.",
+      "web": true
+    },
+    {
+      "title": "Watched the clergy bless Howth's fishing fleet from a boat",
+      "county": "Dublin",
+      "place": "Howth Fishing Harbour, Fingal",
+      "category": "island-coast",
+      "depth": 4,
+      "what": "After an ecumenical service, clergy board a vessel in Howth's Fishing Harbour and bless the fleet. North county harbours keep this custom quietly: Rush is also reported to hold an annual blessing, and a Skerries ceremony paid tribute to two local fishermen lost at sea.",
+      "when": "A Sunday in August (a Howth Yacht Club notice names Sunday 10 August, year not shown)",
+      "practical": "Stand on the pier and keep it respectful: this is a prayer for people who work at sea, and some present are remembering losses. Confirm the date locally.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://hyc.ie/news/100-blessing-of-the-boats-sunday-august-10th",
+        "https://aqua.ie/blessing-of-the-boats/"
+      ],
+      "verdict": "added",
+      "vnote": "Howth sources are undated or from 2016; whether it ran in 2025 or 2026 is not confirmed by the results.",
+      "web": true
+    },
+    {
+      "title": "Reached the Chink Well in its sea cave at low tide",
+      "county": "Dublin",
+      "place": "Shore near Portrane (Quay townland), Fingal",
+      "category": "ancient-sacred",
+      "depth": 5,
+      "what": "A freshwater spring rising in a sea cave on the Portrane shore, reachable only at low tide. Its water was held to cure whooping cough, the 'chin cough' or 'chink cough'. A Schools' Collection account from Donabate says the tide surrounds it without spoiling the water.",
+      "when": "Year-round, at low tide only",
+      "practical": "Check tide tables and go on a falling tide; the approach is along the shore and floods. No stonework marks it. Treat it as a holy well.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://duchas.ie/en/cbes/4498569/4384994",
+        "https://fingal.ie/node/854",
+        "https://irishhistory.com/?p=60089"
+      ],
+      "verdict": "added",
+      "vnote": "Results give the folklore and general location only; no recent visit report or exact access route was found.",
+      "web": true
+    },
+    {
+      "title": "Walked out to Shenick Island on a low spring tide",
+      "county": "Dublin",
+      "place": "Shenick Island, off Skerries, Fingal",
+      "category": "island-coast",
+      "depth": 4,
+      "what": "Shenick is the largest of the Skerries islands and the one you can reach on foot, across sand and mussel beds, when a spring tide drops far enough. One account gives the window as two hours and calls the crossing a mad dash.",
+      "when": "Low spring tides only",
+      "practical": "Dangerous if mistimed: check tide tables, go with someone local who knows the crossing, wear old shoes, turn back early, and keep well clear of birds and seals.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shenick_Island",
+        "https://oldskerries.ie/?p=395",
+        "https://birdwatchireland.ie/?p=13865"
+      ],
+      "verdict": "added",
+      "vnote": "Access facts come from Wikipedia, a local history site and a birdwatching account; no recent walk report was found.",
+      "web": true
+    },
+    {
+      "title": "Watched the Dublin Rally boats and learned why it's called the Effin Bridge",
+      "county": "Dublin",
+      "place": "Newcomen Bridge, North Strand Road (Royal Canal), and the city canal basin",
+      "category": "oddity",
+      "depth": 4,
+      "what": "Boats entering Dublin by the Royal Canal must pass a railway lifting bridge at Newcomen Bridge, which Irish Rail raises only on a few prearranged dates. It failed in 2024, and in 2025 about twenty boats were halted at Confey. Boaters call it the Effin Bridge.",
+      "when": "Dublin Rally in May (17 May in 2025); bridge lifts, when they happen, between late April and September",
+      "practical": "Lift dates appear in Waterways Ireland marine notices and are often cancelled; a 2024 lift was a Sunday morning. Watch from the public road and stay off the railway.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.irishtimes.com/ireland/2025/04/30/dublin-bound-royal-canal-flotilla-halted-ahead-of-boat-rally",
+        "https://irishwaterwayshistory.com/tag/effin-bridge/",
+        "https://Afloat.ie/itemlist/tag/Newcomen%20Bridge"
+      ],
+      "verdict": "added",
+      "vnote": "April 2025: Irish Rail could not lift the bridge and the rally was in doubt, though still listed for 17 May. No 2026 schedule found.",
+      "web": true
+    },
+    {
+      "title": "Bought Christmas bits from a Henry Street trader before Christmas Eve",
+      "county": "Dublin",
+      "place": "Henry Street and Mary Street, Dublin 1",
+      "category": "everyday-ritual",
+      "depth": 2,
+      "what": "Council licences let about fifty stalls line Henry Street from 1 to 24 December only. By tradition the traders set up a minute after midnight on the first. Pitches run in families: one has traded here since 1930, and another's uncle started out selling holy pictures.",
+      "when": "1 to 24 December; a council release gives 10am to 9pm, seven days",
+      "practical": "Buy something rather than just photographing the stalls. The 2026 stall numbers and hours were not confirmed by the results; check Dublin City Council.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.rte.ie/news/regional/2020/1202/1181884-henry-street-traders/",
+        "https://www.echolive.ie/nationalnews/arid-41755524.html",
+        "https://www.dublincity.ie/ga/node/13476"
+      ],
+      "verdict": "added",
+      "vnote": "Banned, then cut to 25 stalls, in 2020; later reports give 50 to 51 stalls. Nothing found on the 2026 season.",
+      "web": true
+    },
+    {
+      "title": "Found the hand-cut turf banks on the Featherbed above Dublin",
+      "county": "Dublin",
+      "place": "The Featherbeds and Castlekelly, Dublin Mountains",
+      "category": "landscape-walk",
+      "depth": 4,
+      "what": "RTÉ archive footage shows people renting plots on the Dublin and Wicklow mountain bogs, the Featherbeds and Castlekelly among them, and cutting turf by hand for the fire. The straight-edged banks are the trace of a city that dug fuel within sight of its own suburbs.",
+      "when": "Banks visible year-round",
+      "practical": "Look from the road or a path and take nothing: plots belong to the people who hold them. Blanket bog is fragile, so stay off the cut faces.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://www.rte.ie/archives/2025/0628/1514093-turf-cutting",
+        "https://npws.ie/node/5457"
+      ],
+      "verdict": "added",
+      "vnote": "The RTÉ item is archive footage; whether anyone still cuts on the Featherbed was not confirmed. NPWS says cutting inside the national park needs a licence.",
+      "web": true
+    }
+  ]
+}

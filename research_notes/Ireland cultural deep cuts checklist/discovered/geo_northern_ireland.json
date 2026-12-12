@@ -1,0 +1,201 @@
+{
+  "job": "geo_northern_ireland",
+  "items": [
+    {
+      "title": "Stood on Main Street for the horse fair at Ballyclare May Fair",
+      "county": "Antrim",
+      "place": "Main Street, Ballyclare",
+      "category": "festival-fair",
+      "depth": 4,
+      "what": "George II granted Ballyclare two yearly fairs in 1756; only the May one survives, revived by a local committee in 1948. Cavalry buyers from across Europe once came. Horses still line Main Street for a day, in Ulster-Scots country, with the Ulster-Scots Agency as sponsor.",
+      "when": "A week in mid to late May; the 2026 fair ran 16 to 23 May with the horse fair on Tuesday 19 May",
+      "practical": "Free street event. Main Street closed 8.30am to 5pm on horse fair day in 2026, so park outside the centre. Give horses room; ask before photographing dealers.",
+      "origin": "search-discovered",
+      "confidence": "high",
+      "sources": [
+        "https://antrimandnewtownabbey.gov.uk/news/2026/may/ballyclare-earns-its-stars-and-stripes-as-may-fair/",
+        "https://ballyclaremayfair.com/history",
+        "https://en.wikipedia.org/wiki/Ballyclare_May_Fair"
+      ],
+      "verdict": "added",
+      "vnote": "Council confirmed the 270th fair for 16 to 23 May 2026. No 2027 dates found yet.",
+      "web": true
+    },
+    {
+      "title": "Watched a Hibernian band parade in August, green sashes instead of orange",
+      "county": "Armagh",
+      "place": "Keady in 2026; host town varies (an Annalong, Down, parade was also listed)",
+      "category": "festival-fair",
+      "depth": 4,
+      "what": "The Ancient Order of Hibernians, a Catholic fraternal body, parades far less often than the loyal orders: mainly St Patrick's Day, Easter and Lady Day. Keady's parade on 16 August 2026 was its first in over 60 years, with 24 bands due.",
+      "when": "Mid-August; in 2026 Keady's parade was Sunday 16 August and an Annalong parade was listed for 15 August",
+      "practical": "Public street parade: watch from the footpath as a polite onlooker. It is a religious and fraternal occasion; ask before photographing members or banners. Check Parades Commission listings for venues.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://armaghi.com/news/ancient-order-of-hibernians-to-due-parade-in-keady-for-first-time-in-over-60-years/307961",
+        "https://armaghi.com/news/keady-news/in-pictures-keady-hosts-its-first-ancient-order-of-hibernians-parade-in-more-than-60-years/308450"
+      ],
+      "verdict": "added",
+      "vnote": "Results list Lady Day among AOH parade days but do not explicitly tie the August 2026 parades to it; that link and the sash detail are my inference.",
+      "web": true
+    },
+    {
+      "title": "Climbed Slieve Croob on Blaeberry Sunday, the first Sunday in August",
+      "county": "Down",
+      "place": "Slieve Croob, Dromara Hills, near Dromara",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "A Lughnasa survival, also called Cairn Sunday: locals climbed on the first Sunday of August, picking bilberries on the way and carrying a stone for the summit cairn, with music, dancing and games on top. The Lagan rises on this hill.",
+      "when": "First Sunday in August; hill climbable year-round",
+      "practical": "Start from Dree Hill car park. Ask Dromara community groups whether an organised walk is on, and ask locally before adding any stone to the cairn.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Slieve_Croob",
+        "https://www.discoveringbritain.org/activities/northern-ireland/trails/slieve-croob-trail.html",
+        "https://trips.ie/dromara/"
+      ],
+      "verdict": "added",
+      "vnote": "Sources disagree: some say locals still climb; one says the custom faded in the 1950s with occasional community revivals. No 2026 listing found.",
+      "web": true
+    },
+    {
+      "title": "Took a boat to Inishmacsaint's cross that spins at Easter sunrise",
+      "county": "Fermanagh",
+      "place": "Inishmacsaint island, Lower Lough Erne",
+      "category": "ancient-sacred",
+      "depth": 5,
+      "what": "An early monastic island with a ruined church and a plain sandstone cross about four metres tall. Local legend says the cross turns three times on Easter morning. In 2019 rowers in traditional Lough Erne cots retraced St Ninnidh's voyage here.",
+      "when": "Year-round by boat; the legend belongs to Easter morning (one source says Easter Monday)",
+      "practical": "A State Care monument you need a boat, or a local with one, to reach. Check landing arrangements first. Don't touch or lean on the cross.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.communities-ni.gov.uk/heritage-sites/inishmacsaint-church-and-cross",
+        "https://megalithicireland.com/Inishmacsaint%20Monastery,%20Fermanagh.htm",
+        "https://Afloat.ie/sail/historic-boats/item/42639-lough-erne-cots-complete-st-ninnidh-voyage-from-knockninny-to-inishmacsaint"
+      ],
+      "verdict": "added",
+      "vnote": "No organised Easter dawn service was confirmed; a tourism page says visitors come at Easter for the sunrise. Boat access details not confirmed.",
+      "web": true
+    },
+    {
+      "title": "Watched Lough Erne cots race at the revived Carrybridge Regatta",
+      "county": "Fermanagh",
+      "place": "Carrybridge, Upper Lough Erne, near Lisbellaw",
+      "category": "island-coast",
+      "depth": 5,
+      "what": "The cot is a boat unique to Lough Erne, used for perhaps 2,000 years; the RSPB still moves livestock between islands in one. Cot racing had died out until Carrybridge Regatta returned in 2022 after a century, with cots built by a local heritage group.",
+      "when": "Summer; the 2022 revival was reported in August. Later editions not confirmed",
+      "practical": "Check Lough Erne Heritage or the West Island Cot Heritage Group for this year's date before travelling. Stay clear of slipways while crews launch.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://fermanaghherald.com/2022/08/carrybridge-regatta-returns-after-100-years/",
+        "https://afloat.ie/inland/inland-waterways/item/36925-lough-erne-heritage-is-preserving-history-of-traditional-boats",
+        "https://www.agriland.co.uk/farming-news/new-custom-made-cot-to-carry-livestock-between-islands-on-lower-lough-erne-2/"
+      ],
+      "verdict": "added",
+      "vnote": "Revival reported in 2022; the search did not confirm 2025 or 2026 regattas. Carrybridge location details are my own placing.",
+      "web": true
+    },
+    {
+      "title": "Found the turf-covered sweat house hidden in a glen at Tirkane",
+      "county": "Derry",
+      "place": "Tirkane Sweat House, near Maghera",
+      "category": "oddity",
+      "depth": 5,
+      "what": "Ireland's answer to the sauna: a small stone chamber used in the 18th and 19th centuries, perhaps earlier, to sweat out ailments. Tirkane's is set into the side of a secluded leafy valley and turfed over, so from outside it reads as a grassy mound.",
+      "when": "Year-round, subject to access",
+      "practical": "Roadside parking and a kept path. Interior access was reported suspended for safety works: ring Historic Environment Division (028 9082 3207) first. Tirnony Dolmen is a mile south-east.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://www.communities-ni.gov.uk/heritage-sites/tirkane-sweat-house",
+        "https://discovernorthernireland.com/things-to-do/tirkane-sweathouse-p689781",
+        "https://wearetyrone.com/entertainment/rouskeys-hidden-sweathouse/"
+      ],
+      "verdict": "added",
+      "vnote": "Official pages conflict: one says not open to the public, another says access is temporarily not possible. Tyrone has a hidden one at Rouskey; its access is unknown.",
+      "web": true
+    },
+    {
+      "title": "Eaten potato apple bread, Armagh's Halloween griddle cake",
+      "county": "Armagh",
+      "place": "Armagh orchard country; home kitchens and bakeries",
+      "category": "food-drink",
+      "depth": 3,
+      "what": "Cold mashed potato, flour and sliced Bramley apple, cooked on a hot griddle and turned until soft. History Ireland lists potato apple cake and potato apple dumpling as County Armagh's Halloween food; Long Meadow Farm calls its version a much-loved traditional Armagh recipe.",
+      "when": "Autumn, around Halloween (31 October)",
+      "practical": "The search named no shop selling it. Ask in Armagh home bakeries or farm shops in October, or make the Long Meadow Farm recipe yourself.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://historyireland.com/between-the-realms/",
+        "https://www.irishexaminer.com/recipes/recipe-14521.html"
+      ],
+      "verdict": "added",
+      "vnote": "Tradition and recipe confirmed; no current retailer confirmed. Armagh Food and Cider Weekend runs in early September per the results.",
+      "web": true
+    },
+    {
+      "title": "Met the Armagh Rhymers in their woven willow, flax and straw masks",
+      "county": "Armagh",
+      "place": "Armagh city and wherever the group performs; rhymers also noted in the Ards and Bessbrook",
+      "category": "folklore-custom",
+      "depth": 4,
+      "what": "Founded in the late 1970s, the Armagh Rhymers are among the few groups on the island keeping Christmas rhyming and mumming alive, in masks woven from flax, willow and straw. Results also name rhymers in the Ards and Bessbrook, and wren-hunting on St Stephen's Day.",
+      "when": "Traditionally the weeks before Christmas and St Stephen's Day (26 December)",
+      "practical": "Check armaghrhymers.com for public performances. If rhymers come into a pub or house, join in and put something in the hat.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://armaghrhymers.com/our-story/masks-mumming",
+        "https://en.wikipedia.org/wiki/The_Armagh_Rhymers",
+        "https://armaghi.com/news/armagh-news/steeped-in-storytelling-folklore-and-superstition-armaghs-ancient-christmas-traditions/256986"
+      ],
+      "verdict": "added",
+      "vnote": "No December 2026 performance listings found. The Ards Rhymers reference is an older BBC page. Same theme as the Fermanagh mummers item, different groups.",
+      "web": true
+    },
+    {
+      "title": "Made it to Killeter Fair, in a village of 93 people",
+      "county": "Tyrone",
+      "place": "Killeter, near Castlederg",
+      "category": "festival-fair",
+      "depth": 5,
+      "what": "A tiny west Tyrone village on an old pilgrim trail to Lough Derg that holds an annual August fair celebrating rural life. The fair has form: an 1812 newspaper reported troops sent to it, and Leo McCaffrey recorded a ballad called Killeter Fair.",
+      "when": "August, reportedly mid-month; 2026 edition and 2027 date not confirmed",
+      "practical": "Check local council or community listings before travelling; it is a long way west, close to the Donegal border.",
+      "origin": "search-discovered",
+      "confidence": "low",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Killeter",
+        "https://cotyroneireland.com/traumatic/kelleterfair.html"
+      ],
+      "verdict": "added",
+      "vnote": "Wikipedia and a traveller review describe an annual August fair, but no 2026 listing was found. Treat as unverified until checked.",
+      "web": true
+    },
+    {
+      "title": "Spotted the white fallow deer herd at Parkanaur",
+      "county": "Tyrone",
+      "place": "Parkanaur Forest Park, near Dungannon",
+      "category": "oddity",
+      "depth": 3,
+      "what": "A Tyrone forest park that hidden-gem roundups single out for its herd of rare white fallow deer. Not a custom, but a quiet local favourite well off the visitor trail, and a tick most people outside the county will not have.",
+      "when": "Year-round, daylight hours",
+      "practical": "Forest park with walking trails. Keep dogs on leads and do not feed or approach the deer.",
+      "origin": "search-discovered",
+      "confidence": "medium",
+      "sources": [
+        "https://extra.ie/2020/06/24/look-up-ireland/hidden-gems-day-out-in-tyrone",
+        "https://www.connollycove.com/county-tyrone/"
+      ],
+      "verdict": "added",
+      "vnote": "Named in Tyrone hidden-gem roundups; the search summary did not say which roundup, and the herd's 2026 status was not separately checked. Weakest item culturally.",
+      "web": true
+    }
+  ]
+}

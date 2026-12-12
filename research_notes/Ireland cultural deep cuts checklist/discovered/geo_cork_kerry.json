@@ -1,0 +1,178 @@
+{
+ "job": "geo_cork_kerry",
+ "items": [
+  {
+   "title": "Heard the poets answer in verse at the Dáimh Scoil in Cúil Aodha",
+   "county": "Cork",
+   "place": "Áras Éamon Mac Suibhne, Cúil Aodha (Coolea), Múscraí Gaeltacht",
+   "category": "language-gaeltacht",
+   "depth": 5,
+   "what": "A poetry court founded in 1925. The Clerk of the Court sets a question in verse and Múscraí's poets reply in Irish with the poems and songs they composed that year. The Echo calls it Ireland's longest-lived bardic school; the 100th sitting was in December 2025.",
+   "when": "Between Christmas and New Year: 28 or 29 December in 2025 (sources differ), at 3pm. 2026 date not found.",
+   "practical": "Conducted in Irish, so bring what you have. Sit, listen, no filming. Confirm the date with the Cúil Aodha community or Comharchumann Forbartha Mhúscraí before travelling.",
+   "origin": "search-discovered",
+   "confidence": "high",
+   "sources": [
+    "https://www.echolive.ie/corknews/arid-41646382.html",
+    "https://www.echolive.ie/corklives/arid-41540762.html",
+    "https://www.thejournal.ie/article.php?id=6905484"
+   ],
+   "verdict": "added",
+   "vnote": "Centenary sitting held late December 2025; no 2026 announcement found. Existing notes mention it only in passing, unsourced.",
+   "web": true
+  },
+  {
+   "title": "Walked the Bealtaine procession into Glenbower Wood on May Sunday in Killeagh",
+   "county": "Cork",
+   "place": "Killeagh village and Glenbower Wood, East Cork",
+   "category": "festival-fair",
+   "depth": 4,
+   "what": "From the 1830s May Sunday was the one day of the year villagers were let into the landlord's estate, for music and dancing. It ceased in 2001; Greywood Arts has run the revival since 2018. It opens with a torchlit Bealtaine procession into the now community-owned wood.",
+   "when": "May bank holiday weekend: 1 to 4 May in 2026.",
+   "practical": "Free events; programme at greywoodarts.org/may-sunday. The procession is on woodland paths at dusk, so wear boots. A village festival: join in, do not spectate.",
+   "origin": "search-discovered",
+   "confidence": "high",
+   "sources": [
+    "https://www.agriland.ie/farming-news/glenbower-on-song-for-may-day-magic/",
+    "https://www.echolive.ie/corknews/arid-41829248.html",
+    "https://greywoodarts.org/may-sunday/"
+   ],
+   "verdict": "added",
+   "vnote": "2026 edition ran 1 to 4 May (Agriland, event listings). 2027 dates not yet published in results.",
+   "web": true
+  },
+  {
+   "title": "Took the water at Tubrid Well, Millstreet, during the May devotions",
+   "county": "Cork",
+   "place": "Tubrid Well, outside Millstreet, Duhallow, North Cork",
+   "category": "folklore-custom",
+   "depth": 4,
+   "what": "May is the month at Tubrid. A holy-wells blogger who called on the last Friday of May 2024 found many pilgrims arriving for Mass and to take the water home. A working North Cork pattern, with nothing laid on for visitors.",
+   "when": "May. One source gives 1 May as the pattern day; another reports Mass on the last Friday of May.",
+   "practical": "Free. Ask Millstreet parish for the Mass date. Bring a bottle, follow what others do, and keep the camera down during prayers.",
+   "origin": "search-discovered",
+   "confidence": "medium",
+   "sources": [
+    "https://holywellscorkandkerry.com/2024/12/31/ringing-in-the-old-the-new-a-round-up-of-explorations-in-2024/",
+    "https://ihwcbc.omeka.net/exhibits/show/countycork"
+   ],
+   "verdict": "added",
+   "vnote": "Latest dated report is May 2024. Sources conflict on the day; no 2026 notice found.",
+   "web": true
+  },
+  {
+   "title": "Made the rounds at St Olan's Well, Aghabullogue, on 5 September",
+   "county": "Cork",
+   "place": "St Olan's Well, Aghabullogue, mid Cork",
+   "category": "folklore-custom",
+   "depth": 5,
+   "what": "Aghabullogue keeps its own saint. The Holy Wells of Cork and Kerry blog records rounds made at Olan's well on 5 September and Mass said at the well on his feast day. A parish-sized pattern that no tour bus stops for.",
+   "when": "5 September.",
+   "practical": "Free. The source dates from 2016, so ask Aghabullogue parish whether Mass is still said at the well. Follow the locals round and leave nothing behind.",
+   "origin": "search-discovered",
+   "confidence": "medium",
+   "sources": [
+    "https://holywellscorkandkerry.com/2016/06/13/st-olans-well-aghabulloge/"
+   ],
+   "verdict": "added",
+   "vnote": "Rests on one 2016 blog post; current observance not verified.",
+   "web": true
+  },
+  {
+   "title": "Turned up in Cullen for St Latiaran's pattern in late July",
+   "county": "Cork",
+   "place": "St Latiaran's Well, Cullen, Duhallow, North Cork",
+   "category": "folklore-custom",
+   "depth": 5,
+   "what": "Cullen honours a woman saint of its own, Latiaran, at her holy well. A county-by-county survey of Irish holy wells lists 25 July as her pattern day and says it is now marked by smaller community gatherings.",
+   "when": "On or about 25 July; exact day and format not confirmed.",
+   "practical": "Thinly sourced: ask in Cullen or Millstreet parish before travelling. A local devotion, so follow others and keep it low-key.",
+   "origin": "search-discovered",
+   "confidence": "low",
+   "sources": [
+    "https://ihwcbc.omeka.net/exhibits/show/countycork"
+   ],
+   "verdict": "added",
+   "vnote": "One survey listing only; no dated report of a recent pattern was returned.",
+   "web": true
+  },
+  {
+   "title": "Watched horses race on the sand at Rossbeigh for Glenbeigh Races",
+   "county": "Kerry",
+   "place": "Rossbeigh Strand, Glenbeigh, Iveragh",
+   "category": "festival-fair",
+   "depth": 4,
+   "what": "Horses race on the sand spit that runs out into Dingle Bay, and the tides, not the calendar, fix the date. The Irish Times notes the races are older than the festival built around them and that J. M. Synge wrote about them.",
+   "when": "Late summer, tide-dependent; the Irish Times piece says about the first weekend of September. No 2026 date found.",
+   "practical": "Confirm locally that the meeting is on, and when. Stay behind the course markers and move when stewards say: the strand floods.",
+   "origin": "search-discovered",
+   "confidence": "low",
+   "sources": [
+    "https://www.irishtimes.com/news/glenbeigh-races-get-under-way-1.959602"
+   ],
+   "verdict": "added",
+   "vnote": "Only an old, undated Irish Times report was returned. No recent edition confirmed: needs a status check.",
+   "web": true
+  },
+  {
+   "title": "Got a local boatman to land you on Church Island, Lough Currane",
+   "county": "Kerry",
+   "place": "Church Island, Lough Currane, Waterville, Iveragh",
+   "category": "island-coast",
+   "depth": 4,
+   "what": "A lake island outside Waterville with a 12th-century church linked to St Finan Cam and a graveyard used until the 1950s. No ferry runs: you arrange a boat locally. Visitor reviews say the parish holds Mass on the island once each summer.",
+   "when": "Calm days, spring to autumn. The date of any summer Mass is unconfirmed.",
+   "practical": "Ask in Waterville for a boat; wear a lifejacket and do not cross in wind. It is a burial ground: stay off the walls.",
+   "origin": "search-discovered",
+   "confidence": "medium",
+   "sources": [
+    "https://www.discoverireland.ie/kerry/church-island-lough-currane",
+    "https://www.kerrycoco.ie/wp-content/uploads/2020/10/Church-Island-Graveyard-Lough-Currane-Waterville-Co-Kerry.pdf",
+    "https://en.wikipedia.org/wiki/Church_Island_(Lough_Currane)"
+   ],
+   "verdict": "added",
+   "vnote": "Boat-only access confirmed by Discover Ireland. The summer Mass rests on visitor reviews, not a parish source.",
+   "web": true
+  },
+  {
+   "title": "Stood under the 4.7-metre Ballycrovane ogham stone, the tallest known",
+   "county": "Cork",
+   "place": "Ballycrovane, near Eyeries, Beara Peninsula",
+   "category": "ancient-sacred",
+   "depth": 4,
+   "what": "The tallest known ogham stone, a 4.7 metre pillar, stands on working farmland on the north side of Beara, well off the coach routes. The Hag of Beara rock at Kilcatherine overlooks the same bay, so the two make one detour.",
+   "when": "Year-round, in daylight.",
+   "practical": "OPW unguided site on farmland: livestock may be grazing, so shut gates and leave the dog behind. Whether the landowner charges was not confirmed. Do not touch the inscription.",
+   "origin": "search-discovered",
+   "confidence": "high",
+   "sources": [
+    "https://heritageireland.ie/unguided-sites/ballycrovane-ogham-stone/",
+    "https://en.wikipedia.org/wiki/Ballycrovane_Ogham_Stone",
+    "https://roaringwaterjournal.com/tag/hag-of-beara/"
+   ],
+   "verdict": "added",
+   "vnote": "OPW lists it as an unguided site on farmland. Access terms and any fee not confirmed. The Hag has its own item elsewhere.",
+   "web": true
+  },
+  {
+   "title": "Sat in on a rambling house night in North Kerry or Duhallow",
+   "county": "Kerry",
+   "place": "Kerry Writers' Museum, Listowel; also Fossa (Kerry) and Boherbue (Duhallow, Cork)",
+   "category": "music-dance",
+   "depth": 4,
+   "what": "The rambling house was the neighbour's kitchen where people took turns to sing, play, recite or tell a story. It survives as organised nights: Boherbue's Rambling House in Duhallow, a Comhaltas one at Fossa, and a Rambling House evening at Listowel Writers' Week (28 May 2026).",
+   "when": "Varies by venue. Listowel's was Thursday 28 May 2026; Boherbue and Fossa schedules not confirmed.",
+   "practical": "Anyone may be called on, so have a song, tune or recitation ready. Never talk through a performer. Confirm nights with the local Comhaltas branch.",
+   "origin": "search-discovered",
+   "confidence": "low",
+   "sources": [
+    "https://issuu.com/irdduhallow1/docs/issue_68_for_web/s/16351932",
+    "https://writersweek.ie/?p=247523",
+    "https://killarneyadvertiser.ie/?p=53546"
+   ],
+   "verdict": "added",
+   "vnote": "Boherbue and Fossa reports are undated; only the Listowel 2026 evening carries a date. Regular schedules unverified.",
+   "web": true
+  }
+ ]
+}
